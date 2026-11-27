@@ -1,0 +1,75 @@
+{
+  "_doc": "Phoenix metro curation zones, in priority order. bbox = [south, west, north, east] (lat/lng, approximate street-grid boxes; a row outside its box is flagged, never silently dropped). gate: 'standard' = TASTE.md as written; 'game-day' = the Glendale overlay in TASTE-PHX.md. Edit freely; the runner re-reads this file every run.",
+  "city": "Phoenix metro",
+  "timezone": "America/Phoenix",
+  "updated": "2026-11-27",
+  "zones": [
+    {
+      "key": "downtown-phoenix",
+      "name": "Downtown Phoenix",
+      "priority": 1,
+      "gate": "standard",
+      "bbox": [33.4460, -112.0840, 33.4660, -112.0640],
+      "edges": "7th Ave to 7th St; McDowell Rd south to Jefferson St",
+      "includes": ["Roosevelt Row", "Evans Churchill", "Downtown core", "CityScape", "Arizona Center", "Footprint Center", "Heritage Square"],
+      "city_tokens": ["Phoenix"],
+      "zips": ["85003", "85004"]
+    },
+    {
+      "key": "midtown-phoenix",
+      "name": "Midtown Phoenix",
+      "priority": 2,
+      "gate": "standard",
+      "bbox": [33.4660, -112.0840, 33.4955, -112.0640],
+      "edges": "Central Ave corridor; McDowell Rd north to Indian School Rd; 7th Ave to 7th St",
+      "includes": ["Phoenix Art Museum", "Heard Museum", "Park Central", "Encanto edge", "Willo / Roosevelt historic edge"],
+      "city_tokens": ["Phoenix"],
+      "zips": ["85012", "85013", "85006", "85004"]
+    },
+    {
+      "key": "warehouse-district",
+      "name": "Warehouse District",
+      "priority": 3,
+      "gate": "standard",
+      "bbox": [33.4385, -112.0840, 33.4462, -112.0580],
+      "edges": "South of Jefferson St to the rail tracks / Lincoln St; 7th Ave to ~7th St",
+      "includes": ["Chase Field neighbourhood", "Produce warehouses", "Jackson St", "Grant St"],
+      "city_tokens": ["Phoenix"],
+      "zips": ["85003", "85004", "85034"]
+    },
+    {
+      "key": "downtown-tempe",
+      "name": "Downtown Tempe (ASU)",
+      "priority": 4,
+      "gate": "standard",
+      "bbox": [33.4140, -111.9560, 33.4390, -111.9255],
+      "edges": "Tempe Town Lake south to Apache Blvd; Priest Dr to Rural Rd",
+      "includes": ["Mill Ave", "Tempe Town Lake", "ASU Tempe campus", "University Dr", "Apache Blvd west end"],
+      "city_tokens": ["Tempe"],
+      "zips": ["85281", "85287"]
+    },
+    {
+      "key": "old-town-scottsdale",
+      "name": "Old Town Scottsdale",
+      "priority": 5,
+      "gate": "standard",
+      "bbox": [33.4860, -111.9360, 33.5070, -111.9090],
+      "edges": "Camelback Rd south to Osborn Rd; 68th St to Miller/Hayden Rd",
+      "includes": ["Entertainment District", "Arts District", "5th Ave", "Marshall Way", "Scottsdale Waterfront", "Fashion Square edge"],
+      "city_tokens": ["Scottsdale"],
+      "zips": ["85251"]
+    },
+    {
+      "key": "glendale-westgate",
+      "name": "Glendale / Westgate (game day)",
+      "priority": 6,
+      "gate": "game-day",
+      "bbox": [33.5150, -112.2850, 33.5480, -112.2350],
+      "edges": "Loop 101 at Glendale Ave to Bethany Home Rd; State Farm Stadium, Desert Diamond Arena, Westgate",
+      "includes": ["State Farm Stadium", "Desert Diamond Arena", "Westgate Entertainment District", "Tanger Outlets", "VAI Resort area"],
+      "city_tokens": ["Glendale"],
+      "zips": ["85305", "85307"],
+      "qa_pass": "separate Q&A pass after the first run (Adam)"
+    }
+  ]
+}

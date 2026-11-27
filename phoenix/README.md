@@ -1,0 +1,67 @@
+# hyperlo.ca / PHX — Phoenix metro hyperlocal curation
+
+The DWNTWN.LA curation template, pointed at the Phoenix metro. **The taste is unchanged.** The runner passes
+Drive `Project Status/curation/TASTE.md` (CURATED VENUES PROMPT v3) to the model verbatim, then a short
+Phoenix overlay (`config/TASTE-PHX.md`) that adds only the zones, the Glendale game-day gate, the chain rule
+and the hours rule from Adam's 2026-11-27 brief.
+
+**Split of work (GroundControl routing spec):** Claude did the judgment work: curator discovery, candidate
+sourcing, this pipeline. **GroundControl** (local Ollama on the M1) does the bulk work: fetching every
+venue page, drafting each row, verifying hours and address against verbatim quotes. Bulk curation uses
+**zero Claude credits**.
+
+## Run it (on the Mac)
+
+```bash
+cd phoenix
+./run-groundcontrol.command          # mine curators → draft all 6 zones → open proposals/
+# review proposals/<zone>-<date>.md, put an x in "approve" for the rows you want, then per file:
+node tools/approve-zone.js proposals/downtown-phoenix-<date>.md
+python3 tools/to-dwntwn.py           # approved seed → data/out/<zone>.json (DWNTWN.LA format, Census-geocoded)
+```
+
+Needs: Ollama running with `qwen3:30b-a3b` (fallback `qwen2.5:14b`), Node 18+, Python 3. TASTE.md is
+autodiscovered in the Drive mount; otherwise set `TASTE_PATH=/path/to/TASTE.md`.
+
+Preview before GroundControl runs: `python3 tools/to-dwntwn.py --from data/candidates`. This writes the
+candidates as unverified DWNTWN.LA rows (`status: auto`, `hours_vary`, `holiday_hours: "?"`).
+
+## What's where
+
+| path | what |
+|---|---|
+| `config/zones.json` | 6 zones in priority order: bbox, gate, edges, ZIPs |
+| `config/TASTE-PHX.md` | Phoenix overlay (read after TASTE.md; does not change it) |
+| `config/QUEUE-PHX.md` | zone queue: `todo` → `proposed` → `approved` |
+| `data/curators.json` | **curator scrape list**, per zone, with source links |
+| `data/candidates/<zone>.json` | curator-sourced venue candidates (the runner's input) |
+| `data/rejects.json` | closed / out-of-scope venues the research turned down, plus unreachable sources |
+| `data/seed-phx.json` | approved rows (written only by `approve-zone.js`) |
+| `data/out/<zone>.json` | **venue list per zone in the DWNTWN.LA data format** (`type: listing`, `confidence: hours`, `scope: phx`) |
+| `output/CURATORS.md` / `curators-sources.csv` | curator list per zone with source links (CSV = hyperlo Sources-tab columns) |
+| `output/REVIEW-FLAGGED.md` | **chains + borderline + weak-evidence picks for Adam** |
+| `output/VENUES.md` | candidate list per zone at a glance |
+| `tools/curate-zone.js` | the Phoenix twin of `curate-hood.js`: same evidence gate, proposes only |
+| `tools/mine-curators.js` | fetches curator pages, extracts venue names (evidence-gated), appends candidates |
+| `tools/approve-zone.js` | the only writer of the seed (twin of `curate-approve.js`) |
+| `tools/to-dwntwn.py` | seed/proposal/candidates → DWNTWN.LA listing rows; geocodes; bbox check |
+| `tools/build-from-research.py` | folds research JSON into the files above |
+| `tools/lib.js` | fetch, HTML-to-text, evidence gate and Ollama client, copied verbatim from `curate-hood.js` |
+
+## Rules carried from the brief
+
+- Zones 1–5 use the standard Hyperlocal taste gate. **Glendale / Westgate** uses a looser game-day gate, and
+  every Glendale row is flagged `Glendale Q&A pass` for the separate pass.
+- **Chains** are included only if standout. Each one is `chain: true` and `needs_review`, and appears on
+  REVIEW-FLAGGED.
+- **Holiday hours** are `holiday_hours: "?"`. **No venue is dropped for unknown hours.** It gets
+  `hours_vary` plus a typical window, and is kept.
+- Every factual field must quote the fetched page verbatim or it is dropped (TASTE.md hard rules 1–2,
+  enforced in code).
+
+## Where this should live
+
+This folder sits on the session branch of `Ai.Web-Full-Library-`, the only branch this run could push to.
+Its natural home is `hyperlo.ca/PHX/` (next to `/SF` and the `la-metro` `/LA`). Copy it across, or ask
+Claude to port it. The frontend (`PHX/index.html` from `engine/build-view.js`) is a separate step once the
+rows are approved.
