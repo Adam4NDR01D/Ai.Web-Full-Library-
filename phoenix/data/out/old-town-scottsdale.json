@@ -1,0 +1,4005 @@
+[
+ {
+  "id": 900198,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-altamira-fine-art",
+  "acquired_via": "claude-research",
+  "name": "Altamira Fine Art",
+  "venue": "Altamira Fine Art",
+  "category": "art",
+  "address": "7038 E. Main St., Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "ticket_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900199,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-art-one-gallery",
+  "acquired_via": "claude-research",
+  "name": "Art One Gallery",
+  "venue": "Art One Gallery",
+  "category": "art",
+  "address": "4130 N. Marshall Way, Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "ticket_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900200,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-king-galleries-scottsdale",
+  "acquired_via": "claude-research",
+  "name": "King Galleries Scottsdale",
+  "venue": "King Galleries Scottsdale",
+  "category": "art",
+  "address": "7077 E. Main, #20, Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "ticket_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900201,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-legacy-gallery",
+  "acquired_via": "claude-research",
+  "name": "Legacy Gallery",
+  "venue": "Legacy Gallery",
+  "category": "art",
+  "address": "NW corner of Main Street and Scottsdale Road, Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "ticket_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900202,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-scottsdale-arts-district-thursday-artwalk",
+  "acquired_via": "claude-research",
+  "name": "Scottsdale Arts District / Thursday ArtWalk",
+  "venue": "Scottsdale Arts District / Thursday ArtWalk",
+  "category": "art",
+  "also": [
+   "community"
+  ],
+  "address": "Main St (Scottsdale Rd to Goldwater Blvd) and Marshall Way to 5th Ave",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "best_nights": "Thursdays 7-9 p.m., free",
+  "tags": [
+   "art",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "ticket_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+   },
+   {
+    "curator": "Axios Scottsdale",
+    "url": "https://www.axios.com/local/scottsdale/2026/11/17/scottsdale-artwalk-funding-old-town-galleries"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://experiencescottsdale.com/stories/post/how-to-artwalk"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900203,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-scottsdale-museum-of-contemporary-art-smoca",
+  "acquired_via": "claude-research",
+  "name": "Scottsdale Museum of Contemporary Art (SMoCA)",
+  "venue": "Scottsdale Museum of Contemporary Art (SMoCA)",
+  "category": "art",
+  "address": "7374 E. Second St., Scottsdale, AZ 85251",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "zip": "85251",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "best_nights": "Thursdays open until 7 p.m.",
+  "website": "https://smoca.org",
+  "tags": [
+   "art",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "scottsdalearts.org",
+  "source_url": "https://scottsdalearts.org/explore-scottsdale-arts/smoca/",
+  "ticket_url": "https://smoca.org",
+  "sources": [
+   {
+    "curator": "Scottsdale Arts",
+    "url": "https://scottsdalearts.org/explore-scottsdale-arts/smoca/"
+   },
+   {
+    "curator": "Scottsdale Arts",
+    "url": "https://scottsdalearts.org/our-story/news-press/posts/2026-nr-mark-plus-making/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900204,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-western-spirit-scottsdale-s-museum-of-the-west",
+  "acquired_via": "claude-research",
+  "name": "Western Spirit: Scottsdale's Museum of the West",
+  "venue": "Western Spirit: Scottsdale's Museum of the West",
+  "category": "art",
+  "address": "3830 N. Marshall Way, Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "best_nights": "Extended Thursdays to 8 p.m. (Nov-Apr)",
+  "website": "https://westernspirit.org",
+  "tags": [
+   "art",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/listing/western-spirit%3A-scottsdales-museum-of-the-west/48363/",
+  "ticket_url": "https://westernspirit.org",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/listing/western-spirit%3A-scottsdales-museum-of-the-west/48363/"
+   },
+   {
+    "curator": "Western Spirit",
+    "url": "https://westernspirit.org/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900205,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-wilde-meyer-gallery",
+  "acquired_via": "claude-research",
+  "name": "Wilde Meyer Gallery",
+  "venue": "Wilde Meyer Gallery",
+  "category": "art",
+  "address": "4142 N. Marshall Way, Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "ticket_url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900206,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-berdena-s",
+  "acquired_via": "claude-research",
+  "name": "Berdena's",
+  "venue": "Berdena's",
+  "category": "coffee",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "yahoo.com",
+  "source_url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html",
+  "ticket_url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html",
+  "sources": [
+   {
+    "curator": "Arizona Republic / azcentral",
+    "url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-coffee-culture"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900207,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-cartel-coffee-lab-old-town",
+  "acquired_via": "claude-research",
+  "name": "Cartel Coffee Lab (Old Town)",
+  "venue": "Cartel Coffee Lab (Old Town)",
+  "category": "coffee",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/scottsdales-coffee-culture",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/scottsdales-coffee-culture",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-coffee-culture"
+   },
+   {
+    "curator": "Abroad with Ash",
+    "url": "https://www.abroadwithash.com/5-best-coffee-shops-in-scottsdale/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900208,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-sip-coffee-beer-house",
+  "acquired_via": "claude-research",
+  "name": "Sip Coffee & Beer House",
+  "venue": "Sip Coffee & Beer House",
+  "category": "coffee",
+  "also": [
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "abroadwithash.com",
+  "source_url": "https://www.abroadwithash.com/5-best-coffee-shops-in-scottsdale/",
+  "ticket_url": "https://www.abroadwithash.com/5-best-coffee-shops-in-scottsdale/",
+  "sources": [
+   {
+    "curator": "Abroad with Ash",
+    "url": "https://www.abroadwithash.com/5-best-coffee-shops-in-scottsdale/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900209,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-yellow-spruce-roasters",
+  "acquired_via": "claude-research",
+  "name": "Yellow Spruce Roasters",
+  "venue": "Yellow Spruce Roasters",
+  "category": "coffee",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "abroadwithash.com",
+  "source_url": "https://www.abroadwithash.com/5-best-coffee-shops-in-scottsdale/",
+  "ticket_url": "https://www.abroadwithash.com/5-best-coffee-shops-in-scottsdale/",
+  "sources": [
+   {
+    "curator": "Abroad with Ash",
+    "url": "https://www.abroadwithash.com/5-best-coffee-shops-in-scottsdale/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900210,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-barrio-queen",
+  "acquired_via": "claude-research",
+  "name": "Barrio Queen",
+  "venue": "Barrio Queen",
+  "category": "food",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican",
+  "tags": [
+   "food",
+   "mexican",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/?p=40527122",
+  "ticket_url": "https://www.phoenixnewtimes.com/?p=40527122",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40527122"
+   },
+   {
+    "curator": "OpenTable",
+    "url": "https://www.opentable.com/features/best-restaurants-with-handcrafted-cocktails-old-town-scottsdale-az"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900211,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-beginner-s-luck",
+  "acquired_via": "claude-research",
+  "name": "Beginner's Luck",
+  "venue": "Beginner's Luck",
+  "category": "food",
+  "also": [
+   "coffee"
+  ],
+  "address": "7240 E. Main St., Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "all-day American / brunch",
+  "tags": [
+   "food",
+   "all-day american / brunch",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "yahoo.com",
+  "source_url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html",
+  "ticket_url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html",
+  "sources": [
+   {
+    "curator": "Arizona Republic / azcentral",
+    "url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/locally-owned-restaurants/"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/citizen-public-house-chef-to-open-scottsdale-restaurant-at-piccolo-virtu-18127137/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900212,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-bourbon-bones-chophouse",
+  "acquired_via": "claude-research",
+  "name": "Bourbon & Bones Chophouse",
+  "venue": "Bourbon & Bones Chophouse",
+  "category": "food",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "steakhouse",
+  "tags": [
+   "food",
+   "steakhouse",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "opentable.com",
+  "source_url": "https://opentable.com/features/best-casual-restaurants-old-town-scottsdale-az",
+  "ticket_url": "https://opentable.com/features/best-casual-restaurants-old-town-scottsdale-az",
+  "sources": [
+   {
+    "curator": "Infatuation-area search / OpenTable",
+    "url": "https://opentable.com/features/best-casual-restaurants-old-town-scottsdale-az"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Citation weak: described in a search summary whose exact source page among the OpenTable/Old Town results is uncertain - re-verify.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900213,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-cafe-monarch",
+  "acquired_via": "claude-research",
+  "name": "Cafe Monarch",
+  "venue": "Cafe Monarch",
+  "category": "food",
+  "address": "6939 E. First Ave., Scottsdale",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Fine dining (romantic)",
+  "tags": [
+   "food",
+   "fine dining (romantic)",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times 12 best Scottsdale",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+   },
+   {
+    "curator": "Arizona Republic / azcentral",
+    "url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900214,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-cien-agaves-tacos-tequila",
+  "acquired_via": "claude-research",
+  "name": "Cien Agaves Tacos & Tequila",
+  "venue": "Cien Agaves Tacos & Tequila",
+  "category": "food",
+  "also": [
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (tacos & tequila)",
+  "tags": [
+   "food",
+   "mexican (tacos & tequila)",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "opentable.com",
+  "source_url": "https://www.opentable.com/features/best-restaurants-with-handcrafted-cocktails-old-town-scottsdale-az",
+  "ticket_url": "https://www.opentable.com/features/best-restaurants-with-handcrafted-cocktails-old-town-scottsdale-az",
+  "sources": [
+   {
+    "curator": "OpenTable",
+    "url": "https://www.opentable.com/features/best-restaurants-with-handcrafted-cocktails-old-town-scottsdale-az"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900215,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-citizen-public-house",
+  "acquired_via": "claude-research",
+  "name": "Citizen Public House",
+  "venue": "Citizen Public House",
+  "category": "food",
+  "also": [
+   "happyhour",
+   "nightlife"
+  ],
+  "address": "7111 E. Fifth Ave., Scottsdale",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Gastropub (chopped salad, burgers)",
+  "tags": [
+   "food",
+   "gastropub (chopped salad, burgers)",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times 12 best Scottsdale",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/listing/citizen-public-house/44673/amp/"
+   },
+   {
+    "curator": "The Infatuation",
+    "url": "https://theinfatuation.com/scottsdale/guides/best-restaurants-scottsdale"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900216,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-daily-dose-old-town",
+  "acquired_via": "claude-research",
+  "name": "Daily Dose Old Town",
+  "venue": "Daily Dose Old Town",
+  "category": "food",
+  "also": [
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American brunch / bar & grill",
+  "tags": [
+   "food",
+   "american brunch / bar & grill",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/scottsdales-woman-owned-restaurants/",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/scottsdales-woman-owned-restaurants/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-woman-owned-restaurants/"
+   },
+   {
+    "curator": "Foursquare Schmooze list",
+    "url": "https://lv.foursquare.com/jeanineb8388316/list/schmoozes-best-of-old-town"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900217,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-drake-s-hollywood",
+  "acquired_via": "claude-research",
+  "name": "Drake's Hollywood",
+  "venue": "Drake's Hollywood",
+  "category": "food",
+  "address": "Scottsdale Rd & First St (former Buca di Beppo), Scottsdale",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Steakhouse",
+  "tags": [
+   "food",
+   "steakhouse",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/old-hollywood-style-dining-is-coming-to-old-town-scottsdale-22664211/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/old-hollywood-style-dining-is-coming-to-old-town-scottsdale-22664211/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times opening story",
+    "url": "https://www.phoenixnewtimes.com/food-drink/old-hollywood-style-dining-is-coming-to-old-town-scottsdale-22664211/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Brand-new (Nov 2026) glam steakhouse; may skew touristy — no review yet.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900218,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-the-ends",
+  "acquired_via": "claude-research",
+  "name": "The Ends",
+  "venue": "The Ends",
+  "category": "food",
+  "address": "7137 E. Stetson Dr., Scottsdale",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "food",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Top 50 (special-occasion)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times BoP 2025 Best Restaurant",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2025/food-and-drink/best-restaurant-22738263/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900219,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-fnb",
+  "acquired_via": "claude-research",
+  "name": "FnB",
+  "venue": "FnB",
+  "category": "food",
+  "address": "7125 E. Fifth Ave., #31, Scottsdale",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Arizona farm-driven New American",
+  "website": "https://www.fnbrestaurant.com",
+  "tags": [
+   "food",
+   "arizona farm-driven new american",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/",
+  "ticket_url": "https://www.fnbrestaurant.com",
+  "sources": [
+   {
+    "curator": "Phoenix New Times 12 best Scottsdale",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-woman-owned-restaurants/"
+   },
+   {
+    "curator": "FnB",
+    "url": "https://www.fnbrestaurant.com/about"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/the-scottsdale-restaurant-bringing-arizona-food-and-wine-to-the-world-9244340/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900220,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-the-herb-box-old-town",
+  "acquired_via": "claude-research",
+  "name": "The Herb Box (Old Town)",
+  "venue": "The Herb Box (Old Town)",
+  "category": "food",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American (cuisine label not stated in snippet)",
+  "tags": [
+   "food",
+   "american (cuisine label not stated in snippet)",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/scottsdales-woman-owned-restaurants/",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/scottsdales-woman-owned-restaurants/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-woman-owned-restaurants/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900221,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-liquor-pig",
+  "acquired_via": "claude-research",
+  "name": "Liquor Pig",
+  "venue": "Liquor Pig",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "7217 E. Fourth Ave., Scottsdale",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "food",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times 12 best Scottsdale",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900222,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-los-olivos-mexican-patio",
+  "acquired_via": "claude-research",
+  "name": "Los Olivos Mexican Patio",
+  "venue": "Los Olivos Mexican Patio",
+  "category": "food",
+  "also": [
+   "happyhour"
+  ],
+  "address": "7328 E. 2nd St., Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Sonoran Mexican",
+  "tags": [
+   "food",
+   "sonoran mexican",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/location/los-olivos-mexican-patio-6482393",
+  "ticket_url": "https://www.phoenixnewtimes.com/location/los-olivos-mexican-patio-6482393",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/los-olivos-mexican-patio-6482393"
+   },
+   {
+    "curator": "The Infatuation",
+    "url": "https://theinfatuation.com/scottsdale/guides/best-restaurants-scottsdale"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900223,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-malee-s-thai-bistro",
+  "acquired_via": "claude-research",
+  "name": "Malee's Thai Bistro",
+  "venue": "Malee's Thai Bistro",
+  "category": "food",
+  "also": [
+   "music"
+  ],
+  "address": "7131 E. Main Street, Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Thai",
+  "genres": [
+   "jazz"
+  ],
+  "best_nights": "Monday evening jazz (older New Times listing)",
+  "tags": [
+   "food",
+   "thai",
+   "jazz",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/?p=40501122",
+  "ticket_url": "https://www.phoenixnewtimes.com/?p=40501122",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40501122"
+   },
+   {
+    "curator": "OpenTable",
+    "url": "https://www.opentable.com/r/malees-thai-bistro-on-main-scottsdale?lang=fr"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40592834"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: A 2025 OpenTable review notes an ownership change and no alcohol service at that time.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900224,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-the-mission",
+  "acquired_via": "claude-research",
+  "name": "The Mission",
+  "venue": "The Mission",
+  "category": "food",
+  "address": "3815 North Brown Avenue, Scottsdale, AZ 85251",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "zip": "85251",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "modern Latin / Mexican",
+  "tags": [
+   "food",
+   "modern latin / mexican",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "opentable.com",
+  "source_url": "https://opentable.com/r/the-mission-old-town-scottsdale",
+  "ticket_url": "https://opentable.com/r/the-mission-old-town-scottsdale",
+  "sources": [
+   {
+    "curator": "OpenTable",
+    "url": "https://opentable.com/r/the-mission-old-town-scottsdale"
+   },
+   {
+    "curator": "Afar",
+    "url": "https://www.afar.com/places/the-mission-scottsdale?p=33"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40527122"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900225,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-pink-pony",
+  "acquired_via": "claude-research",
+  "name": "Pink Pony",
+  "venue": "Pink Pony",
+  "category": "food",
+  "address": "3831 N. Scottsdale Rd., Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "steakhouse / New American",
+  "tags": [
+   "food",
+   "steakhouse / new american",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/location/pink-pony-6476785",
+  "ticket_url": "https://www.phoenixnewtimes.com/location/pink-pony-6476785",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/pink-pony-6476785"
+   },
+   {
+    "curator": "Wanderlog",
+    "url": "https://wanderlog.com/place/details/1239422"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Multiple closures/reopenings (2016 closure, later reopening under Mark Shugrue) - current status unverified.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900226,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-pistoleros-parrilla-pisto-lounge",
+  "acquired_via": "claude-research",
+  "name": "Pistoleros Parrilla / Pisto Lounge",
+  "venue": "Pistoleros Parrilla / Pisto Lounge",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican steakhouse",
+  "tags": [
+   "food",
+   "mexican steakhouse",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/?p=155411",
+  "ticket_url": "https://www.phoenixmag.com/?p=155411",
+  "sources": [
+   {
+    "curator": "Phoenix Magazine",
+    "url": "https://www.phoenixmag.com/?p=155411"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/media/news-releases/post/whats-new-in-scottsdale-ariz-winter-26/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900227,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-pizzeria-virt",
+  "acquired_via": "claude-research",
+  "name": "Pizzeria Virtù",
+  "venue": "Pizzeria Virtù",
+  "category": "food",
+  "address": "6952 E. Main St., Scottsdale",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Italian (wood-fired pizza)",
+  "tags": [
+   "food",
+   "italian (wood-fired pizza)",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-pizza-40698188/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-pizza-40698188/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Best Pizza",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-pizza-40698188/"
+   },
+   {
+    "curator": "Phoenix New Times Top 50",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times 12 best Scottsdale",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900228,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-pizzeria-virtu",
+  "acquired_via": "claude-research",
+  "name": "Pizzeria Virtu",
+  "venue": "Pizzeria Virtu",
+  "category": "food",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Neapolitan pizza",
+  "tags": [
+   "food",
+   "neapolitan pizza",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "opentable.com",
+  "source_url": "https://www.opentable.com/features/best-restaurants-for-people-watching-old-town-scottsdale-az?lang=es",
+  "ticket_url": "https://www.opentable.com/features/best-restaurants-for-people-watching-old-town-scottsdale-az?lang=es",
+  "sources": [
+   {
+    "curator": "Search snippet (Infatuation query)",
+    "url": "https://www.opentable.com/features/best-restaurants-for-people-watching-old-town-scottsdale-az?lang=es"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Citation weak (search-summary attribution uncertain). Gio Osso's concepts have moved (Beginner's Luck now occupies the old Piccolo Virtu space; Osso's fine dining is in the Bespoke Inn) - verify current address/status.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900229,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-ponderosa-house",
+  "acquired_via": "claude-research",
+  "name": "Ponderosa House",
+  "venue": "Ponderosa House",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "Indian School Rd & Marshall Way, Scottsdale",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "'Arizona-born' food",
+  "tags": [
+   "food",
+   "'arizona-born' food",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/new-scottsdale-restaurant-is-the-locals-spot-old-town-needed-40684129/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/new-scottsdale-restaurant-is-the-locals-spot-old-town-needed-40684129/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times review",
+    "url": "https://www.phoenixnewtimes.com/food-drink/new-scottsdale-restaurant-is-the-locals-spot-old-town-needed-40684129/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 (historic restaurant listing)",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-historic-restaurant-40698038/"
+   },
+   {
+    "curator": "Phoenix Magazine",
+    "url": "https://www.phoenixmag.com/?p=155411"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900230,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-shiso",
+  "acquired_via": "claude-research",
+  "name": "Shiso",
+  "venue": "Shiso",
+  "category": "food",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Japanese (sushi, noodles)",
+  "tags": [
+   "food",
+   "japanese (sushi, noodles)",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/?p=155411",
+  "ticket_url": "https://www.phoenixmag.com/?p=155411",
+  "sources": [
+   {
+    "curator": "Phoenix Magazine",
+    "url": "https://www.phoenixmag.com/?p=155411"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: New in the former Drunk Munk space - unproven.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900231,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-sugar-bowl",
+  "acquired_via": "claude-research",
+  "name": "Sugar Bowl",
+  "venue": "Sugar Bowl",
+  "category": "food",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "ice cream / dessert parlor",
+  "tags": [
+   "food",
+   "ice cream / dessert parlor",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/things-to-do/old-town-scottsdale/",
+  "ticket_url": "https://www.visitphoenix.com/things-to-do/old-town-scottsdale/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/things-to-do/old-town-scottsdale/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Classic but tourist-heavy.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900232,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-zinqu",
+  "acquired_via": "claude-research",
+  "name": "Zinqué",
+  "venue": "Zinqué",
+  "category": "food",
+  "also": [
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "French",
+  "tags": [
+   "food",
+   "french",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "opentable.com",
+  "source_url": "https://www.opentable.com/features/best-restaurants-with-handcrafted-cocktails-old-town-scottsdale-az",
+  "ticket_url": "https://www.opentable.com/features/best-restaurants-with-handcrafted-cocktails-old-town-scottsdale-az",
+  "sources": [
+   {
+    "curator": "OpenTable",
+    "url": "https://www.opentable.com/features/best-restaurants-with-handcrafted-cocktails-old-town-scottsdale-az"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Parisian-style cafe brand; touristy-chic; chain status not confirmed in sources seen.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900233,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-old-town-scottsdale-farmers-market",
+  "acquired_via": "claude-research",
+  "name": "Old Town Scottsdale Farmers Market",
+  "venue": "Old Town Scottsdale Farmers Market",
+  "category": "market",
+  "also": [
+   "community"
+  ],
+  "address": "3806 N. Brown Ave (historic); moving to City Hall surface lot, 75th St & Bennie Gonzales Way",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 8,
+  "endHour": 13,
+  "time": "8:00 AM",
+  "end": "1:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "best_nights": "Saturday mornings (Oct-spring season)",
+  "tags": [
+   "market",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "scottsdaleaz.gov",
+  "source_url": "https://www.scottsdaleaz.gov/news/details/scottsdale-farmers-market-finds-new-home-at-city-hall",
+  "ticket_url": "https://www.scottsdaleaz.gov/news/details/scottsdale-farmers-market-finds-new-home-at-city-hall",
+  "sources": [
+   {
+    "curator": "City of Scottsdale",
+    "url": "https://www.scottsdaleaz.gov/news/details/scottsdale-farmers-market-finds-new-home-at-city-hall"
+   },
+   {
+    "curator": "Edible Phoenix",
+    "url": "https://ediblephoenix.ediblecommunities.com/guide/old-town-scottsdale-farmers-market"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/old-town-scottsdale-farmers-market-7710282/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Location in flux - city approved move to City Hall lot; confirm current site.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900234,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-cowboy-whiskey-saloon",
+  "acquired_via": "claude-research",
+  "name": "Cowboy Whiskey Saloon",
+  "venue": "Cowboy Whiskey Saloon",
+  "category": "music",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "country"
+  ],
+  "tags": [
+   "music",
+   "country",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/music/now-open-cowboy-whiskey-saloon-in-scottsdale-6622308/",
+  "ticket_url": "https://www.phoenixnewtimes.com/music/now-open-cowboy-whiskey-saloon-in-scottsdale-6622308/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/music/now-open-cowboy-whiskey-saloon-in-scottsdale-6622308/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Only an older 'now open' report seen - current status unverified.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900235,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-dierks-bentley-s-whiskey-row",
+  "acquired_via": "claude-research",
+  "name": "Dierks Bentley's Whiskey Row",
+  "venue": "Dierks Bentley's Whiskey Row",
+  "category": "music",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "country"
+  ],
+  "tags": [
+   "music",
+   "country",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/top-country-bars-in-scottsdale/amp",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/top-country-bars-in-scottsdale/amp",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/top-country-bars-in-scottsdale/amp"
+   },
+   {
+    "curator": "Whiskey Row",
+    "url": "https://dierkswhiskeyrow.com/scottsdale-az"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Multi-city country bar brand; kept as one of only a few Old Town live-country stages. | borderline: Celebrity-branded chain in the club corridor - touristy.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900236,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-kazimierz-wine-whiskey-bar",
+  "acquired_via": "claude-research",
+  "name": "Kazimierz Wine & Whiskey Bar",
+  "venue": "Kazimierz Wine & Whiskey Bar",
+  "category": "music",
+  "also": [
+   "nightlife"
+  ],
+  "address": "7137 E. Stetson Drive, Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "jazz",
+   "Latin"
+  ],
+  "best_nights": "Live music nightly after 9 p.m. (2018 report)",
+  "website": "kazbar.net (as listed; unverified)",
+  "tags": [
+   "music",
+   "jazz",
+   "latin",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/music/a-field-guide-to-the-valleys-jazz-clubs-11395551",
+  "ticket_url": "kazbar.net (as listed; unverified)",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/music/a-field-guide-to-the-valleys-jazz-clubs-11395551"
+   },
+   {
+    "curator": "KTAR",
+    "url": "https://ktar.com/arizona-news/scottsdales-kazimierz-bar-closed-last-fall-after-15-years-reopens-thursday"
+   },
+   {
+    "curator": "Jazz Near You",
+    "url": "https://www.jazznearyou.com/usa/venue/kazimierz-world-wine-bar"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Newest confirmation of programming is 2018-2019 - current status needs checking.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900237,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-not-my-first-rodeo",
+  "acquired_via": "claude-research",
+  "name": "Not My First Rodeo",
+  "venue": "Not My First Rodeo",
+  "category": "music",
+  "also": [
+   "food",
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Southern",
+  "genres": [
+   "country"
+  ],
+  "tags": [
+   "music",
+   "southern",
+   "country",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/restaurants/new-scottsdale-country-bar-not-my-first-rodeo-opens-in-old-town-20803894",
+  "ticket_url": "https://www.phoenixnewtimes.com/restaurants/new-scottsdale-country-bar-not-my-first-rodeo-opens-in-old-town-20803894",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/restaurants/new-scottsdale-country-bar-not-my-first-rodeo-opens-in-old-town-20803894"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Themed newer country bar - check it holds up.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900238,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-old-town-tavern",
+  "acquired_via": "claude-research",
+  "name": "Old Town Tavern",
+  "venue": "Old Town Tavern",
+  "category": "music",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "rock",
+   "classic rock"
+  ],
+  "best_nights": "Saturdays (New Times); reviews say live music nightly",
+  "tags": [
+   "music",
+   "rock",
+   "classic rock",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/?p=40545173",
+  "ticket_url": "https://www.phoenixnewtimes.com/?p=40545173",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40545173"
+   },
+   {
+    "curator": "Foursquare Schmooze list",
+    "url": "https://lv.foursquare.com/jeanineb8388316/list/schmoozes-best-of-old-town"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900239,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-rusty-spur-saloon",
+  "acquired_via": "claude-research",
+  "name": "Rusty Spur Saloon",
+  "venue": "Rusty Spur Saloon",
+  "category": "music",
+  "also": [
+   "nightlife"
+  ],
+  "address": "7245 E. Main St., Scottsdale, AZ",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "country",
+   "honky-tonk"
+  ],
+  "best_nights": "Live country seven nights; Friday nights rowdiest (Experience Scottsdale)",
+  "tags": [
+   "music",
+   "country",
+   "honky-tonk",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/listing/rusty-spur-saloon/21880/",
+  "ticket_url": "https://www.experiencescottsdale.com/listing/rusty-spur-saloon/21880/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/listing/rusty-spur-saloon/21880/"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900240,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-almost-famous",
+  "acquired_via": "claude-research",
+  "name": "Almost Famous",
+  "venue": "Almost Famous",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "house",
+   "EDM"
+  ],
+  "best_nights": "Fri-Sat 10:15 PM-2 AM",
+  "tags": [
+   "nightlife",
+   "house",
+   "edm",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "scottsdalenights.com",
+  "source_url": "https://scottsdalenights.com/almost-famous",
+  "ticket_url": "https://scottsdalenights.com/almost-famous",
+  "sources": [
+   {
+    "curator": "Scottsdale Nights",
+    "url": "https://scottsdalenights.com/almost-famous"
+   },
+   {
+    "curator": "Discotech",
+    "url": "https://app.discotech.me/articles/best-nightclubs-in-old-town-scottsdale--phoenix-scottsdale"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Old Town club; the house-music pick among the clubs but still club-district.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900241,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-az-88",
+  "acquired_via": "claude-research",
+  "name": "AZ/88",
+  "venue": "AZ/88",
+  "category": "nightlife",
+  "also": [
+   "food",
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American",
+  "tags": [
+   "nightlife",
+   "american",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/az-88-6496388",
+  "ticket_url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/az-88-6496388",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/az-88-6496388"
+   },
+   {
+    "curator": "The Infatuation",
+    "url": "https://theinfatuation.com/scottsdale/guides/best-restaurants-scottsdale"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-best-cocktails/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900242,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-the-beverly",
+  "acquired_via": "claude-research",
+  "name": "The Beverly",
+  "venue": "The Beverly",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "nightlife",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "marissa-hill.squarespace.com",
+  "source_url": "https://marissa-hill.squarespace.com/blog/best-cocktail-bars-old-town-scottsdale",
+  "ticket_url": "https://marissa-hill.squarespace.com/blog/best-cocktail-bars-old-town-scottsdale",
+  "sources": [
+   {
+    "curator": "Marissa Hill blog",
+    "url": "https://marissa-hill.squarespace.com/blog/best-cocktail-bars-old-town-scottsdale"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900243,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-bottled-blonde",
+  "acquired_via": "claude-research",
+  "name": "Bottled Blonde",
+  "venue": "Bottled Blonde",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "DJ"
+  ],
+  "tags": [
+   "nightlife",
+   "dj",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Entertainment District bro-bar/club; chain status not verified in sources.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900244,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-cake-nightclub",
+  "acquired_via": "claude-research",
+  "name": "Cake Nightclub",
+  "venue": "Cake Nightclub",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "club / Top 40",
+   "EDM",
+   "hip hop"
+  ],
+  "tags": [
+   "nightlife",
+   "club / top 40",
+   "edm",
+   "hip hop",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "ticket_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times best nightclubs & dance spots",
+    "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+   },
+   {
+    "curator": "Discotech",
+    "url": "https://app.discotech.me/articles/best-edm-nightclubs-in-old-town-scottsdale--phoenix-scottsdale"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Older NT guide; status unconfirmed; Entertainment District club may skew touristy.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900245,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-coach-house",
+  "acquired_via": "claude-research",
+  "name": "Coach House",
+  "venue": "Coach House",
+  "category": "nightlife",
+  "also": [
+   "vista",
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "dive"
+  ],
+  "best_nights": "Mid-Nov to New Year's for the holiday lights",
+  "tags": [
+   "nightlife",
+   "dive",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://experiencescottsdale.com/stories/post/cheers-for-the-coach-house",
+  "ticket_url": "https://experiencescottsdale.com/stories/post/cheers-for-the-coach-house",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://experiencescottsdale.com/stories/post/cheers-for-the-coach-house"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900246,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-cottontail-lounge",
+  "acquired_via": "claude-research",
+  "name": "Cottontail Lounge",
+  "venue": "Cottontail Lounge",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "DJ"
+  ],
+  "tags": [
+   "nightlife",
+   "dj",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/the-vip-nightclub-experience",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/the-vip-nightclub-experience",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/the-vip-nightclub-experience"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: VIP bottle-service lounge - touristy.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900247,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-el-hefe",
+  "acquired_via": "claude-research",
+  "name": "El Hefe",
+  "venue": "El Hefe",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "club",
+   "dance",
+   "DJ"
+  ],
+  "tags": [
+   "nightlife",
+   "club",
+   "dance",
+   "dj",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "ticket_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times best nightclubs & dance spots",
+    "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Older NT guide; status unconfirmed; Saddlebag Trail party bar, touristy lean.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900248,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-giligin-s",
+  "acquired_via": "claude-research",
+  "name": "Giligin's",
+  "venue": "Giligin's",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "bar food (burgers, French dip)",
+  "genres": [
+   "dive"
+  ],
+  "tags": [
+   "nightlife",
+   "bar food (burgers, french dip)",
+   "dive",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900249,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-goldwater-brewing-co",
+  "acquired_via": "claude-research",
+  "name": "Goldwater Brewing Co.",
+  "venue": "Goldwater Brewing Co.",
+  "category": "nightlife",
+  "also": [
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "brewery / taproom"
+  ],
+  "tags": [
+   "nightlife",
+   "brewery / taproom",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900250,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-hi-fi-kitchen-cocktails",
+  "acquired_via": "claude-research",
+  "name": "Hi-Fi Kitchen & Cocktails",
+  "venue": "Hi-Fi Kitchen & Cocktails",
+  "category": "nightlife",
+  "also": [
+   "music"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "live bands",
+   "DJ"
+  ],
+  "website": "hifibars.com (as listed)",
+  "tags": [
+   "nightlife",
+   "live bands",
+   "dj",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+  "ticket_url": "hifibars.com (as listed)",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+   },
+   {
+    "curator": "Scottsdale Nights",
+    "url": "https://scottsdalenights.com/hifi"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Entertainment District bottle-service club - touristy club scene, but books real live shows.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900251,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-the-hot-chick",
+  "acquired_via": "claude-research",
+  "name": "The Hot Chick",
+  "venue": "The Hot Chick",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "nightlife",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Entertainment District party bar - touristy.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900252,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-the-madam",
+  "acquired_via": "claude-research",
+  "name": "The Madam",
+  "venue": "The Madam",
+  "category": "nightlife",
+  "also": [
+   "music"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "jazz"
+  ],
+  "tags": [
+   "nightlife",
+   "jazz",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "diningout.com",
+  "source_url": "https://diningout.com/phoenix/best-speakeasies-phoenix/",
+  "ticket_url": "https://diningout.com/phoenix/best-speakeasies-phoenix/",
+  "sources": [
+   {
+    "curator": "DiningOut",
+    "url": "https://diningout.com/phoenix/best-speakeasies-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Described as an Old Town speakeasy but OpenTable files it under Central Scottsdale - location uncertain.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900253,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-maya-day-nightclub",
+  "acquired_via": "claude-research",
+  "name": "Maya Day + Nightclub",
+  "venue": "Maya Day + Nightclub",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "EDM",
+   "pool party"
+  ],
+  "best_nights": "Weekend day parties from noon (Float Fridays / Soaked Saturdays)",
+  "tags": [
+   "nightlife",
+   "edm",
+   "pool party",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/the-vip-nightclub-experience",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/the-vip-nightclub-experience",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/the-vip-nightclub-experience"
+   },
+   {
+    "curator": "Discotech",
+    "url": "https://app.discotech.me/phoenix-scottsdale/maya-dayclub"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Vegas-style pool dayclub - bachelorette/tourist magnet.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900254,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-mother-tucker-s-tavern",
+  "acquired_via": "claude-research",
+  "name": "Mother Tucker's Tavern",
+  "venue": "Mother Tucker's Tavern",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "retro rock & roll"
+  ],
+  "tags": [
+   "nightlife",
+   "retro rock & roll",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/media/news-releases/post/whats-new-in-scottsdale-ariz-winter-26/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Newer Entertainment District bar - dive-styled but in the club corridor.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900255,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-pattie-s-first-avenue-lounge",
+  "acquired_via": "claude-research",
+  "name": "Pattie's First Avenue Lounge",
+  "venue": "Pattie's First Avenue Lounge",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "dive"
+  ],
+  "tags": [
+   "nightlife",
+   "dive",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40410226"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900256,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-pretty-please-lounge",
+  "acquired_via": "claude-research",
+  "name": "Pretty Please Lounge",
+  "venue": "Pretty Please Lounge",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "club"
+  ],
+  "tags": [
+   "nightlife",
+   "club",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "ticket_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times best nightclubs & dance spots",
+    "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Older NT guide; status unconfirmed.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900257,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-riot-house",
+  "acquired_via": "claude-research",
+  "name": "Riot House",
+  "venue": "Riot House",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "EDM",
+   "DJ"
+  ],
+  "tags": [
+   "nightlife",
+   "edm",
+   "dj",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "scottsdalenights.com",
+  "source_url": "https://scottsdalenights.com/riothouse",
+  "ticket_url": "https://scottsdalenights.com/riothouse",
+  "sources": [
+   {
+    "curator": "Scottsdale Nights",
+    "url": "https://scottsdalenights.com/riothouse"
+   },
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/the-vip-nightclub-experience"
+   },
+   {
+    "curator": "Riot House",
+    "url": "https://riothouse.com/upcoming-events/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: South Beach-themed Entertainment District club - touristy bro-club.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900258,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-tt-roadhouse",
+  "acquired_via": "claude-research",
+  "name": "TT Roadhouse",
+  "venue": "TT Roadhouse",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "dive"
+  ],
+  "tags": [
+   "nightlife",
+   "dive",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Experience Scottsdale says it sits away from the busy centre - may be outside the Old Town box; address not seen.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900259,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-wasted-grain",
+  "acquired_via": "claude-research",
+  "name": "Wasted Grain",
+  "venue": "Wasted Grain",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "DJ"
+  ],
+  "tags": [
+   "nightlife",
+   "dj",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "experiencescottsdale.com",
+  "source_url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+  "ticket_url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+  "sources": [
+   {
+    "curator": "Experience Scottsdale",
+    "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: One of Old Town's largest indoor/outdoor party bars - bro scene.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900260,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-the-grapevine",
+  "acquired_via": "claude-research",
+  "name": "The Grapevine",
+  "venue": "The Grapevine",
+  "category": "openmic",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 23,
+  "time": "7:00 PM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "karaoke"
+  ],
+  "tags": [
+   "openmic",
+   "karaoke",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "lv.foursquare.com",
+  "source_url": "https://lv.foursquare.com/jeanineb8388316/list/schmoozes-best-of-old-town",
+  "ticket_url": "https://lv.foursquare.com/jeanineb8388316/list/schmoozes-best-of-old-town",
+  "sources": [
+   {
+    "curator": "Foursquare Schmooze list",
+    "url": "https://lv.foursquare.com/jeanineb8388316/list/schmoozes-best-of-old-town"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Cited only via a Foursquare user list.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900261,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-scottsdale-center-for-the-performing-arts",
+  "acquired_via": "claude-research",
+  "name": "Scottsdale Center for the Performing Arts",
+  "venue": "Scottsdale Center for the Performing Arts",
+  "category": "theater",
+  "also": [
+   "music",
+   "film"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 22,
+  "time": "7:00 PM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "theater",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "scottsdalearts.org",
+  "source_url": "https://scottsdalearts.org/our-story/news-press/posts/2026-nr-christina-brungardt/",
+  "ticket_url": "https://scottsdalearts.org/our-story/news-press/posts/2026-nr-christina-brungardt/",
+  "sources": [
+   {
+    "curator": "Scottsdale Arts",
+    "url": "https://scottsdalearts.org/our-story/news-press/posts/2026-nr-christina-brungardt/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900262,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-cielito",
+  "acquired_via": "claude-research",
+  "name": "Cielito",
+  "venue": "Cielito",
+  "category": "vista",
+  "also": [
+   "food",
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican",
+  "tags": [
+   "vista",
+   "mexican",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/?p=155411",
+  "ticket_url": "https://www.phoenixmag.com/?p=155411",
+  "sources": [
+   {
+    "curator": "Phoenix Magazine",
+    "url": "https://www.phoenixmag.com/?p=155411"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: New hotel rooftop (AC Scottsdale Old Town) - unproven.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900263,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-old-rift-canopy-scottsdale-old-town-rooftop",
+  "acquired_via": "claude-research",
+  "name": "Rift (Canopy Scottsdale Old Town rooftop)",
+  "venue": "Rift (Canopy Scottsdale Old Town rooftop)",
+  "category": "vista",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Old Town Scottsdale",
+  "zone": "old-town-scottsdale",
+  "city": "Scottsdale",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "vista",
+   "old town scottsdale",
+   "scottsdale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ }
+]

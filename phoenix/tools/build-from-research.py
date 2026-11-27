@@ -106,11 +106,28 @@ for f in files:
     rejects += [{**r, "found_by": agent} for r in j.get("rejects", [])]
     blocked += [{**b, "found_by": agent} for b in j.get("blocked_sources", [])]
 
-# a reject (closed) beats a candidate with the same name in the same zone
-closed = {(zone_key(r.get("zone")), norm(r.get("name"))) for r in rejects}
-for (zk, k) in closed:
+# a reject (closed / not open) beats a candidate with the same name in the same zone: TASTE.md rule 8 says a
+# permanently closed room is not a standing pin. It is removed from the candidate file and stays listed under
+# "Rejects" in REVIEW-FLAGGED.md with its evidence, so nothing disappears silently.
+removed_closed = []
+for r in rejects:
+    zk, k = zone_key(r.get("zone")), norm(r.get("name"))
     if zk in cand and k in cand[zk]:
-        cand[zk][k]["borderline_note"] = ("research also lists it as closed/rejected — confirm. " + cand[zk][k]["borderline_note"]).strip()
+        removed_closed.append((BY_KEY[zk]["name"], cand[zk].pop(k)["name"]))
+        r["was_candidate"] = True
+
+# one venue cited for two zones: keep it in the higher-priority zone, note the other (bbox check settles it)
+first = {}
+for z in ZONES:
+    for k in list(cand.get(z["key"], {})):
+        if k in first:
+            keep = cand[first[k]][k]
+            keep["borderline_note"] = (keep["borderline_note"] + f" / also cited for {z['name']} — zone settled by the geocode box check").strip(" /")
+            for c in cand[z["key"]].pop(k)["cited_by"]:
+                if all(x["url"] != c["url"] for x in keep["cited_by"]):
+                    keep["cited_by"].append(c)
+        else:
+            first[k] = z["key"]
 
 # ── write the inputs ─────────────────────────────────────────────────────────
 os.makedirs(os.path.join(ROOT, "data", "candidates"), exist_ok=True)
@@ -127,7 +144,9 @@ for z in ZONES:
                 if all(y["url"] != x["url"] for y in c["cited_by"]):
                     c["cited_by"].append(x)
         rows.append(c)
-    rows += [c for k, c in old.items() if k not in cand.get(z["key"], {})]
+    # keep only what GroundControl mined later; research rows are rebuilt from the research files every run
+    gone = {norm(n) for _, n in removed_closed}
+    rows += [c for k, c in old.items() if k not in cand.get(z["key"], {}) and c.get("acquired_via") == "curator-mine" and k not in gone]
     json.dump({"zone": z["key"], "name": z["name"], "gate": z["gate"], "updated": TODAY, "candidates": rows},
               open(p, "w"), indent=1, ensure_ascii=False)
 
@@ -169,7 +188,8 @@ R = ["# Phoenix — flagged for Adam's review", "",
      "evidence before anything ships. Glendale's full list also gets its own Q&A pass after the first run.", "",
      f"- **{len(chains)}** chains (`chain: true`) — standout-only rule", f"- **{len(border)}** borderline picks",
      f"- **{len(weak)}** weak-evidence rows (no curator citation, or off-taxonomy category)",
-     f"- **{len(rejects)}** rejects the research turned down (closed / out of scope) — listed so nothing is dropped silently", ""]
+     f"- **{len(rejects)}** rejects the research turned down (closed / not open). {len(removed_closed)} of them had also been "
+     f"proposed as candidates and were removed: {', '.join(n for _, n in removed_closed) or 'none'}", ""]
 for title, rows, note in (("Chains", chains, "chain_note"), ("Borderline", border, "borderline_note"), ("Weak evidence", weak, "notes")):
     R += [f"## {title} ({len(rows)})", "", "| zone | venue | category | why it's here | cited by |", "|---|---|---|---|---|"]
     for z, c in rows:

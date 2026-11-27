@@ -1,0 +1,2627 @@
+[
+ {
+  "id": 900097,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-asu-art-museum",
+  "acquired_via": "claude-research",
+  "name": "ASU Art Museum",
+  "venue": "ASU Art Museum",
+  "category": "art",
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900098,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-cartel-coffee-lab-university-dr-original",
+  "acquired_via": "claude-research",
+  "name": "Cartel Coffee Lab (University Dr original)",
+  "venue": "Cartel Coffee Lab (University Dr original)",
+  "category": "coffee",
+  "address": "225 W University Dr #101, Tempe, AZ 85281",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "zip": "85281",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "statepress.com",
+  "source_url": "https://statepress.com/article/2014/04/cartel-coffee-lab",
+  "ticket_url": "https://statepress.com/article/2014/04/cartel-coffee-lab",
+  "sources": [
+   {
+    "curator": "The State Press",
+    "url": "https://statepress.com/article/2014/04/cartel-coffee-lab"
+   },
+   {
+    "curator": "Brian's Coffee Spot",
+    "url": "https://www.brian-coffee-spot.com/2017/01/16/cartel-coffee-lab-tempe"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900099,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-tempe-improv",
+  "acquired_via": "claude-research",
+  "name": "Tempe Improv",
+  "venue": "Tempe Improv",
+  "category": "comedy",
+  "address": "930 E. University Drive, Tempe, AZ 85281",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "zip": "85281",
+  "hour": 19,
+  "endHour": 23,
+  "time": "7:00 PM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "comedy",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "tempetourism.com",
+  "source_url": "https://www.tempetourism.com/?p=79499",
+  "ticket_url": "https://www.tempetourism.com/?p=79499",
+  "sources": [
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://www.tempetourism.com/?p=79499"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/tempe-improv-comedy-theatre-6474011"
+   },
+   {
+    "curator": "The State Press",
+    "url": "https://www.statepress.com/article/2007/04/tempe-improv-adds-second-stage-to-venue"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Near University & Rural - eastern edge of zone.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900100,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-snakes-lattes-tempe",
+  "acquired_via": "claude-research",
+  "name": "Snakes & Lattes Tempe",
+  "venue": "Snakes & Lattes Tempe",
+  "category": "community",
+  "also": [
+   "coffee",
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 9,
+  "endHour": 18,
+  "time": "9:00 AM",
+  "end": "6:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "community",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "aol.com",
+  "source_url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html",
+  "ticket_url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html",
+  "sources": [
+   {
+    "curator": "Arizona Republic / azcentral",
+    "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Multi-location board-game cafe brand; earns a spot as Mill Ave's only big board-game library with coffee + booze - a non-club night option.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900101,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-cafe-lalibela",
+  "acquired_via": "claude-research",
+  "name": "Cafe Lalibela",
+  "venue": "Cafe Lalibela",
+  "category": "food",
+  "address": "849 W. University Dr., Tempe",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Ethiopian",
+  "tags": [
+   "food",
+   "ethiopian",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times 10 best restaurants in Tempe",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+   },
+   {
+    "curator": "Phoenix New Times Top 50 (neighborhood favorites)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900102,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-caffe-boa",
+  "acquired_via": "claude-research",
+  "name": "Caffe Boa",
+  "venue": "Caffe Boa",
+  "category": "food",
+  "address": "398 S. Mill Ave., Tempe",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Italian",
+  "tags": [
+   "food",
+   "italian",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times 10 best restaurants in Tempe (Boan & Crocker, Aug 13 2026)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+   },
+   {
+    "curator": "Phoenix New Times location page",
+    "url": "https://www.phoenixnewtimes.com/location/caffe-boa-6482604/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900103,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-cornish-pasty-co-mill-ave",
+  "acquired_via": "claude-research",
+  "name": "Cornish Pasty Co. (Mill Ave)",
+  "venue": "Cornish Pasty Co. (Mill Ave)",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "425 S Mill Avenue, Suite 111, Tempe, AZ 85281",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "zip": "85281",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Cornish / British pasties (pub)",
+  "tags": [
+   "food",
+   "cornish / british pasties (pub)",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/restaurants/cornish-pasty-co-is-now-open-on-mill-avenue-in-tempe-8147243",
+  "ticket_url": "https://www.phoenixnewtimes.com/restaurants/cornish-pasty-co-is-now-open-on-mill-avenue-in-tempe-8147243",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/restaurants/cornish-pasty-co-is-now-open-on-mill-avenue-in-tempe-8147243"
+   },
+   {
+    "curator": "Downtown Tempe Authority",
+    "url": "https://www.downtowntempe.com/go/cornishpastycomillave"
+   },
+   {
+    "curator": "Mouth by Southwest",
+    "url": "https://mouthbysouthwest.com/2016/03/15/now-open-cornish-pasty-co-in-downtown-tempe"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900104,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-culinary-dropout-tempe",
+  "acquired_via": "claude-research",
+  "name": "Culinary Dropout (Tempe)",
+  "venue": "Culinary Dropout (Tempe)",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American gastropub",
+  "tags": [
+   "food",
+   "american gastropub",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "tempetourism.com",
+  "source_url": "https://tempetourism.com/blog/fun-tempe-bars/",
+  "ticket_url": "https://tempetourism.com/blog/fun-tempe-bars/",
+  "sources": [
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://tempetourism.com/blog/fun-tempe-bars/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Fox Restaurant Concepts multi-location brand; kept only as the large patio/games anchor of the Farmer Arts area per Tempe Tourism. | borderline: Chain; include only if map needs a big-group patio option.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900105,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-daily-jam",
+  "acquired_via": "claude-research",
+  "name": "Daily Jam",
+  "venue": "Daily Jam",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "breakfast / waffles",
+  "tags": [
+   "food",
+   "breakfast / waffles",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096",
+  "ticket_url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900106,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-desert-roots-kitchen",
+  "acquired_via": "claude-research",
+  "name": "Desert Roots Kitchen",
+  "venue": "Desert Roots Kitchen",
+  "category": "food",
+  "address": "414 S. Mill Ave., Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "eclectic / global (New Times: 'reads like a global grocery list')",
+  "tags": [
+   "food",
+   "eclectic / global (new times: 'reads like a global grocery list')",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096",
+  "ticket_url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900107,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-filthy-animal",
+  "acquired_via": "claude-research",
+  "name": "Filthy Animal",
+  "venue": "Filthy Animal",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "740 S. Mill Ave., Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "creative American (jungle-themed)",
+  "tags": [
+   "food",
+   "creative american (jungle-themed)",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/tempe-eatery-named-the-best-new-restaurant-in-the-u-s-40703352/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/tempe-eatery-named-the-best-new-restaurant-in-the-u-s-40703352/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Yelp best new restaurant story",
+    "url": "https://www.phoenixnewtimes.com/food-drink/tempe-eatery-named-the-best-new-restaurant-in-the-u-s-40703352/"
+   },
+   {
+    "curator": "Phoenix Magazine",
+    "url": "https://www.phoenixmag.com/?p=148280"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900108,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-house-of-tricks",
+  "acquired_via": "claude-research",
+  "name": "House of Tricks",
+  "venue": "House of Tricks",
+  "category": "food",
+  "also": [
+   "happyhour"
+  ],
+  "address": "114 E. 7th St., Tempe, AZ 85281",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "zip": "85281",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Contemporary American",
+  "tags": [
+   "food",
+   "contemporary american",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "opentable.com",
+  "source_url": "https://www.opentable.com/r/house-of-tricks-tempe",
+  "ticket_url": "https://www.opentable.com/r/house-of-tricks-tempe",
+  "sources": [
+   {
+    "curator": "OpenTable",
+    "url": "https://www.opentable.com/r/house-of-tricks-tempe"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/restaurants/house-of-tricks-in-tempe-happy-hour-report-card-7798439"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: One Airbnb (HK) listing marks it permanently closed; OpenTable and others show it operating - status needs verification.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900109,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-sexy-burger",
+  "acquired_via": "claude-research",
+  "name": "Sexy Burger",
+  "venue": "Sexy Burger",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "burgers (Wagyu)",
+  "tags": [
+   "food",
+   "burgers (wagyu)",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "mouthbysouthwest.com",
+  "source_url": "https://mouthbysouthwest.com/2025/12/29/top-10-new-restaurants-of-2025-in-the-phoenix-metro-area/",
+  "ticket_url": "https://mouthbysouthwest.com/2025/12/29/top-10-new-restaurants-of-2025-in-the-phoenix-metro-area/",
+  "sources": [
+   {
+    "curator": "Mouth by Southwest",
+    "url": "https://mouthbysouthwest.com/2025/12/29/top-10-new-restaurants-of-2025-in-the-phoenix-metro-area/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: New 2025 Mill Ave concept with a cheeky theme - novelty; status/quality still settling.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900110,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-wild-barbecue",
+  "acquired_via": "claude-research",
+  "name": "Wild Barbecue",
+  "venue": "Wild Barbecue",
+  "category": "food",
+  "address": "601 W. University Dr., Tempe",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Texas-style barbecue with Jordanian influences",
+  "tags": [
+   "food",
+   "texas-style barbecue with jordanian influences",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times 10 best restaurants in Tempe",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900111,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-four-peaks-brewing-8th-street-pub",
+  "acquired_via": "claude-research",
+  "name": "Four Peaks Brewing - 8th Street Pub",
+  "venue": "Four Peaks Brewing - 8th Street Pub",
+  "category": "happyhour",
+  "also": [
+   "nightlife",
+   "food"
+  ],
+  "address": "1340 E. 8th Street, Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 15,
+  "endHour": 18,
+  "time": "3:00 PM",
+  "end": "6:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "brewpub / American",
+  "website": "https://fourpeaks.com/8th-street-pub",
+  "tags": [
+   "happyhour",
+   "brewpub / american",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "tempetourism.com",
+  "source_url": "https://www.tempetourism.com/brews-in-tempe/",
+  "ticket_url": "https://fourpeaks.com/8th-street-pub",
+  "sources": [
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://www.tempetourism.com/brews-in-tempe/"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40410061"
+   },
+   {
+    "curator": "Four Peaks",
+    "url": "https://fourpeaks.com/8th-street-pub"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: 1340 E. 8th St is ~1/2 mile east of ASU, slightly beyond Rural Rd edge.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900112,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-pedal-haus-brewery",
+  "acquired_via": "claude-research",
+  "name": "Pedal Haus Brewery",
+  "venue": "Pedal Haus Brewery",
+  "category": "happyhour",
+  "also": [
+   "nightlife",
+   "music"
+  ],
+  "address": "730 S Mill Ave, Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 15,
+  "endHour": 18,
+  "time": "3:00 PM",
+  "end": "6:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "acoustic",
+   "singer-songwriter"
+  ],
+  "best_nights": "Thursday 6-8 PM Stephen Ashbrook (DTA listing)",
+  "tags": [
+   "happyhour",
+   "acoustic",
+   "singer-songwriter",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "aol.com",
+  "source_url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html",
+  "ticket_url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html",
+  "sources": [
+   {
+    "curator": "Arizona Republic / azcentral",
+    "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+   },
+   {
+    "curator": "Downtown Tempe Authority",
+    "url": "https://downtowntempe.com/do/stephen-ashbrook-live-on-mill"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900113,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-marquee-theatre",
+  "acquired_via": "claude-research",
+  "name": "Marquee Theatre",
+  "venue": "Marquee Theatre",
+  "category": "music",
+  "address": "730 N. Mill Ave., Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "rock",
+   "hip hop",
+   "indie"
+  ],
+  "tags": [
+   "music",
+   "rock",
+   "hip hop",
+   "indie",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "tempetourism.com",
+  "source_url": "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/",
+  "ticket_url": "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/",
+  "sources": [
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/"
+   },
+   {
+    "curator": "Downtown Tempe Authority",
+    "url": "https://www.downtowntempe.com/explore/culture-and-entertainment"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40409035"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900114,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-record-high",
+  "acquired_via": "claude-research",
+  "name": "Record High",
+  "venue": "Record High",
+  "category": "music",
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "vinyl / audiophile records"
+  ],
+  "tags": [
+   "music",
+   "vinyl / audiophile records",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://phoenixnewtimes.com/music/record-stores-in-metro-phoenix-12-best-spots-for-vinyl-collectors-11263390",
+  "ticket_url": "https://phoenixnewtimes.com/music/record-stores-in-metro-phoenix-12-best-spots-for-vinyl-collectors-11263390",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://phoenixnewtimes.com/music/record-stores-in-metro-phoenix-12-best-spots-for-vinyl-collectors-11263390"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: On University Dr west of SR 143 (industrial area) - at or beyond the Priest Dr west edge; current status not confirmed.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900115,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-yucca-tap-room",
+  "acquired_via": "claude-research",
+  "name": "Yucca Tap Room",
+  "venue": "Yucca Tap Room",
+  "category": "music",
+  "also": [
+   "nightlife",
+   "openmic"
+  ],
+  "address": "29 W. Southern Ave., Tempe, AZ 85282",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "zip": "85282",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "punk",
+   "metal",
+   "indie",
+   "rock"
+  ],
+  "best_nights": "Monday open mic (Tempe Tourism); free local/touring shows most nights",
+  "tags": [
+   "music",
+   "punk",
+   "metal",
+   "indie",
+   "rock",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "tempetourism.com",
+  "source_url": "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/",
+  "ticket_url": "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/",
+  "sources": [
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/"
+   },
+   {
+    "curator": "The State Press",
+    "url": "https://www.statepress.com/article/2014/04/yucca-tap-room"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2024/nightlife/best-place-to-see-a-punk-show-20218135"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: 29 W. Southern Ave. is south of Apache Blvd, outside the zone box; included as the essential Tempe music room.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900116,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-414-pub-pizza",
+  "acquired_via": "claude-research",
+  "name": "414 Pub & Pizza",
+  "venue": "414 Pub & Pizza",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "pizza / pub",
+  "tags": [
+   "nightlife",
+   "pizza / pub",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "downtowntempe.com",
+  "source_url": "https://www.downtowntempe.com/explore/culture-and-entertainment",
+  "ticket_url": "https://www.downtowntempe.com/explore/culture-and-entertainment",
+  "sources": [
+   {
+    "curator": "Downtown Tempe Authority",
+    "url": "https://www.downtowntempe.com/explore/culture-and-entertainment"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900117,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-c-a-s-a",
+  "acquired_via": "claude-research",
+  "name": "C.A.S.A.",
+  "venue": "C.A.S.A.",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Italian (organic/local) per New Times; DTA tags 'C.A.S.A Cantina'",
+  "genres": [
+   "DJ",
+   "dance"
+  ],
+  "tags": [
+   "nightlife",
+   "italian (organic/local) per new times; dta tags 'c.a.s.a cantina'",
+   "dj",
+   "dance",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "ticket_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times best nightclubs & dance spots",
+    "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+   },
+   {
+    "curator": "Downtown Tempe Authority",
+    "url": "https://www.downtowntempe.com/explore/culture-and-entertainment"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Older NT guide; current status not confirmed.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900118,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-casey-moore-s-oyster-house",
+  "acquired_via": "claude-research",
+  "name": "Casey Moore's Oyster House",
+  "venue": "Casey Moore's Oyster House",
+  "category": "nightlife",
+  "also": [
+   "food",
+   "happyhour"
+  ],
+  "address": "850 S. Ash Ave., Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "seafood / oysters (pub)",
+  "tags": [
+   "nightlife",
+   "seafood / oysters (pub)",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/location/casey-moores-oyster-house-6482675",
+  "ticket_url": "https://www.phoenixnewtimes.com/location/casey-moores-oyster-house-6482675",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/casey-moores-oyster-house-6482675"
+   },
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://www.tempetourism.com/blog/restaurants-in-tempe-with-great-patios/"
+   },
+   {
+    "curator": "Phoenix Magazine",
+    "url": "https://www.phoenixmag.com/?p=148280"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900119,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-darkstar",
+  "acquired_via": "claude-research",
+  "name": "Darkstar",
+  "venue": "Darkstar",
+  "category": "nightlife",
+  "also": [
+   "music"
+  ],
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "DJ",
+   "live music"
+  ],
+  "tags": [
+   "nightlife",
+   "dj",
+   "live music",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "ticket_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times best nightclubs & dance spots",
+    "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Older NT guide; current status not confirmed.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900120,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-electric-bat-arcade",
+  "acquired_via": "claude-research",
+  "name": "Electric Bat Arcade",
+  "venue": "Electric Bat Arcade",
+  "category": "nightlife",
+  "also": [
+   "immersive"
+  ],
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "nightlife",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/sponsored/yucca-tap-room-affordable-thing-to-do-tempe-40671691/",
+  "ticket_url": "https://www.phoenixnewtimes.com/sponsored/yucca-tap-room-affordable-thing-to-do-tempe-40671691/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/sponsored/yucca-tap-room-affordable-thing-to-do-tempe-40671691/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Next door to Yucca Tap Room (Southern Ave) - outside zone; mentioned in a sponsored New Times piece.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900121,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-the-handlebar",
+  "acquired_via": "claude-research",
+  "name": "The Handlebar",
+  "venue": "The Handlebar",
+  "category": "nightlife",
+  "also": [
+   "happyhour"
+  ],
+  "address": "680 S Mill Ave, Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "nightlife",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "aol.com",
+  "source_url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html",
+  "ticket_url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html",
+  "sources": [
+   {
+    "curator": "Arizona Republic / azcentral",
+    "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+   },
+   {
+    "curator": "Airbnb local tips",
+    "url": "https://www.airbnb.com/things-to-do/places/45cf7b66-8cdb-4f8d-bd14-f77a0554d6e7"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900122,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-idle-hands-devil-s-hideaway",
+  "acquired_via": "claude-research",
+  "name": "Idle Hands / Devil's Hideaway",
+  "venue": "Idle Hands / Devil's Hideaway",
+  "category": "nightlife",
+  "address": "401 S Mill Ave, Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "nightlife",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/?p=40587287",
+  "ticket_url": "https://www.phoenixnewtimes.com/?p=40587287",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40587287"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900123,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-long-wong-s-at-the-firehouse",
+  "acquired_via": "claude-research",
+  "name": "Long Wong's at the Firehouse",
+  "venue": "Long Wong's at the Firehouse",
+  "category": "nightlife",
+  "also": [
+   "music"
+  ],
+  "address": "1639 E Apache Blvd, Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "local bands"
+  ],
+  "tags": [
+   "nightlife",
+   "local bands",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "lv.foursquare.com",
+  "source_url": "https://lv.foursquare.com/michaelw4846893/list/mustvisit-bars-in-tempe",
+  "ticket_url": "https://lv.foursquare.com/michaelw4846893/list/mustvisit-bars-in-tempe",
+  "sources": [
+   {
+    "curator": "Foursquare (via search)",
+    "url": "https://lv.foursquare.com/michaelw4846893/list/mustvisit-bars-in-tempe"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: East of Rural Rd on Apache - outside zone; cited only by a Foursquare user list.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900124,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-mill-cue-club",
+  "acquired_via": "claude-research",
+  "name": "Mill Cue Club",
+  "venue": "Mill Cue Club",
+  "category": "nightlife",
+  "address": "607 S. Mill Ave., Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "Top 40",
+   "EDM",
+   "DJ"
+  ],
+  "tags": [
+   "nightlife",
+   "top 40",
+   "edm",
+   "dj",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "ticket_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times best nightclubs & dance spots",
+    "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+   },
+   {
+    "curator": "Arizona Republic / azcentral",
+    "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Older NT guide; current status not confirmed.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900125,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-mill-s-modern-social",
+  "acquired_via": "claude-research",
+  "name": "Mill's Modern Social",
+  "venue": "Mill's Modern Social",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "nightlife",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "tempetourism.com",
+  "source_url": "https://tempetourism.com/blog/fun-tempe-bars/",
+  "ticket_url": "https://tempetourism.com/blog/fun-tempe-bars/",
+  "sources": [
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://tempetourism.com/blog/fun-tempe-bars/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Games/billiards social bar listed by the tourism board; more group-outing than gem.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900126,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-rodeo-ranch",
+  "acquired_via": "claude-research",
+  "name": "Rodeo Ranch",
+  "venue": "Rodeo Ranch",
+  "category": "nightlife",
+  "also": [
+   "music"
+  ],
+  "address": "501 S Mill Ave, Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "DJ",
+   "country-themed party"
+  ],
+  "tags": [
+   "nightlife",
+   "dj",
+   "country-themed party",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "downtowntempe.com",
+  "source_url": "https://downtowntempe.com/go/rodeo-ranch",
+  "ticket_url": "https://downtowntempe.com/go/rodeo-ranch",
+  "sources": [
+   {
+    "curator": "Downtown Tempe Authority",
+    "url": "https://downtowntempe.com/go/rodeo-ranch"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: 21+ Mill Ave party bar with mechanical bull and bottle service - student/bro crowd, not a local-cherished pick.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900127,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-sunbar-tempe",
+  "acquired_via": "claude-research",
+  "name": "Sunbar Tempe",
+  "venue": "Sunbar Tempe",
+  "category": "nightlife",
+  "also": [
+   "music"
+  ],
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "house",
+   "techno",
+   "EDM",
+   "live bands"
+  ],
+  "tags": [
+   "nightlife",
+   "house",
+   "techno",
+   "edm",
+   "live bands",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "downtowntempe.com",
+  "source_url": "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music",
+  "ticket_url": "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music",
+  "sources": [
+   {
+    "curator": "Downtown Tempe Authority",
+    "url": "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/music/sunbar-music-venue-bar-opening-downtown-tempe-11354238/"
+   },
+   {
+    "curator": "Relentless Beats",
+    "url": "https://relentlessbeats.com/events/jason-ross-sunbar-090526/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900128,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-taste-of-tops",
+  "acquired_via": "claude-research",
+  "name": "Taste of Tops",
+  "venue": "Taste of Tops",
+  "category": "nightlife",
+  "also": [
+   "happyhour"
+  ],
+  "address": "403 W University Dr, Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "nightlife",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096",
+  "ticket_url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900129,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-time-out-lounge",
+  "acquired_via": "claude-research",
+  "name": "Time Out Lounge",
+  "venue": "Time Out Lounge",
+  "category": "nightlife",
+  "address": "3129 S Mill Ave, Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "nightlife",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/?p=40410587",
+  "ticket_url": "https://www.phoenixnewtimes.com/?p=40410587",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/?p=40410587"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Far south of the zone box (south of Southern Ave).",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900130,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-zuma",
+  "acquired_via": "claude-research",
+  "name": "Zuma",
+  "venue": "Zuma",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "DJ",
+   "dance"
+  ],
+  "tags": [
+   "nightlife",
+   "dj",
+   "dance",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "aol.com",
+  "source_url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html",
+  "ticket_url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html",
+  "sources": [
+   {
+    "curator": "Arizona Republic / azcentral",
+    "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Mill Ave dance club with live DJ at night - student club scene; address not seen.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900131,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-mullett-arena",
+  "acquired_via": "claude-research",
+  "name": "Mullett Arena",
+  "venue": "Mullett Arena",
+  "category": "sports",
+  "address": "411 S. Packard Drive, Tempe, AZ 85281",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "zip": "85281",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "sports",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "thesundevils.com",
+  "source_url": "https://thesundevils.com/facilities-venues/mullett-arena",
+  "ticket_url": "https://thesundevils.com/facilities-venues/mullett-arena",
+  "sources": [
+   {
+    "curator": "Sun Devil Athletics",
+    "url": "https://thesundevils.com/facilities-venues/mullett-arena"
+   },
+   {
+    "curator": "Stadium Journey",
+    "url": "https://www.stadiumjourney.com/stadiums/mullett-arena-arizona-state-sun-devils"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900132,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-varsity-tavern",
+  "acquired_via": "claude-research",
+  "name": "Varsity Tavern",
+  "venue": "Varsity Tavern",
+  "category": "sports",
+  "also": [
+   "nightlife",
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "DJ"
+  ],
+  "tags": [
+   "sports",
+   "dj",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "downtowntempe.com",
+  "source_url": "https://downtowntempe.com/go/varsity-tavern",
+  "ticket_url": "https://downtowntempe.com/go/varsity-tavern",
+  "sources": [
+   {
+    "curator": "Downtown Tempe Authority",
+    "url": "https://downtowntempe.com/go/varsity-tavern"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Sports bar by day, party/nightclub crowd at night - ASU game-day utility pick rather than a gem.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900133,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-zipps-sports-grill-mill-ave",
+  "acquired_via": "claude-research",
+  "name": "Zipps Sports Grill (Mill Ave)",
+  "venue": "Zipps Sports Grill (Mill Ave)",
+  "category": "sports",
+  "also": [
+   "happyhour"
+  ],
+  "address": "690 S. Mill Ave., Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American sports grill",
+  "tags": [
+   "sports",
+   "american sports grill",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096",
+  "ticket_url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900134,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-asu-gammage",
+  "acquired_via": "claude-research",
+  "name": "ASU Gammage",
+  "venue": "ASU Gammage",
+  "category": "theater",
+  "also": [
+   "vista"
+  ],
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 22,
+  "time": "7:00 PM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "theater",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+   },
+   {
+    "curator": "ASU News",
+    "url": "https://news.asu.edu/20240917-sun-devil-community-asu-gammage-marks-60-years-dazzling-audiences"
+   },
+   {
+    "curator": "Broadway League",
+    "url": "https://broadway.org/theatres/asu-gammage-tempe"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900135,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-tempe-center-for-the-arts",
+  "acquired_via": "claude-research",
+  "name": "Tempe Center for the Arts",
+  "venue": "Tempe Center for the Arts",
+  "category": "theater",
+  "also": [
+   "art",
+   "vista"
+  ],
+  "address": "700 W. Rio Salado Parkway, Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 22,
+  "time": "7:00 PM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "theater",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "downtowntempe.com",
+  "source_url": "https://www.downtowntempe.com/go/tempe-center-for-the-arts",
+  "ticket_url": "https://www.downtowntempe.com/go/tempe-center-for-the-arts",
+  "sources": [
+   {
+    "curator": "Downtown Tempe Authority",
+    "url": "https://www.downtowntempe.com/go/tempe-center-for-the-arts"
+   },
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://www.tempetourism.com/blog/performing-arts-in-tempe/"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/tempe-center-for-the-arts-6475753"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900136,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-hayden-butte-a-mountain",
+  "acquired_via": "claude-research",
+  "name": "Hayden Butte (\"A\" Mountain)",
+  "venue": "Hayden Butte (\"A\" Mountain)",
+  "category": "vista",
+  "also": [
+   "fitness"
+  ],
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "vista",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "tempetourism.com",
+  "source_url": "https://www.tempetourism.com/blog/take-a-hike-tempe/",
+  "ticket_url": "https://www.tempetourism.com/blog/take-a-hike-tempe/",
+  "sources": [
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://www.tempetourism.com/blog/take-a-hike-tempe/"
+   },
+   {
+    "curator": "Sepia Denim blog",
+    "url": "https://sepia-denim-maeb.squarespace.com/blog/2025/5/4/quick-sunset-escape-hiking-hayden-butte-in-tempe-arizona"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900137,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-hayden-flour-mill",
+  "acquired_via": "claude-research",
+  "name": "Hayden Flour Mill",
+  "venue": "Hayden Flour Mill",
+  "category": "vista",
+  "also": [
+   "music"
+  ],
+  "address": "119 S. Mill Ave., Tempe, AZ",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "live music sessions"
+  ],
+  "tags": [
+   "vista",
+   "live music sessions",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "downtowntempe.com",
+  "source_url": "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music",
+  "ticket_url": "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music",
+  "sources": [
+   {
+    "curator": "Downtown Tempe Authority",
+    "url": "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music"
+   },
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://www.tempetourism.com/events/mill-music-sessions/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900138,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-mill-avenue-gateway-sign",
+  "acquired_via": "claude-research",
+  "name": "Mill Avenue Gateway Sign",
+  "venue": "Mill Avenue Gateway Sign",
+  "category": "vista",
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "vista",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: NT's write-up was mixed/ironic (nearly $2M sign); a photo-op landmark rather than a cherished spot.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900139,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-tempe-town-lake",
+  "acquired_via": "claude-research",
+  "name": "Tempe Town Lake",
+  "venue": "Tempe Town Lake",
+  "category": "vista",
+  "also": [
+   "fitness",
+   "community"
+  ],
+  "address": "",
+  "hood": "Downtown Tempe",
+  "zone": "downtown-tempe",
+  "city": "Tempe",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "vista",
+   "downtown tempe",
+   "tempe"
+  ],
+  "source": "tempe.gov",
+  "source_url": "https://www.tempe.gov/government/community-services/tempe-town-lake/public-projects-at-town-lake",
+  "ticket_url": "https://www.tempe.gov/government/community-services/tempe-town-lake/public-projects-at-town-lake",
+  "sources": [
+   {
+    "curator": "City of Tempe",
+    "url": "https://www.tempe.gov/government/community-services/tempe-town-lake/public-projects-at-town-lake"
+   },
+   {
+    "curator": "Tempe Tourism",
+    "url": "https://www.tempetourism.com/blog/take-a-hike-tempe/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ }
+]

@@ -1,0 +1,687 @@
+[
+ {
+  "id": 900264,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-asu-step-gallery-grant-street-studios",
+  "acquired_via": "claude-research",
+  "name": "ASU Step Gallery (Grant Street Studios)",
+  "venue": "ASU Step Gallery (Grant Street Studios)",
+  "category": "art",
+  "address": "",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/arts-culture/adapt-gallery-bentley-phoenix-warehouse-district-9701848/",
+  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/adapt-gallery-bentley-phoenix-warehouse-district-9701848/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/arts-culture/adapt-gallery-bentley-phoenix-warehouse-district-9701848/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Moved to Grant Street Studios in 2014 per older source; current status unverified.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900265,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-bentley-projects-bentley-gallery-warehouse215",
+  "acquired_via": "claude-research",
+  "name": "Bentley Projects / Bentley Gallery & Warehouse215",
+  "venue": "Bentley Projects / Bentley Gallery & Warehouse215",
+  "category": "art",
+  "also": [
+   "community"
+  ],
+  "address": "215 E Grant St",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+  "ticket_url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
+   },
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/location/warehouse-215-bentley-projects-8289221"
+   },
+   {
+    "curator": "Downtown Phoenix Inc. (cited only; mined by other agent)",
+    "url": "https://dtphx.org/go/warehouse-215"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900266,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-the-larry",
+  "acquired_via": "claude-research",
+  "name": "The Larry",
+  "venue": "The Larry",
+  "category": "food",
+  "also": [
+   "nightlife",
+   "happyhour"
+  ],
+  "address": "515 E Grant St",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Comfort food / Korean fried chicken",
+  "tags": [
+   "food",
+   "comfort food / korean fried chicken",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+  "ticket_url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
+   },
+   {
+    "curator": "Toast (ordering page)",
+    "url": "https://www.toasttab.com/local/order/the-larry-515-e-grant-st-100/r-2cc9b61a-3626-49c8-8a6b-d1631718a286"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Current status unverified (sister Kaizen closed 2024).",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900267,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-otra-pizzeria",
+  "acquired_via": "claude-research",
+  "name": "Otra Pizzeria",
+  "venue": "Otra Pizzeria",
+  "category": "food",
+  "address": "421 S Third St",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Pizza (Neapolitan & Roman-style)",
+  "tags": [
+   "food",
+   "pizza (neapolitan & roman-style)",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/",
+  "ticket_url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
+   },
+   {
+    "curator": "What Now Phoenix",
+    "url": "https://whatnow.com/?p=384821"
+   },
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-bar-and-pizzeria-coming-to-warehouse-district-40653374/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900268,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-zeez-grill",
+  "acquired_via": "claude-research",
+  "name": "ZeeZ Grill",
+  "venue": "ZeeZ Grill",
+  "category": "food",
+  "address": "209 S Second Ave",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mediterranean / breakfast (omelets, chicken shawarma)",
+  "tags": [
+   "food",
+   "mediterranean / breakfast (omelets, chicken shawarma)",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+  "ticket_url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900269,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-last-exit-live",
+  "acquired_via": "claude-research",
+  "name": "Last Exit Live",
+  "venue": "Last Exit Live",
+  "category": "music",
+  "address": "717 S Central Ave",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "indie",
+   "local",
+   "rock"
+  ],
+  "website": "https://lastexitlive.com",
+  "tags": [
+   "music",
+   "indie",
+   "local",
+   "rock",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "ticket_url": "https://lastexitlive.com",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+   },
+   {
+    "curator": "Songkick Phoenix",
+    "url": "https://www.songkick.com/venues/2156054-last-exit-live"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900270,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-the-pressroom",
+  "acquired_via": "claude-research",
+  "name": "The Pressroom",
+  "venue": "The Pressroom",
+  "category": "music",
+  "also": [
+   "nightlife"
+  ],
+  "address": "441 W Madison St",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "hip hop",
+   "indie",
+   "EDM/festival"
+  ],
+  "tags": [
+   "music",
+   "hip hop",
+   "indie",
+   "edm/festival",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+   },
+   {
+    "curator": "Songkick Phoenix",
+    "url": "https://developer.songkick.com/venues/1021161-pressroom"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900271,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-better-days",
+  "acquired_via": "claude-research",
+  "name": "Better Days",
+  "venue": "Better Days",
+  "category": "nightlife",
+  "address": "421 S Third St (upstairs)",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "neighborhood bar",
+   "music"
+  ],
+  "tags": [
+   "nightlife",
+   "neighborhood bar",
+   "music",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "whatnow.com",
+  "source_url": "https://whatnow.com/?p=384821",
+  "ticket_url": "https://whatnow.com/?p=384821",
+  "sources": [
+   {
+    "curator": "What Now Phoenix",
+    "url": "https://whatnow.com/?p=384821"
+   },
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-bar-and-pizzeria-coming-to-warehouse-district-40653374/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Opening confirmed only indirectly via the Oct 2026 pizzeria listing.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900272,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-the-duce",
+  "acquired_via": "claude-research",
+  "name": "The Duce",
+  "venue": "The Duce",
+  "category": "nightlife",
+  "also": [
+   "food",
+   "fitness",
+   "sports"
+  ],
+  "address": "525 S Central Ave",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American (weekend brunch)",
+  "genres": [
+   "bar",
+   "DJ/events"
+  ],
+  "best_nights": "Weekend brunch 11am–3pm",
+  "tags": [
+   "nightlife",
+   "american (weekend brunch)",
+   "bar",
+   "dj/events",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+  "ticket_url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
+   },
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/the-warehouse-district/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900273,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-phx-beer-co",
+  "acquired_via": "claude-research",
+  "name": "PHX Beer Co.",
+  "venue": "PHX Beer Co.",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "brewery"
+  ],
+  "tags": [
+   "nightlife",
+   "brewery",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/?p=88976",
+  "ticket_url": "https://www.phoenixmag.com/?p=88976",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/?p=88976"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Source (2019) calls it a renovated warehouse on Washington St — may sit north of Jefferson; status unverified.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900274,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-warehouse-tee-pee-tap-room",
+  "acquired_via": "claude-research",
+  "name": "Tee Pee Tap Room",
+  "venue": "Tee Pee Tap Room",
+  "category": "nightlife",
+  "address": "602 E Lincoln St",
+  "hood": "Warehouse District",
+  "zone": "warehouse-district",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "taproom"
+  ],
+  "tags": [
+   "nightlife",
+   "taproom",
+   "warehouse district",
+   "phoenix"
+  ],
+  "source": "yellowpages.com",
+  "source_url": "https://www.yellowpages.com/warehouse-district-phoenix-az/restaurants",
+  "ticket_url": "https://www.yellowpages.com/warehouse-district-phoenix-az/restaurants",
+  "sources": [
+   {
+    "curator": "Yellow Pages (directory, not a curator)",
+    "url": "https://www.yellowpages.com/warehouse-district-phoenix-az/restaurants"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Only a directory listing seen; needs curator confirmation.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ }
+]

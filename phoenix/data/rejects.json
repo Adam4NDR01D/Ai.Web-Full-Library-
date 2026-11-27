@@ -1,0 +1,260 @@
+{
+ "updated": "2026-11-27",
+ "rejects": [
+  {
+   "name": "Then Burger",
+   "zone": "Glendale / Westgate",
+   "why": "OpenTable lists it as permanently closed, and New Times put it in a 'these 6 metro Phoenix restaurants are now closed' roundup.",
+   "url": "https://www.opentable.com/r/then-burger-glendale",
+   "found_by": "glendale"
+  },
+  {
+   "name": "Pokitrition (Westgate)",
+   "zone": "Glendale / Westgate",
+   "why": "New Times closure roundup: closed its Westgate location about two years after opening.",
+   "url": "https://www.phoenixnewtimes.com/food-drink/these-6-metro-phoenix-restaurants-are-now-closed-17269437/",
+   "found_by": "glendale"
+  },
+  {
+   "name": "Myungrang Hot Dog (Westgate)",
+   "zone": "Glendale / Westgate",
+   "why": "Closed March 2025.",
+   "url": "https://mouthbysouthwest.com/2025/03/06/korea-based-myungrang-hot-dog-closes-at-westgate-in-glendale",
+   "found_by": "glendale"
+  },
+  {
+   "name": "Gordon Biersch Brewery Restaurant (Westgate)",
+   "zone": "Glendale / Westgate",
+   "why": "ABC15 reports the Westgate location closed, and OpenTable lists it as permanently closed.",
+   "url": "https://www.abc15.com/entertainment/events/goodbye-gordon-biersch-the-brewpub-has-closed-its-last-restaurant-in-phoenix",
+   "found_by": "glendale"
+  },
+  {
+   "name": "State 48 Funk House Brewery",
+   "zone": "Glendale / Westgate",
+   "why": "Glendale Independent / Your Valley reports State 48 is closing its Glendale (Funk House, Westgate) and North Phoenix locations. Some directories still list hours.",
+   "url": "https://www.yourvalley.net/phoenix-independent/stories/state-48-brewery-spots-in-glendale-phoenix-close-doors,708579",
+   "found_by": "glendale"
+  },
+  {
+   "name": "Flanker Kitchen + Sports Bar",
+   "zone": "Glendale / Westgate",
+   "why": "Replaced by Spinato's Pizzeria inside the BetMGM Sportsbook (soft open slated Oct 5, 2026). Visit Phoenix still lists Flanker.",
+   "url": "https://whatnow.com/?p=425999",
+   "found_by": "glendale"
+  },
+  {
+   "name": "Tavern + Bowl / Good Bad Ugly Brewing (Westgate)",
+   "zone": "Glendale / Westgate",
+   "why": "Closed. The space became State 48 Funk House, which has now reportedly closed too.",
+   "url": "https://www.abc15.com/entertainment/events/tavern-_-bowl-good-bad-ugly-brewing-at-westgate-entertainment-district-have-closed",
+   "found_by": "glendale"
+  },
+  {
+   "name": "VAI Resort / Mattel City / Bar Mar (José Andrés)",
+   "zone": "Glendale / Westgate",
+   "why": "Not open. The Nov 16, 2026 announcement renamed Mattel Adventure Park to Mattel City and gave no projected opening date. It is not a standing venue yet, so recheck later.",
+   "url": "https://www.azfamily.com/2026/11/16/mattel-adventure-park-glendale-renamed-mattel-city-with-bigger-plans/",
+   "found_by": "glendale"
+  },
+  {
+   "name": "Bar Smith",
+   "zone": "Downtown Phoenix",
+   "why": "Closed early 2026 (with Monarch Theatre) per PNT Feb 26–Mar 4 2026 issue; East Coast Traveller cites landlord/lease issues. Was the downtown house/techno hub (Scarlet Lounge, Techno Snobs).",
+   "url": "https://voice-media-group.dcatalog.com/v/PNT-02262026?page=22",
+   "found_by": "phx-core",
+   "was_candidate": true
+  },
+  {
+   "name": "Monarch Theatre",
+   "zone": "Downtown Phoenix",
+   "why": "Closed early 2026 (122 E Washington St); Discotech listings are stale.",
+   "url": "https://voice-media-group.dcatalog.com/v/PNT-02262026?page=22",
+   "found_by": "phx-core",
+   "was_candidate": true
+  },
+  {
+   "name": "Kaizen PHX",
+   "zone": "Warehouse District",
+   "why": "Closed May/June 2024 at 515 E Grant St.",
+   "url": "https://mouthbysouthwest.com/2024/06/04/sushi-eatery-kaizen-closes-in-downtown-phoenix",
+   "found_by": "phx-core"
+  },
+  {
+   "name": "Shady Park",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Closed (quietly, after nearly a decade) per New Times.",
+   "url": "https://www.phoenixnewtimes.com/music/tempes-shady-park-has-closed-heres-a-look-back-at-its-edm-legacy-22537649/",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Darkstar Theater",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Owner declined lease renewal; New Times reports closing Jan. 31 (2026 by context). A DTA listing shows a Mar 2026 event - verify, but treat as closed.",
+   "url": "https://www.phoenixnewtimes.com/music/heres-when-tempes-darkstar-theater-is-closing-40638361/",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Low Key Piano Bar",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Closed Aug 2026 after 12 years on Mill.",
+   "url": "https://www.azfamily.com/2026/08/08/its-big-hit-me-tempe-musician-facing-music-low-key-piano-bar-closes/?outputType=amp",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Harkins Valley Art Theatre",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Closed since 2020 pandemic shutdown; Harkins lists it 'temporarily closed'; reopening petition active (2026). Facade could be a vista later.",
+   "url": "https://www.phoenixnewtimes.com/arts-culture/will-tempe-valley-art-theater-reopen-phoenix-film-fan-launches-petition-40631566/",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Eastside Records / Ghost of Eastside Records",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Original closed 2010; later Tempe incarnation closed (owner retired).",
+   "url": "https://www.phoenixnewtimes.com/music/saying-farewell-to-ghost-of-eastside-records-in-tempe-40677162/",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Fat Tuesday (Mill Ave)",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Multi-location daiquiri chain, not standout.",
+   "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Counter Intuitive",
+   "zone": "Old Town Scottsdale",
+   "why": "Closed per local cocktail blog.",
+   "url": "https://marissa-hill.squarespace.com/blog/best-cocktail-bars-old-town-scottsdale",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Pig & Pickle",
+   "zone": "Old Town Scottsdale",
+   "why": "Closed per same blog.",
+   "url": "https://marissa-hill.squarespace.com/blog/best-cocktail-bars-old-town-scottsdale",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Second Story Liquor Bar (4166 N Scottsdale Rd)",
+   "zone": "Old Town Scottsdale",
+   "why": "OpenTable says permanently closed; team reportedly relocated nearby (new address not found).",
+   "url": "https://www.opentable.com/rest_profile.aspx?rid=185560",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Mon Cheri",
+   "zone": "Old Town Scottsdale",
+   "why": "Closed (owner legal/financial issues) per Phoenix Magazine.",
+   "url": "https://www.phoenixmag.com/?p=152366",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Frank & Lupe's Old Mexico",
+   "zone": "Old Town Scottsdale",
+   "why": "Closed after 30 years; space now Ponderosa House.",
+   "url": "https://www.phoenixnewtimes.com/food-drink/new-scottsdale-restaurant-is-the-locals-spot-old-town-needed-40684129/",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "name": "Sushi Roku",
+   "zone": "Old Town Scottsdale",
+   "why": "Closed 2023.",
+   "url": "https://www.aol.com/articles/steakhouse-debuting-waterfront-old-town-180110818.html",
+   "found_by": "tempe-scottsdale"
+  }
+ ],
+ "blocked_sources": [
+  {
+   "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.phoenixnewtimes.com (host not in session network allowlist). Used search snippets instead.",
+   "found_by": "glendale"
+  },
+  {
+   "url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html",
+   "error": "WebFetch: getaddrinfo ENOTFOUND news.yahoo.com (host not in session network allowlist). The full 40-restaurant azcentral list was not retrieved.",
+   "found_by": "glendale"
+  },
+  {
+   "url": "https://www.reddit.com/r/AZCardinals/",
+   "error": "WebSearch allowed_domains reddit.com: API Error 400, domain not accessible to the search user agent.",
+   "found_by": "glendale"
+  },
+  {
+   "url": "(all further searches)",
+   "error": "WebSearch: the per-turn budget shared across agents (200) was exhausted before I could check Kabuki, Spinato's opening, Downtown Glendale bars, or Instagram accounts. I stopped fetching after two DNS failures, as the tool instructed.",
+   "found_by": "glendale"
+  },
+  {
+   "url": "https://www.theinfatuation.com/phoenix/guides/phoenix-best-restaurants",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.theinfatuation.com (host outside session network allowlist)",
+   "found_by": "phx-core"
+  },
+  {
+   "url": "https://www.aol.com/news/best-downtown-phoenix-restaurants-classic-120125701.html",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.aol.com",
+   "found_by": "phx-core"
+  },
+  {
+   "url": "https://www.phoenixmag.com/tag/city-guide/page/2/",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.phoenixmag.com",
+   "found_by": "phx-core"
+  },
+  {
+   "url": "https://www.azcentral.com",
+   "error": "WebSearch allowed_domains: API Error 400 'domains not accessible to our user agent: azcentral.com'",
+   "found_by": "phx-core"
+  },
+  {
+   "url": "mouthbysouthwest.com / whatnow.com / bizjournals.com / kjzz.org targeted searches",
+   "error": "WebSearch budget exhausted (200 calls per turn shared across agents) — Phoenix Business Journal, Reddit r/phoenix, Instagram/TikTok accounts, Phoenix Center for the Arts, Heard Museum, Phoenix Theatre Company, record shops not researched",
+   "found_by": "phx-core"
+  },
+  {
+   "url": "reddit.com/r/phoenix",
+   "error": "No r/phoenix threads returned by search before budget ran out",
+   "found_by": "phx-core"
+  },
+  {
+   "url": "https://www.phoenixnewtimes.com/ (all pages)",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.phoenixnewtimes.com — host outside the session's allowed network domains. Worked from search snippets only.",
+   "found_by": "seeds"
+  },
+  {
+   "url": "https://dtphx.org",
+   "error": "WebFetch: getaddrinfo ENOTFOUND dtphx.org — host outside allowed network domains.",
+   "found_by": "seeds"
+  },
+  {
+   "url": "WebSearch",
+   "error": "Shared per-turn WebSearch budget (200 calls) exhausted mid-task; DTPHX directory/Instagram/newsletter searches and Warehouse District / Midtown / Westgate deep-dives were not run.",
+   "found_by": "seeds"
+  },
+  {
+   "url": "https://theinfatuation.com/scottsdale/guides/best-restaurants-scottsdale",
+   "error": "WebFetch: getaddrinfo ENOTFOUND theinfatuation.com (host not in session network allowlist)",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "url": "https://news.yahoo.com/went-every-single-bar-mill-130021199.html",
+   "error": "WebFetch: getaddrinfo ENOTFOUND news.yahoo.com",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.experiencescottsdale.com",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "url": "https://www.downtowntempe.com",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.downtowntempe.com",
+   "found_by": "tempe-scottsdale"
+  },
+  {
+   "url": "(WebSearch)",
+   "error": "Shared per-turn WebSearch budget (200) exhausted mid-run; not searched: Scottsdale comedy, Old Town dispensaries, Scottsdale Stadium, Soleri Bridge/Waterfront, Reddit r/Tempe & r/scottsdale threads, Scottsdale Independent, Tempe dispensary/massage/fitness/film.",
+   "found_by": "tempe-scottsdale"
+  }
+ ]
+}

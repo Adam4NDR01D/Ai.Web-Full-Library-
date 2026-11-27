@@ -1,0 +1,2216 @@
+[
+ {
+  "id": 900140,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-a-shot-of-java",
+  "acquired_via": "claude-research",
+  "name": "A Shot of Java",
+  "venue": "A Shot of Java",
+  "category": "coffee",
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Coffee and ice cream",
+  "tags": [
+   "coffee",
+   "coffee and ice cream",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/dining-guide-best-restaurants-in-old-towne-glendale-11268625/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/dining-guide-best-restaurants-in-old-towne-glendale-11268625/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/dining-guide-best-restaurants-in-old-towne-glendale-11268625/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Catlin Court in Downtown Glendale, outside the zone box. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900141,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-crave-waffle-sandwiches",
+  "acquired_via": "claude-research",
+  "name": "Crave Waffle Sandwiches",
+  "venue": "Crave Waffle Sandwiches",
+  "category": "food",
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Waffle sandwiches",
+  "tags": [
+   "food",
+   "waffle sandwiches",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "visitglendale.com",
+  "source_url": "https://visitglendale.com/blog/post/top-restaurants-in-the-west-valley-near-spring-training-ballparks/",
+  "ticket_url": "https://visitglendale.com/blog/post/top-restaurants-in-the-west-valley-near-spring-training-ballparks/",
+  "sources": [
+   {
+    "curator": "Experience Glendale / Visit Glendale",
+    "url": "https://visitglendale.com/blog/post/top-restaurants-in-the-west-valley-near-spring-training-ballparks/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: The post lists it at Westgate, but I saw no address and no current status. The same post lists Gordon Biersch, which has since closed, so the post may be stale. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900142,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-cupbop-westgate",
+  "acquired_via": "claude-research",
+  "name": "CupBop (Westgate)",
+  "venue": "CupBop (Westgate)",
+  "category": "food",
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Korean BBQ in a cup (fast casual)",
+  "tags": [
+   "food",
+   "korean bbq in a cup (fast casual)",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "news.yahoo.com",
+  "source_url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html",
+  "ticket_url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html",
+  "sources": [
+   {
+    "curator": "The Arizona Republic / azcentral",
+    "url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Utah-based multi-state fast-casual chain. Included as a quick, cheap pre-game bite. Standout status is weak. | borderline: Weak standout case. Drop it if the chain bar is strict. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900143,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-first-watch-westgate",
+  "acquired_via": "claude-research",
+  "name": "First Watch (Westgate)",
+  "venue": "First Watch (Westgate)",
+  "category": "food",
+  "also": [
+   "coffee"
+  ],
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American breakfast / brunch",
+  "best_nights": "Game-day mornings",
+  "website": "https://westgateaz.com/tenant/first-watch/",
+  "tags": [
+   "food",
+   "american breakfast / brunch",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://visitphoenix.com/events/sports-events/arizona-cardinals-schedule/arizona-cardinals-game-day-guide/",
+  "ticket_url": "https://westgateaz.com/tenant/first-watch/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix: Arizona Cardinals Game Day Guide",
+    "url": "https://visitphoenix.com/events/sports-events/arizona-cardinals-schedule/arizona-cardinals-game-day-guide/"
+   },
+   {
+    "curator": "The Arizona Republic / azcentral",
+    "url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: National breakfast chain, included only for its game-day role: guides cite it as the pre-tailgate breakfast stop. | borderline: Generic chain, kept for its game-day function. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900144,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-haus-murphy-s",
+  "acquired_via": "claude-research",
+  "name": "Haus Murphy's",
+  "venue": "Haus Murphy's",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "5739 W Glendale Ave, Glendale, AZ 85301",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85301",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "German (schnitzel, bratwurst, biergarten)",
+  "genres": [
+   "beer garden"
+  ],
+  "tags": [
+   "food",
+   "german (schnitzel, bratwurst, biergarten)",
+   "beer garden",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of/2022/food-and-drink/best-german-restaurant-14545947",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of/2022/food-and-drink/best-german-restaurant-14545947",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/best-of/2022/food-and-drink/best-german-restaurant-14545947"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/dining-guide-best-restaurants-in-old-towne-glendale-11268625/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Historic Downtown Glendale, about 6 mi east of the stadium and outside the zone box. Experience Glendale suggests Downtown Glendale as a relaxed pre-kickoff stop. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900145,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-hot-n-juicy-crawfish-glendale",
+  "acquired_via": "claude-research",
+  "name": "Hot N Juicy Crawfish (Glendale)",
+  "venue": "Hot N Juicy Crawfish (Glendale)",
+  "category": "food",
+  "address": "6751 N Sunset Blvd, Suite E101, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Cajun / Creole seafood boil",
+  "tags": [
+   "food",
+   "cajun / creole seafood boil",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Multi-state crawfish chain. Standout as the zone's only seafood-boil option, and named in New Times' Westgate and walking-distance guides. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900146,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-kabuki-japanese-restaurant-westgate",
+  "acquired_via": "claude-research",
+  "name": "Kabuki Japanese Restaurant (Westgate)",
+  "venue": "Kabuki Japanese Restaurant (Westgate)",
+  "category": "food",
+  "also": [
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Japanese (sushi)",
+  "website": "https://westgateaz.com/tenant/kabuki-japanese-restaurant/",
+  "tags": [
+   "food",
+   "japanese (sushi)",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/",
+  "ticket_url": "https://westgateaz.com/tenant/kabuki-japanese-restaurant/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
+   },
+   {
+    "curator": "Westgate Entertainment District (official site)",
+    "url": "https://westgateaz.com/tenant/kabuki-japanese-restaurant/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Regional multi-location Japanese chain. Included because New Times names it in its Westgate guide. Standout status is borderline. | borderline: I did not verify whether Kabuki has more than 5 locations or any outside Arizona. Set chain to false if it is AZ-only. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900147,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-la-piazza-al-forno",
+  "acquired_via": "claude-research",
+  "name": "La Piazza Al Forno",
+  "venue": "La Piazza Al Forno",
+  "category": "food",
+  "address": "5803 W Glendale Ave, Glendale, AZ",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Neapolitan pizza / Italian",
+  "tags": [
+   "food",
+   "neapolitan pizza / italian",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/la-piazza-al-fornos-pies-make-this-pizza-joint-a-must-in-glendale-6433856/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/la-piazza-al-fornos-pies-make-this-pizza-joint-a-must-in-glendale-6433856/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/la-piazza-al-fornos-pies-make-this-pizza-joint-a-must-in-glendale-6433856/"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/?p=122630"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Historic Downtown Glendale, outside the zone box. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900148,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-lil-capo-pizzeria",
+  "acquired_via": "claude-research",
+  "name": "Lil' Capo Pizzeria",
+  "venue": "Lil' Capo Pizzeria",
+  "category": "food",
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Pizza",
+  "tags": [
+   "food",
+   "pizza",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/the-best-pizzerias-in-phoenix-9199976/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/the-best-pizzerias-in-phoenix-9199976/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times 10 best pizzerias",
+    "url": "https://www.phoenixnewtimes.com/food-drink/the-best-pizzerias-in-phoenix-9199976/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900149,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-mama-gina-s-pizzeria",
+  "acquired_via": "claude-research",
+  "name": "Mama Gina's Pizzeria",
+  "venue": "Mama Gina's Pizzeria",
+  "category": "food",
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Pizza",
+  "tags": [
+   "food",
+   "pizza",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "blog.ticketmaster.com",
+  "source_url": "https://blog.ticketmaster.com/venue-faq-desert-diamond-arena-glendale-az/",
+  "ticket_url": "https://blog.ticketmaster.com/venue-faq-desert-diamond-arena-glendale-az/",
+  "sources": [
+   {
+    "curator": "Ticketmaster Blog venue guides",
+    "url": "https://blog.ticketmaster.com/venue-faq-desert-diamond-arena-glendale-az/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Only one non-critic source cites it, and its current status is unverified. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900150,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-manna-korean-bbq-westgate",
+  "acquired_via": "claude-research",
+  "name": "Manna Korean BBQ (Westgate)",
+  "venue": "Manna Korean BBQ (Westgate)",
+  "category": "food",
+  "address": "9404 W Westgate Blvd, Unit C103, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Korean BBQ (all-you-can-eat, grill-your-own)",
+  "tags": [
+   "food",
+   "korean bbq (all-you-can-eat, grill-your-own)",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
+   },
+   {
+    "curator": "The Arizona Republic / azcentral",
+    "url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: The same suite (C103) is also listed for Opa Life Greek Cafe. One of them may have replaced the other. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900151,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-mensho-westgate",
+  "acquired_via": "claude-research",
+  "name": "MENSHO (Westgate)",
+  "venue": "MENSHO (Westgate)",
+  "category": "food",
+  "address": "9380 W Westgate Blvd, Suite D101, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Japanese ramen",
+  "tags": [
+   "food",
+   "japanese ramen",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "glendaleaz.gov",
+  "source_url": "https://www.glendaleaz.gov/News/Whats-New/World-Renowned-Ramen-Brand-Mensho-To-Open-In-Glendale",
+  "ticket_url": "https://www.glendaleaz.gov/News/Whats-New/World-Renowned-Ramen-Brand-Mensho-To-Open-In-Glendale",
+  "sources": [
+   {
+    "curator": "City of Glendale News",
+    "url": "https://www.glendaleaz.gov/News/Whats-New/World-Renowned-Ramen-Brand-Mensho-To-Open-In-Glendale"
+   },
+   {
+    "curator": "Glendale Independent",
+    "url": "https://www.yourvalley.net/glendale-independent/stories/mensho-opens-this-weekend-in-at-westgate-glendale,623339"
+   },
+   {
+    "curator": "KTAR News",
+    "url": "https://ktar.com/arizona-restaurant-news/mensho-ramen-westgate"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Tokyo-based ramen brand with international locations (third Valley store). Standout for serious ramen in a district dominated by bar-and-grill chains. | borderline: A MapQuest listing showed 'Closed' with a Nov 2025 review (unverified). Confirm status. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900152,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-nakedq-bbq-westgate",
+  "acquired_via": "claude-research",
+  "name": "NakedQ BBQ (Westgate)",
+  "venue": "NakedQ BBQ (Westgate)",
+  "category": "food",
+  "address": "9405 W Glendale Ave, Suite 120, Glendale, AZ",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Barbecue (dry-rubbed, sauce on the side)",
+  "tags": [
+   "food",
+   "barbecue (dry-rubbed, sauce on the side)",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "news.yahoo.com",
+  "source_url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html",
+  "ticket_url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html",
+  "sources": [
+   {
+    "curator": "The Arizona Republic / azcentral",
+    "url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/nakedq-bbq-11487891"
+   },
+   {
+    "curator": "What Now Phoenix",
+    "url": "https://whatnow.com/?p=169677"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900153,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-opa-life-greek-cafe",
+  "acquired_via": "claude-research",
+  "name": "Opa Life Greek Cafe",
+  "venue": "Opa Life Greek Cafe",
+  "category": "food",
+  "address": "9404 W Westgate Blvd, Suite C103, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Greek",
+  "tags": [
+   "food",
+   "greek",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Its address conflicts with Manna Korean BBQ (same suite), so it may have closed or moved. Verify. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900154,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-salt-tacos-y-tequila",
+  "acquired_via": "claude-research",
+  "name": "Salt Tacos y Tequila",
+  "venue": "Salt Tacos y Tequila",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "6751 N Sunset Blvd, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (tacos, tequila bar)",
+  "tags": [
+   "food",
+   "mexican (tacos, tequila bar)",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
+   },
+   {
+    "curator": "Ticketmaster Blog venue guides",
+    "url": "https://blog.ticketmaster.com/things-to-do-near-state-farm-stadium/"
+   },
+   {
+    "curator": "Westgate Entertainment District (official site)",
+    "url": "https://westgateaz.com/?p=7378"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Status conflict. Enprimeur Club, MapQuest and Restaurantji list it as closed, but a What Now article (Buckeye expansion, spring 2026) still names a Glendale location. Verify. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900155,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-the-spicery",
+  "acquired_via": "claude-research",
+  "name": "The Spicery",
+  "venue": "The Spicery",
+  "category": "food",
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "food",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/dining-guide-best-restaurants-in-old-towne-glendale-11268625/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/dining-guide-best-restaurants-in-old-towne-glendale-11268625/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/dining-guide-best-restaurants-in-old-towne-glendale-11268625/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Catlin Court Historic District in Downtown Glendale, outside the zone box. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900156,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-sugar-factory-glendale",
+  "acquired_via": "claude-research",
+  "name": "Sugar Factory (Glendale)",
+  "venue": "Sugar Factory (Glendale)",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "9375 W Coyotes Blvd, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American brasserie / desserts and novelty cocktails",
+  "tags": [
+   "food",
+   "american brasserie / desserts and novelty cocktails",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/sugar-factory-is-now-open-in-glendale-we-took-the-sweet-and-colorful-menu-for-a-spin-17064649/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/sugar-factory-is-now-open-in-glendale-we-took-the-sweet-and-colorful-menu-for-a-spin-17064649/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/sugar-factory-is-now-open-in-glendale-we-took-the-sweet-and-colorful-menu-for-a-spin-17064649/"
+   },
+   {
+    "curator": "Mouth by Southwest",
+    "url": "https://mouthbysouthwest.com/2023/07/10/las-vegas-based-sugar-factory-makes-sweet-debut-at-westgate-in-glendale"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Las Vegas-based national chain, and its first Arizona location. Included as a spectacle and group-celebration spot, not for its food. | borderline: Touristy by design. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900157,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-tulum-modern-mexican",
+  "acquired_via": "claude-research",
+  "name": "Tulum Modern Mexican",
+  "venue": "Tulum Modern Mexican",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "6770 N Sunrise Blvd, G207, Glendale, AZ",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Modern Mexican (fine dining)",
+  "genres": [
+   "cocktail bar"
+  ],
+  "tags": [
+   "food",
+   "modern mexican (fine dining)",
+   "cocktail bar",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "azbigmedia.com",
+  "source_url": "https://azbigmedia.com/lifestyle/tulum-modern-mexican-opens-at-westgate-entertainment-district/",
+  "ticket_url": "https://azbigmedia.com/lifestyle/tulum-modern-mexican-opens-at-westgate-entertainment-district/",
+  "sources": [
+   {
+    "curator": "AZ Big Media",
+    "url": "https://azbigmedia.com/lifestyle/tulum-modern-mexican-opens-at-westgate-entertainment-district/"
+   },
+   {
+    "curator": "Westgate Entertainment District (official site)",
+    "url": "https://westgateaz.com/food-fun/dining-directory/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900158,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-desert-diamond-arena",
+  "acquired_via": "claude-research",
+  "name": "Desert Diamond Arena",
+  "venue": "Desert Diamond Arena",
+  "category": "music",
+  "also": [
+   "sports",
+   "comedy"
+  ],
+  "address": "9400 W Maryland Ave, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "arena pop",
+   "rock",
+   "country",
+   "Latin",
+   "hip hop"
+  ],
+  "website": "https://www.desertdiamondarena.com",
+  "tags": [
+   "music",
+   "arena pop",
+   "rock",
+   "country",
+   "latin",
+   "hip hop",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/music/every-desert-diamond-arena-concert-announced-for-2026-so-far-40655088/",
+  "ticket_url": "https://www.desertdiamondarena.com",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/music/every-desert-diamond-arena-concert-announced-for-2026-so-far-40655088/"
+   },
+   {
+    "curator": "Ticketmaster Blog venue guides",
+    "url": "https://blog.ticketmaster.com/venue-faq-desert-diamond-arena-glendale-az/"
+   },
+   {
+    "curator": "Experience Glendale / Visit Glendale",
+    "url": "https://experienceglendaleaz.com/blog/post/the-ultimate-arizona-cardinals-game-day-weekend-sports-dining-entertainment-guide"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "Glendale Q&A pass",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900159,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-lucie-s-sage-sand-bar-grill",
+  "acquired_via": "claude-research",
+  "name": "Lucie's Sage & Sand Bar & Grill",
+  "venue": "Lucie's Sage & Sand Bar & Grill",
+  "category": "music",
+  "also": [
+   "nightlife"
+  ],
+  "address": "13831 W Glendale Ave",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "country",
+   "live bands"
+  ],
+  "best_nights": "Country nights 8:30pm–midnight (Eventbrite); live bands out back (Airbnb review)",
+  "tags": [
+   "music",
+   "country",
+   "live bands",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "eventbrite.com",
+  "source_url": "https://www.eventbrite.com/e/get-ready-for-a-night-of-authentic-boot-stompin-country-music-tickets-1972849335470",
+  "ticket_url": "https://www.eventbrite.com/e/get-ready-for-a-night-of-authentic-boot-stompin-country-music-tickets-1972849335470",
+  "sources": [
+   {
+    "curator": "Eventbrite listing",
+    "url": "https://www.eventbrite.com/e/get-ready-for-a-night-of-authentic-boot-stompin-country-music-tickets-1972849335470"
+   },
+   {
+    "curator": "Airbnb Experiences review",
+    "url": "https://www.airbnb.com/things-to-do/places/360757"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: About 4 mi west of the stadium on Glendale Ave, outside the zone box. Only an event listing and a user review cite it, with no critic. | Glendale Q&A pass",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900160,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-westside-blues-jazz",
+  "acquired_via": "claude-research",
+  "name": "Westside Blues & Jazz",
+  "venue": "Westside Blues & Jazz",
+  "category": "music",
+  "also": [
+   "nightlife"
+  ],
+  "address": "17045 N 59th Ave, Glendale, AZ 85308",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85308",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "blues",
+   "jazz",
+   "dance rock"
+  ],
+  "best_nights": "Live music Thu–Sun",
+  "website": "westsideblues.com",
+  "tags": [
+   "music",
+   "blues",
+   "jazz",
+   "dance rock",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of/2022/nightlife/best-blues-bar-14556517",
+  "ticket_url": "westsideblues.com",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/best-of/2022/nightlife/best-blues-bar-14556517"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/music/westside-blues-jazz-and-more-glendale-reopening-18669351/"
+   },
+   {
+    "curator": "Glendale Independent",
+    "url": "https://yourvalley.net/glendale-independent/stories/glendale-music-venue-fills-weekend-with-music,512095"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Well outside the zone: north Glendale at Bell Rd and 59th Ave, about 8+ mi from the stadium. Its status after the 2024 reopening is unverified. Include only if the map has a wider West Valley music layer. | Glendale Q&A pass",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900161,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-bar-louie-westgate",
+  "acquired_via": "claude-research",
+  "name": "Bar Louie (Westgate)",
+  "venue": "Bar Louie (Westgate)",
+  "category": "nightlife",
+  "also": [
+   "happyhour",
+   "sports"
+  ],
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American bar food",
+  "genres": [
+   "late-night bar"
+  ],
+  "tags": [
+   "nightlife",
+   "american bar food",
+   "late-night bar",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "blog.ticketmaster.com",
+  "source_url": "https://blog.ticketmaster.com/venue-faq-desert-diamond-arena-glendale-az/",
+  "ticket_url": "https://blog.ticketmaster.com/venue-faq-desert-diamond-arena-glendale-az/",
+  "sources": [
+   {
+    "curator": "Ticketmaster Blog venue guides",
+    "url": "https://blog.ticketmaster.com/venue-faq-desert-diamond-arena-glendale-az/"
+   },
+   {
+    "curator": "Visit Phoenix: Arizona Cardinals Game Day Guide",
+    "url": "https://visitphoenix.com/events/sports-events/arizona-cardinals-schedule/arizona-cardinals-game-day-guide/"
+   },
+   {
+    "curator": "Westgate Entertainment District (official site)",
+    "url": "https://westgateaz.com/dine/happy-hour-specials"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Borderline-standout chain. It is included because several game-day guides name it as the late-night spot and the fallback when Yard House is full on game day. | borderline: A generic chain. Keep it only if the map wants a late-night post-game option. | Glendale Q&A pass",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900162,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-carousel-arcade-bar",
+  "acquired_via": "claude-research",
+  "name": "Carousel Arcade Bar",
+  "venue": "Carousel Arcade Bar",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "6770 N Sunrise Blvd, Suite G111, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American bar food (Mac Daddy Cheeseburger)",
+  "genres": [
+   "arcade bar"
+  ],
+  "website": "carouselarcadebar.com",
+  "tags": [
+   "nightlife",
+   "american bar food (mac daddy cheeseburger)",
+   "arcade bar",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/location/carousel-arcade-bar-14556467/",
+  "ticket_url": "carouselarcadebar.com",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/carousel-arcade-bar-14556467/"
+   },
+   {
+    "curator": "The Arizona Republic / azcentral",
+    "url": "https://www.pressreader.com/usa/the-arizona-republic/20220320/282226604214596"
+   },
+   {
+    "curator": "Westgate Entertainment District (official site)",
+    "url": "https://westgateaz.com/tenant/carousel-arcade-bar"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "Glendale Q&A pass",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900163,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-desert-diamond-casino-west-valley",
+  "acquired_via": "claude-research",
+  "name": "Desert Diamond Casino West Valley",
+  "venue": "Desert Diamond Casino West Valley",
+  "category": "nightlife",
+  "also": [
+   "music",
+   "sports"
+  ],
+  "address": "9431 W Northern Ave, Glendale, AZ",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "tribute bands",
+   "live cover bands",
+   "sportsbook bar"
+  ],
+  "best_nights": "Thursday 7pm Legends Tribute Series (free outdoor); Friday 7–11pm Diamond Nights Live on the patio (2025 listings)",
+  "tags": [
+   "nightlife",
+   "tribute bands",
+   "live cover bands",
+   "sportsbook bar",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/location/desert-diamond-west-valley-casino-10878271/",
+  "ticket_url": "https://www.phoenixnewtimes.com/location/desert-diamond-west-valley-casino-10878271/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/desert-diamond-west-valley-casino-10878271/"
+   },
+   {
+    "curator": "ABC15",
+    "url": "https://www.abc15.com/entertainment/events/place-your-bets-new-desert-diamond-west-valley-casino-opens-in-glendale-arizona"
+   },
+   {
+    "curator": "azfamily (sponsored)",
+    "url": "https://www.azfamily.com/sponsored/desert-diamond-casino-west-valley-white-tanks-entertainment-events/fall-gets-lot-more-fun-west-side-whats-coming-desert-diamond-this-october/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: At Northern Ave and 91st Ave, slightly east of the 101 and about 1–2 mi south of Westgate. The event schedule comes from sponsored content. | Glendale Q&A pass",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900164,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-the-lola-cocktail-lab-eatery",
+  "acquired_via": "claude-research",
+  "name": "The Lola (Cocktail Lab & Eatery)",
+  "venue": "The Lola (Cocktail Lab & Eatery)",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "6770 N Sunrise Blvd, #109, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Modern American shareable plates; brunch (pancake flights)",
+  "genres": [
+   "cocktail bar"
+  ],
+  "tags": [
+   "nightlife",
+   "modern american shareable plates; brunch (pancake flights)",
+   "cocktail bar",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "arizonafoothillsmagazine.com",
+  "source_url": "https://arizonafoothillsmagazine.com/taste/phoenix-food-and-restaurant-news/the-lola-now-open-at-westgate-entertainment-district",
+  "ticket_url": "https://arizonafoothillsmagazine.com/taste/phoenix-food-and-restaurant-news/the-lola-now-open-at-westgate-entertainment-district",
+  "sources": [
+   {
+    "curator": "Arizona Foothills Magazine",
+    "url": "https://arizonafoothillsmagazine.com/taste/phoenix-food-and-restaurant-news/the-lola-now-open-at-westgate-entertainment-district"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: OpenTable reviews are mixed (about 3.4–3.7). A Tripleseat page gives a different address (9375 W Entertainment Blvd). | Glendale Q&A pass",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900165,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-carousel",
+  "acquired_via": "claude-research",
+  "name": "Carousel",
+  "venue": "Carousel",
+  "category": "sports",
+  "also": [
+   "nightlife"
+  ],
+  "address": "6770 N. Sunrise Blvd., Glendale",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "sports bar",
+   "arcade"
+  ],
+  "tags": [
+   "sports",
+   "sports bar",
+   "arcade",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-phoenix-bars-and-restaurants-to-watch-world-cup-40673148/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-phoenix-bars-and-restaurants-to-watch-world-cup-40673148/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times World Cup bars guide",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-phoenix-bars-and-restaurants-to-watch-world-cup-40673148/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900166,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-chicken-n-pickle-glendale",
+  "acquired_via": "claude-research",
+  "name": "Chicken N Pickle (Glendale)",
+  "venue": "Chicken N Pickle (Glendale)",
+  "category": "sports",
+  "also": [
+   "food"
+  ],
+  "address": "9330 W Hanna Lane, Glendale, AZ",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American (rotisserie chicken)",
+  "website": "https://chickennpickle.com/location/glendale",
+  "tags": [
+   "sports",
+   "american (rotisserie chicken)",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "ktar.com",
+  "source_url": "https://ktar.com/arizona-news/chicken-n-pickle-westgate-entertainment-district-glendale-state-farm-stadium",
+  "ticket_url": "https://chickennpickle.com/location/glendale",
+  "sources": [
+   {
+    "curator": "KTAR News",
+    "url": "https://ktar.com/arizona-news/chicken-n-pickle-westgate-entertainment-district-glendale-state-farm-stadium"
+   },
+   {
+    "curator": "AZ Big Media",
+    "url": "https://azbigmedia.com/lifestyle/chicken-n-pickle-opens-at-westgate-entertainment-district"
+   },
+   {
+    "curator": "The Arizona Republic / azcentral",
+    "url": "https://www.yahoo.com/entertainment/try-hot-pot-giant-milkshakes-140030829.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Multi-state chain, and its first Arizona location. Standout as a pickleball emporium: 11 courts, indoor and outdoor games, and bars next to the stadium. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900167,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-crooked-pint-ale-house-glendale",
+  "acquired_via": "claude-research",
+  "name": "Crooked Pint Ale House (Glendale)",
+  "venue": "Crooked Pint Ale House (Glendale)",
+  "category": "sports",
+  "also": [
+   "food"
+  ],
+  "address": "6151 N 99th Ave, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American (burgers, pub food)",
+  "website": "https://www.crookedpint.com",
+  "tags": [
+   "sports",
+   "american (burgers, pub food)",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "crookedpint.com",
+  "source_url": "https://www.crookedpint.com/?p=22023",
+  "ticket_url": "https://www.crookedpint.com",
+  "sources": [
+   {
+    "curator": "Crooked Pint (venue's own post)",
+    "url": "https://www.crookedpint.com/?p=22023"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Multi-state chain inside the Holiday Inn by the 101. Not clearly standout. It is a pre/post-game option west of the freeway. | borderline: Cited only by its own marketing ('Best Sports Bar & Burger Restaurant in Glendale') plus listings. Weak curator signal. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900168,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-spinato-s-pizzeria-family-kitchen-at-betmgm-sportsbook-state-farm-stadium",
+  "acquired_via": "claude-research",
+  "name": "Spinato's Pizzeria & Family Kitchen at BetMGM Sportsbook (State Farm Stadium)",
+  "venue": "Spinato's Pizzeria & Family Kitchen at BetMGM Sportsbook (State Farm Stadium)",
+  "category": "sports",
+  "also": [
+   "food"
+  ],
+  "address": "9591 W Sportsman's Park North, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Pizza / Italian-American",
+  "best_nights": "Cardinals game days",
+  "tags": [
+   "sports",
+   "pizza / italian-american",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "whatnow.com",
+  "source_url": "https://whatnow.com/?p=425999",
+  "ticket_url": "https://whatnow.com/?p=425999",
+  "sources": [
+   {
+    "curator": "What Now Phoenix",
+    "url": "https://whatnow.com/?p=425999"
+   },
+   {
+    "curator": "Arizona Cardinals",
+    "url": "https://azcardinals.com/stadium/sportsbook"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/food-drink/arizona-cardinals-name-spinatos-official-team-pizza-19640132/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: It was slated to soft open Oct 5, 2026 in the former Flanker space. I could not confirm that it actually opened. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900169,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-state-farm-stadium",
+  "acquired_via": "claude-research",
+  "name": "State Farm Stadium",
+  "venue": "State Farm Stadium",
+  "category": "sports",
+  "also": [
+   "music"
+  ],
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "stadium concerts"
+  ],
+  "best_nights": "Cardinals home games; Fiesta Bowl",
+  "website": "https://www.azcardinals.com/stadium/",
+  "tags": [
+   "sports",
+   "stadium concerts",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "azcardinals.com",
+  "source_url": "https://www.azcardinals.com/gameday/pre-game-activities",
+  "ticket_url": "https://www.azcardinals.com/stadium/",
+  "sources": [
+   {
+    "curator": "Arizona Cardinals",
+    "url": "https://www.azcardinals.com/gameday/pre-game-activities"
+   },
+   {
+    "curator": "Ticketmaster Blog venue guides",
+    "url": "https://blog.ticketmaster.com/things-to-do-near-state-farm-stadium/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900170,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-thirsty-lion-gastropub-westgate",
+  "acquired_via": "claude-research",
+  "name": "Thirsty Lion Gastropub (Westgate)",
+  "venue": "Thirsty Lion Gastropub (Westgate)",
+  "category": "sports",
+  "also": [
+   "food",
+   "happyhour"
+  ],
+  "address": "6770 N Sunrise Blvd, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American gastropub",
+  "website": "https://www.thirstylionrestaurant.com",
+  "tags": [
+   "sports",
+   "american gastropub",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "ktar.com",
+  "source_url": "https://ktar.com/arizona-news/thirsty-lion-opens-westgate-glendale",
+  "ticket_url": "https://www.thirstylionrestaurant.com",
+  "sources": [
+   {
+    "curator": "KTAR News",
+    "url": "https://ktar.com/arizona-news/thirsty-lion-opens-westgate-glendale"
+   },
+   {
+    "curator": "Glendale Independent",
+    "url": "https://www.yourvalley.net/glendale-independent/stories/new-glendale-grill-opens-rooftop-bar,553145"
+   },
+   {
+    "curator": "Westgate Entertainment District (official site)",
+    "url": "https://westgateaz.com/tenant/thirsty-lion/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Multi-state gastropub chain. This is its largest Arizona location: two stories, about 12,650 sq ft for up to 515 guests, plus a covered rooftop bar of about 3,983 sq ft for 200, close to the stadium. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900171,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-topgolf-glendale",
+  "acquired_via": "claude-research",
+  "name": "Topgolf Glendale",
+  "venue": "Topgolf Glendale",
+  "category": "sports",
+  "also": [
+   "nightlife"
+  ],
+  "address": "6101 N 99th Ave, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "website": "https://topgolf.com/us/glendale",
+  "tags": [
+   "sports",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "ktar.com",
+  "source_url": "https://ktar.com/story/2225431/latest-valley-topgolf-location-set-to-open-friday/",
+  "ticket_url": "https://topgolf.com/us/glendale",
+  "sources": [
+   {
+    "curator": "KTAR News",
+    "url": "https://ktar.com/story/2225431/latest-valley-topgolf-location-set-to-open-friday/"
+   },
+   {
+    "curator": "ABC15",
+    "url": "https://www.abc15.com/entertainment/events/first-look-topgolf-preparing-to-open-in-glendale"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: National chain, included as the Loop 101 corridor's main group-activity venue, across the freeway from the stadium (ABC15). | borderline: Just west of Loop 101 (101 and Bethany Home Rd). Inside the corridor, but outside Westgate proper. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900172,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-yard-house-westgate",
+  "acquired_via": "claude-research",
+  "name": "Yard House (Westgate)",
+  "venue": "Yard House (Westgate)",
+  "category": "sports",
+  "also": [
+   "food",
+   "happyhour"
+  ],
+  "address": "9401 W Westgate Blvd, Glendale, AZ 85305",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "zip": "85305",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American / global gastropub",
+  "tags": [
+   "sports",
+   "american / global gastropub",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "blog.ticketmaster.com",
+  "source_url": "https://blog.ticketmaster.com/things-to-do-near-state-farm-stadium/",
+  "ticket_url": "https://blog.ticketmaster.com/things-to-do-near-state-farm-stadium/",
+  "sources": [
+   {
+    "curator": "Ticketmaster Blog venue guides",
+    "url": "https://blog.ticketmaster.com/things-to-do-near-state-farm-stadium/"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/yard-house-6487687"
+   },
+   {
+    "curator": "Visit Phoenix: Arizona Cardinals Game Day Guide",
+    "url": "https://visitphoenix.com/events/sports-events/arizona-cardinals-schedule/arizona-cardinals-game-day-guide/"
+   },
+   {
+    "curator": "Experience Glendale / Visit Glendale",
+    "url": "https://visitglendale.com/blog/post/top-restaurants-in-the-west-valley-near-spring-training-ballparks/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Standout chain: 100+ beers on tap (MapQuest company copy; another listing says 130 tap handles). Every game-day guide names it, and it won New Times Best Sports Bar, West Valley (2010). | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900173,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-glendale-waterdance-plaza-westgate-dancing-fountain",
+  "acquired_via": "claude-research",
+  "name": "WaterDance Plaza (Westgate dancing fountain)",
+  "venue": "WaterDance Plaza (Westgate dancing fountain)",
+  "category": "vista",
+  "also": [
+   "community"
+  ],
+  "address": "",
+  "hood": "Glendale / Westgate",
+  "zone": "glendale-westgate",
+  "city": "Glendale",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "best_nights": "Fri–Sat evening shows run until midnight (one Westgate page)",
+  "website": "https://westgateaz.com/venue/waterdance-plaza/",
+  "tags": [
+   "vista",
+   "glendale / westgate",
+   "glendale"
+  ],
+  "source": "westgateaz.com",
+  "source_url": "https://westgateaz.com/venue/waterdance-plaza/",
+  "ticket_url": "https://westgateaz.com/venue/waterdance-plaza/",
+  "sources": [
+   {
+    "curator": "Westgate Entertainment District (official site)",
+    "url": "https://westgateaz.com/venue/waterdance-plaza/"
+   },
+   {
+    "curator": "Phoenix New Times",
+    "url": "https://www.phoenixnewtimes.com/location/waterdance-plaza-at-westgate-entertainment-district-6498146"
+   },
+   {
+    "curator": "Experience Glendale / Visit Glendale",
+    "url": "https://visitglendale.com/blog/post/spend-the-holidays-in-glendale-az/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Touristy, but it is the district's photo-op centerpiece. | Glendale Q&A pass",
+  "last_checked": "2026-11-27"
+ }
+]

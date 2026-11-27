@@ -65,3 +65,26 @@ This folder sits on the session branch of `Ai.Web-Full-Library-`, the only branc
 Its natural home is `hyperlo.ca/PHX/` (next to `/SF` and the `la-metro` `/LA`). Copy it across, or ask
 Claude to port it. The frontend (`PHX/index.html` from `engine/build-view.js`) is a separate step once the
 rows are approved.
+
+## Status — 2026-11-27 (first pass, Claude research)
+
+| zone | candidates | music + nightlife | chains | borderline |
+|---|---|---|---|---|
+| Downtown Phoenix | 96 | 37 | 4 | 26 |
+| Midtown Phoenix | 24 | 2 | 1 | 9 |
+| Warehouse District | 11 | 7 | 0 | 6 |
+| Downtown Tempe (ASU) | 43 | 18 | 2 | 18 |
+| Old Town Scottsdale | 66 | 26 | 1 | 29 |
+| Glendale / Westgate | 34 | 7 | 12 | 23 |
+| **total** | **274** | | **20** | **95** |
+
+78 curators. 23 rejects (closed or not open), including Bar Smith, Monarch Theatre, Shady Park, Darkstar,
+Low Key Piano Bar, Gordon Biersch Westgate, Flanker and VAI Resort (not open yet).
+
+**Caveat:** this session's network blocked direct page fetches (phoenixnewtimes.com, dtphx.org,
+theinfatuation.com, phoenixmag.com, experiencescottsdale.com, downtowntempe.com), so every candidate comes
+from search-result evidence. `data/out/` is therefore a **preview** (`status: auto`, `curation_confidence:
+unverified`, no coordinates) until GroundControl fetches each page on the Mac and Adam approves. Thin spots
+for `mine-curators.js` to fill: Midtown music and nightlife, the Warehouse District, the Downtown Phoenix Inc.
+directory, the New Times "100 best bars" list, film, theater, fitness and record shops. Downtown also has a
+house/techno club gap since Bar Smith and Monarch closed.

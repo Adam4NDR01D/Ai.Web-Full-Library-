@@ -1,0 +1,1368 @@
+[
+ {
+  "id": 900174,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-phoenix-art-museum",
+  "acquired_via": "claude-research",
+  "name": "Phoenix Art Museum",
+  "venue": "Phoenix Art Museum",
+  "category": "art",
+  "also": [
+   "community"
+  ],
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 (Best Art Museum)",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Search snippet named it the departure point for free First Friday shuttles; no direct museum listing was retrieved.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900175,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-5th-avenue-cafe",
+  "acquired_via": "claude-research",
+  "name": "5th Avenue Cafe",
+  "venue": "5th Avenue Cafe",
+  "category": "coffee",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "breakfast cafe",
+  "tags": [
+   "coffee",
+   "breakfast cafe",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "atly.com",
+  "source_url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee",
+  "ticket_url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee",
+  "sources": [
+   {
+    "curator": "Atly",
+    "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Atly's 'Midtown' bounds are loose — confirm location inside box.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900176,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-berdena-s-at-the-fred",
+  "acquired_via": "claude-research",
+  "name": "Berdena's at the Fred",
+  "venue": "Berdena's at the Fred",
+  "category": "coffee",
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "atly.com",
+  "source_url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee",
+  "ticket_url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee",
+  "sources": [
+   {
+    "curator": "Atly",
+    "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900177,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-case-study-coffee-lounge",
+  "acquired_via": "claude-research",
+  "name": "Case Study Coffee Lounge",
+  "venue": "Case Study Coffee Lounge",
+  "category": "coffee",
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "atly.com",
+  "source_url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee",
+  "ticket_url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee",
+  "sources": [
+   {
+    "curator": "Atly",
+    "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900178,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-lux-central",
+  "acquired_via": "claude-research",
+  "name": "Lux Central",
+  "venue": "Lux Central",
+  "category": "coffee",
+  "address": "4400 N Central Ave",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: North of Indian School — just outside box.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900179,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-press-coffee-roasters-central",
+  "acquired_via": "claude-research",
+  "name": "Press Coffee Roasters (Central)",
+  "venue": "Press Coffee Roasters (Central)",
+  "category": "coffee",
+  "address": "1616 N Central Ave #102",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900180,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-window-coffee-bar",
+  "acquired_via": "claude-research",
+  "name": "Window Coffee Bar",
+  "venue": "Window Coffee Bar",
+  "category": "coffee",
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "atly.com",
+  "source_url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee-date-spots",
+  "ticket_url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee-date-spots",
+  "sources": [
+   {
+    "curator": "Atly",
+    "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee-date-spots"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900181,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-the-torch-theatre",
+  "acquired_via": "claude-research",
+  "name": "The Torch Theatre",
+  "venue": "The Torch Theatre",
+  "category": "comedy",
+  "also": [
+   "workshop"
+  ],
+  "address": "4721 N Central Ave",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 23,
+  "time": "7:00 PM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "comedy",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/",
+  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: North of Indian School Rd — outside Midtown box.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900182,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-curaleaf-midtown",
+  "acquired_via": "claude-research",
+  "name": "Curaleaf – Midtown",
+  "venue": "Curaleaf – Midtown",
+  "category": "dispensary",
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 8,
+  "endHour": 22,
+  "time": "8:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "dispensary",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "leafly.com",
+  "source_url": "https://leafly.com/dispensary-info/midtown-roots-d5f2",
+  "ticket_url": "https://leafly.com/dispensary-info/midtown-roots-d5f2",
+  "sources": [
+   {
+    "curator": "Leafly",
+    "url": "https://leafly.com/dispensary-info/midtown-roots-d5f2"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: National MSO; ~2,900 reviews averaging 4.6, 14 stations — the high-volume Midtown option.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900183,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-story-cannabis-midtown-phoenix",
+  "acquired_via": "claude-research",
+  "name": "Story Cannabis – Midtown Phoenix",
+  "venue": "Story Cannabis – Midtown Phoenix",
+  "category": "dispensary",
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 8,
+  "endHour": 22,
+  "time": "8:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "dispensary",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "leafly.com",
+  "source_url": "https://www.leafly.com/dispensary-info/story-midtown-phoenix/reviews",
+  "ticket_url": "https://www.leafly.com/dispensary-info/story-midtown-phoenix/reviews",
+  "sources": [
+   {
+    "curator": "Leafly",
+    "url": "https://www.leafly.com/dispensary-info/story-midtown-phoenix/reviews"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900184,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-chick-a-dee",
+  "acquired_via": "claude-research",
+  "name": "Chick-a-Dee",
+  "venue": "Chick-a-Dee",
+  "category": "food",
+  "address": "49 W Thomas Rd",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Thai (chicken rice)",
+  "tags": [
+   "food",
+   "thai (chicken rice)",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/",
+  "ticket_url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: 2023 source; status unverified.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900185,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-the-coronado",
+  "acquired_via": "claude-research",
+  "name": "The Coronado",
+  "venue": "The Coronado",
+  "category": "food",
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Plant-based",
+  "tags": [
+   "food",
+   "plant-based",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "ticket_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Coronado neighbourhood, east of 7th St.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900186,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-cowboy-seafood",
+  "acquired_via": "claude-research",
+  "name": "Cowboy Seafood",
+  "venue": "Cowboy Seafood",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "3112 N Central Ave (Park Central)",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Southern BBQ + coastal seafood",
+  "tags": [
+   "food",
+   "southern bbq + coastal seafood",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "axios.com",
+  "source_url": "https://www.axios.com/local/phoenix/2026/10/14/cowboy-seafood-midtown-phoenix-park-central-review",
+  "ticket_url": "https://www.axios.com/local/phoenix/2026/10/14/cowboy-seafood-midtown-phoenix-park-central-review",
+  "sources": [
+   {
+    "curator": "Axios Phoenix",
+    "url": "https://www.axios.com/local/phoenix/2026/10/14/cowboy-seafood-midtown-phoenix-park-central-review"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900187,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-durant-s",
+  "acquired_via": "claude-research",
+  "name": "Durant's",
+  "venue": "Durant's",
+  "category": "food",
+  "also": [
+   "nightlife",
+   "happyhour"
+  ],
+  "address": "2611 N Central Ave",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Steakhouse",
+  "website": "https://durantsaz.com",
+  "tags": [
+   "food",
+   "steakhouse",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "axios.com",
+  "source_url": "https://www.axios.com/local/phoenix/2025/12/10/durants-phoenix-renovated-reopening-new-owners",
+  "ticket_url": "https://durantsaz.com",
+  "sources": [
+   {
+    "curator": "Axios Phoenix",
+    "url": "https://www.axios.com/local/phoenix/2025/12/10/durants-phoenix-renovated-reopening-new-owners"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2025/12/10/durants-set-to-reopen-refreshed-and-renewed-after-10-month-restoration/"
+   },
+   {
+    "curator": "KTAR",
+    "url": "https://ktar.com/arizona-restaurant-news/durants-steakhouse-open"
+   },
+   {
+    "curator": "Arizona Foothills Magazine",
+    "url": "https://www.arizonafoothillsmagazine.com/taste/?p=30328"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900188,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-hope-s-brunch-house",
+  "acquired_via": "claude-research",
+  "name": "Hope's Brunch House",
+  "venue": "Hope's Brunch House",
+  "category": "food",
+  "address": "2508 N Central Ave",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Brunch / American-Mexican (breakfast enchiladas)",
+  "tags": [
+   "food",
+   "brunch / american-mexican (breakfast enchiladas)",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "axios.com",
+  "source_url": "https://www.axios.com/local/phoenix/2025/04/01/hopes-brunch-house-restaurant-phoenix",
+  "ticket_url": "https://www.axios.com/local/phoenix/2025/04/01/hopes-brunch-house-restaurant-phoenix",
+  "sources": [
+   {
+    "curator": "Axios Phoenix",
+    "url": "https://www.axios.com/local/phoenix/2025/04/01/hopes-brunch-house-restaurant-phoenix"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900189,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-king-salmon",
+  "acquired_via": "claude-research",
+  "name": "King Salmon",
+  "venue": "King Salmon",
+  "category": "food",
+  "address": "2825 N Central Ave",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Japanese izakaya / sushi",
+  "tags": [
+   "food",
+   "japanese izakaya / sushi",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/",
+  "ticket_url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: 2023 source; status unverified.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900190,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-ocotillo",
+  "acquired_via": "claude-research",
+  "name": "Ocotillo",
+  "venue": "Ocotillo",
+  "category": "food",
+  "also": [
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American / Southwestern",
+  "tags": [
+   "food",
+   "american / southwestern",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/reviews/ocotillo",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/reviews/ocotillo",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/reviews/ocotillo"
+   },
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900191,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-se-or-taco-express",
+  "acquired_via": "claude-research",
+  "name": "Señor Taco Express",
+  "venue": "Señor Taco Express",
+  "category": "food",
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican taco shop (quesabirria)",
+  "tags": [
+   "food",
+   "mexican taco shop (quesabirria)",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "axios.com",
+  "source_url": "https://www.axios.com/local/phoenix/2024/06/18/senor-taco-opens-central-phoenix-quesabirria",
+  "ticket_url": "https://www.axios.com/local/phoenix/2024/06/18/senor-taco-opens-central-phoenix-quesabirria",
+  "sources": [
+   {
+    "curator": "Axios Phoenix",
+    "url": "https://www.axios.com/local/phoenix/2024/06/18/senor-taco-opens-central-phoenix-quesabirria"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900192,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-tacos-chiwas",
+  "acquired_via": "claude-research",
+  "name": "Tacos Chiwas",
+  "venue": "Tacos Chiwas",
+  "category": "food",
+  "address": "1028 E Indian School Rd",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (Chihuahuan tacos)",
+  "tags": [
+   "food",
+   "mexican (chihuahuan tacos)",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: East of 7th St on Indian School — outside the box edge.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900193,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-tacos-huicho",
+  "acquired_via": "claude-research",
+  "name": "Tacos Huicho",
+  "venue": "Tacos Huicho",
+  "category": "food",
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (al pastor)",
+  "tags": [
+   "food",
+   "mexican (al pastor)",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "ticket_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900194,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-vayal-s-indian-kitchen",
+  "acquired_via": "claude-research",
+  "name": "Vayal's Indian Kitchen",
+  "venue": "Vayal's Indian Kitchen",
+  "category": "food",
+  "address": "507 W Thomas Rd",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Indian",
+  "tags": [
+   "food",
+   "indian",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "axios.com",
+  "source_url": "https://www.axios.com/local/phoenix/2024/03/12/vayals-indian-kitchen-review",
+  "ticket_url": "https://www.axios.com/local/phoenix/2024/03/12/vayals-indian-kitchen-review",
+  "sources": [
+   {
+    "curator": "Axios Phoenix",
+    "url": "https://www.axios.com/local/phoenix/2024/03/12/vayals-indian-kitchen-review"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900195,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-the-wild-thaiger",
+  "acquired_via": "claude-research",
+  "name": "The Wild Thaiger",
+  "venue": "The Wild Thaiger",
+  "category": "food",
+  "address": "",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Thai",
+  "tags": [
+   "food",
+   "thai",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "idealist.org",
+  "source_url": "https://www.idealist.org/en/nonprofit/13c29618f63f4db49e5b53963464961f-midtown-neighborhood-association-phoenix",
+  "ticket_url": "https://www.idealist.org/en/nonprofit/13c29618f63f4db49e5b53963464961f-midtown-neighborhood-association-phoenix",
+  "sources": [
+   {
+    "curator": "Midtown Neighborhood Association",
+    "url": "https://www.idealist.org/en/nonprofit/13c29618f63f4db49e5b53963464961f-midtown-neighborhood-association-phoenix"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900196,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-the-green-woodpecker",
+  "acquired_via": "claude-research",
+  "name": "The Green Woodpecker",
+  "venue": "The Green Woodpecker",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "3110 N Central Ave (Park Central)",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Tacos al pastor (limited menu)",
+  "genres": [
+   "beer bar"
+  ],
+  "tags": [
+   "nightlife",
+   "tacos al pastor (limited menu)",
+   "beer bar",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/",
+  "ticket_url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: 2023 source; status unverified.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900197,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-midtown-kobalt",
+  "acquired_via": "claude-research",
+  "name": "Kobalt",
+  "venue": "Kobalt",
+  "category": "nightlife",
+  "also": [
+   "comedy",
+   "music"
+  ],
+  "address": "3110 N Central Ave (Park Central)",
+  "hood": "Midtown Phoenix",
+  "zone": "midtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "karaoke",
+   "drag",
+   "LGBTQ+"
+  ],
+  "best_nights": "Wednesday comedy night; karaoke/drag; later Fri/Sat",
+  "tags": [
+   "nightlife",
+   "karaoke",
+   "drag",
+   "lgbtq+",
+   "midtown phoenix",
+   "phoenix"
+  ],
+  "source": "outxout.com",
+  "source_url": "https://outxout.com/venue/kobaltphoenix",
+  "ticket_url": "https://outxout.com/venue/kobaltphoenix",
+  "sources": [
+   {
+    "curator": "Out x Out",
+    "url": "https://outxout.com/venue/kobaltphoenix"
+   },
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/location/kobalt-6480764"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ }
+]

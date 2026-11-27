@@ -1,0 +1,5895 @@
+[
+ {
+  "id": 900001,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-eye-lounge",
+  "acquired_via": "claude-research",
+  "name": "Eye Lounge",
+  "venue": "Eye Lounge",
+  "category": "art",
+  "address": "419 E Roosevelt St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/",
+  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
+   },
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900002,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-five15-arts",
+  "acquired_via": "claude-research",
+  "name": "Five15 Arts",
+  "venue": "Five15 Arts",
+  "category": "art",
+  "address": "515 E Roosevelt St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/",
+  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900003,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-modified-arts",
+  "acquired_via": "claude-research",
+  "name": "Modified Arts",
+  "venue": "Modified Arts",
+  "category": "art",
+  "also": [
+   "music"
+  ],
+  "address": "407 E Roosevelt St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/arts-culture/twenty-years-of-modified-arts-how-the-gallery-changed-roosevelt-row-11402724/",
+  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/twenty-years-of-modified-arts-how-the-gallery-changed-roosevelt-row-11402724/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/arts-culture/twenty-years-of-modified-arts-how-the-gallery-changed-roosevelt-row-11402724/"
+   },
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900004,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-monorchid",
+  "acquired_via": "claude-research",
+  "name": "monOrchid",
+  "venue": "monOrchid",
+  "category": "art",
+  "address": "214 E Roosevelt St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/",
+  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
+   },
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900005,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-perihelion-arts",
+  "acquired_via": "claude-research",
+  "name": "Perihelion Arts",
+  "venue": "Perihelion Arts",
+  "category": "art",
+  "address": "610 E Roosevelt St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 10,
+  "endHour": 17,
+  "time": "10:00 AM",
+  "end": "5:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "art",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/",
+  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900006,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-the-brill-line",
+  "acquired_via": "claude-research",
+  "name": "The Brill Line",
+  "venue": "The Brill Line",
+  "category": "coffee",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "joe.coffee",
+  "source_url": "https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix",
+  "ticket_url": "https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix",
+  "sources": [
+   {
+    "curator": "joe.coffee",
+    "url": "https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900007,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-cartel-coffee-lab-downtown",
+  "acquired_via": "claude-research",
+  "name": "Cartel Coffee Lab (Downtown)",
+  "venue": "Cartel Coffee Lab (Downtown)",
+  "category": "coffee",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900008,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-fair-trade-cafe",
+  "acquired_via": "claude-research",
+  "name": "Fair Trade Cafe",
+  "venue": "Fair Trade Cafe",
+  "category": "coffee",
+  "address": "1020 N First Ave",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "dtphx.org",
+  "source_url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/",
+  "ticket_url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/",
+  "sources": [
+   {
+    "curator": "Downtown Phoenix Inc. (cited only; mined by other agent)",
+    "url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Snippet did not name the cafe explicitly against the address; confirm.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900009,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-jobot-coffee",
+  "acquired_via": "claude-research",
+  "name": "Jobot Coffee",
+  "venue": "Jobot Coffee",
+  "category": "coffee",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "crepes",
+  "tags": [
+   "coffee",
+   "crepes",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "dtphx.org",
+  "source_url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/",
+  "ticket_url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/",
+  "sources": [
+   {
+    "curator": "Downtown Phoenix Inc. (cited only; mined by other agent)",
+    "url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/"
+   },
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900010,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-kahvi-coffee-cafe",
+  "acquired_via": "claude-research",
+  "name": "Kahvi Coffee + Cafe",
+  "venue": "Kahvi Coffee + Cafe",
+  "category": "coffee",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "joe.coffee",
+  "source_url": "https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix",
+  "ticket_url": "https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix",
+  "sources": [
+   {
+    "curator": "joe.coffee",
+    "url": "https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900011,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-royal-coffee-bar",
+  "acquired_via": "claude-research",
+  "name": "Royal Coffee Bar",
+  "venue": "Royal Coffee Bar",
+  "category": "coffee",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900012,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-songbird-coffee-tea-house",
+  "acquired_via": "claude-research",
+  "name": "Songbird Coffee & Tea House",
+  "venue": "Songbird Coffee & Tea House",
+  "category": "coffee",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "dtphx.org",
+  "source_url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/",
+  "ticket_url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/",
+  "sources": [
+   {
+    "curator": "Downtown Phoenix Inc. (cited only; mined by other agent)",
+    "url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900013,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-valley-coffee-company",
+  "acquired_via": "claude-research",
+  "name": "Valley Coffee Company",
+  "venue": "Valley Coffee Company",
+  "category": "coffee",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink (breakfast sandwiches)",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900014,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-stand-up-live",
+  "acquired_via": "claude-research",
+  "name": "Stand Up Live",
+  "venue": "Stand Up Live",
+  "category": "comedy",
+  "also": [
+   "openmic"
+  ],
+  "address": "50 W Jefferson St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 23,
+  "time": "7:00 PM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "comedy",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/greater-phoenix-comedy-clubs/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/greater-phoenix-comedy-clubs/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/greater-phoenix-comedy-clubs/"
+   },
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/arts-culture/5-great-comedy-clubs-in-phoenix-18830344/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900015,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-nirvana-cannabis-downtown-phoenix",
+  "acquired_via": "claude-research",
+  "name": "Nirvana Cannabis – Downtown Phoenix",
+  "venue": "Nirvana Cannabis – Downtown Phoenix",
+  "category": "dispensary",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 8,
+  "endHour": 22,
+  "time": "8:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "dispensary",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "leafly.com",
+  "source_url": "https://www.leafly.com/dispensary-info/nirvana-center-downtown-phoenix",
+  "ticket_url": "https://www.leafly.com/dispensary-info/nirvana-center-downtown-phoenix",
+  "sources": [
+   {
+    "curator": "Leafly",
+    "url": "https://www.leafly.com/dispensary-info/nirvana-center-downtown-phoenix"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Multi-location AZ/regional brand; 4.7 on Leafly. | borderline: A Leafly user review says the store is 'going away soon' — unconfirmed.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900016,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-trulieve-roosevelt-row",
+  "acquired_via": "claude-research",
+  "name": "Trulieve – Roosevelt Row",
+  "venue": "Trulieve – Roosevelt Row",
+  "category": "dispensary",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 8,
+  "endHour": 22,
+  "time": "8:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "dispensary",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "leafly.com",
+  "source_url": "https://www.leafly.com/dispensary-info/turlieve-roosevelt-row",
+  "ticket_url": "https://www.leafly.com/dispensary-info/turlieve-roosevelt-row",
+  "sources": [
+   {
+    "curator": "Leafly",
+    "url": "https://www.leafly.com/dispensary-info/turlieve-roosevelt-row"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: National MSO; the dispensary category is chain-dominated — nearest rec store to Roosevelt Row. | borderline: At Roosevelt & 7th St — eastern zone edge. Mixed reviews.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900017,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-anhelo",
+  "acquired_via": "claude-research",
+  "name": "Anhelo",
+  "venue": "Anhelo",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Contemporary tasting menu",
+  "tags": [
+   "food",
+   "contemporary tasting menu",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "ticket_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900018,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-bacanora",
+  "acquired_via": "claude-research",
+  "name": "Bacanora",
+  "venue": "Bacanora",
+  "category": "food",
+  "address": "1301 Grand Ave., #1, Phoenix, AZ 85007",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "zip": "85007",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (Sonoran, wood-fired)",
+  "tags": [
+   "food",
+   "mexican (sonoran, wood-fired)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Top 50 (special-occasion)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times restaurant guide",
+    "url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/bacanora-11579618"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Grand Ave corridor, just west of 7th Ave edge of Downtown.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900019,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-bad-jimmy-s",
+  "acquired_via": "claude-research",
+  "name": "Bad Jimmy's",
+  "venue": "Bad Jimmy's",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "108 E Pierce St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Burgers (smash)",
+  "tags": [
+   "food",
+   "burgers (smash)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/",
+  "ticket_url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/"
+   },
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/reviews"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900020,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-carly-s-bistro",
+  "acquired_via": "claude-research",
+  "name": "Carly's Bistro",
+  "venue": "Carly's Bistro",
+  "category": "food",
+  "also": [
+   "vista",
+   "happyhour"
+  ],
+  "address": "128 E Roosevelt St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American bistro",
+  "tags": [
+   "food",
+   "american bistro",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "yahoo.com",
+  "source_url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html",
+  "ticket_url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html",
+  "sources": [
+   {
+    "curator": "Arizona Republic (syndicated)",
+    "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
+   },
+   {
+    "curator": "AZ Big Media",
+    "url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900021,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-casa-de-julia",
+  "acquired_via": "claude-research",
+  "name": "Casa de Julia",
+  "venue": "Casa de Julia",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (pork belly, aguachile)",
+  "tags": [
+   "food",
+   "mexican (pork belly, aguachile)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2024/12/28/a-guide-to-dining-in-central-phoenix-in-2025/",
+  "ticket_url": "https://www.phoenixmag.com/2024/12/28/a-guide-to-dining-in-central-phoenix-in-2025/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2024/12/28/a-guide-to-dining-in-central-phoenix-in-2025/"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2025/11/03/best-new-restaurants-of-2025/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900022,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-chac-nne-patisserie-downtown",
+  "acquired_via": "claude-research",
+  "name": "Chacónne Patisserie (downtown)",
+  "venue": "Chacónne Patisserie (downtown)",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Bakery / French pastry",
+  "tags": [
+   "food",
+   "bakery / french pastry",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900023,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-cibo",
+  "acquired_via": "claude-research",
+  "name": "Cibo",
+  "venue": "Cibo",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Pizza (Neapolitan, wood-fired)",
+  "tags": [
+   "food",
+   "pizza (neapolitan, wood-fired)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "ticket_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2025 Best Restaurant Patio",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2025/food-and-drink/best-restaurant-patio-22738493"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900024,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-cleaverman",
+  "acquired_via": "claude-research",
+  "name": "Cleaverman",
+  "venue": "Cleaverman",
+  "category": "food",
+  "also": [
+   "music",
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Steakhouse",
+  "genres": [
+   "live music (lounge)"
+  ],
+  "tags": [
+   "food",
+   "steakhouse",
+   "live music (lounge)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "axios.com",
+  "source_url": "https://www.axios.com/local/phoenix/2026/07/07/cleaverman-steakhouse-review-downtown-phoenix",
+  "ticket_url": "https://www.axios.com/local/phoenix/2026/07/07/cleaverman-steakhouse-review-downtown-phoenix",
+  "sources": [
+   {
+    "curator": "Axios Phoenix",
+    "url": "https://www.axios.com/local/phoenix/2026/07/07/cleaverman-steakhouse-review-downtown-phoenix"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Best New Speakeasy",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/best-new-speakeasy-40701780/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900025,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-cornish-pasty-co-downtown",
+  "acquired_via": "claude-research",
+  "name": "Cornish Pasty Co. (Downtown)",
+  "venue": "Cornish Pasty Co. (Downtown)",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "7 W Monroe St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "British (pasties) / pub",
+  "tags": [
+   "food",
+   "british (pasties) / pub",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+  "ticket_url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900026,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-farish-house",
+  "acquired_via": "claude-research",
+  "name": "Farish House",
+  "venue": "Farish House",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "unspecified in source (pre-show dinner / wine)",
+  "tags": [
+   "food",
+   "unspecified in source (pre-show dinner / wine)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "ticket_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900027,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-first-last",
+  "acquired_via": "claude-research",
+  "name": "First & Last",
+  "venue": "First & Last",
+  "category": "food",
+  "address": "1001 N. Third Ave., #1, Phoenix",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "food",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Top 50 (neighborhood favorites)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900028,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-harumi-sushi-bar",
+  "acquired_via": "claude-research",
+  "name": "Harumi Sushi Bar",
+  "venue": "Harumi Sushi Bar",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Japanese (sushi)",
+  "tags": [
+   "food",
+   "japanese (sushi)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+  "ticket_url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900029,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-hero-vivili-hospitality-group",
+  "acquired_via": "claude-research",
+  "name": "Hero (Vivili Hospitality Group)",
+  "venue": "Hero (Vivili Hospitality Group)",
+  "category": "food",
+  "address": "1030 N First St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Modern Italian with Japanese influences",
+  "website": "https://phxhero.com",
+  "tags": [
+   "food",
+   "modern italian with japanese influences",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/",
+  "ticket_url": "https://phxhero.com",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Name inferred from the website domain (phxhero.com) given in the Oct 2026 roundup snippet — confirm exact name.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900030,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-huarachis-taqueria",
+  "acquired_via": "claude-research",
+  "name": "Huarachis Taqueria",
+  "venue": "Huarachis Taqueria",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "814 N Central Ave",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (taqueria, ceviche)",
+  "website": "huarachis.com",
+  "tags": [
+   "food",
+   "mexican (taqueria, ceviche)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/perfect-for/drinking-great-cocktails",
+  "ticket_url": "huarachis.com",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/perfect-for/drinking-great-cocktails"
+   },
+   {
+    "curator": "Phoenix New Times Top 50",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times opening story",
+    "url": "https://www.phoenixnewtimes.com/restaurants/bacanoras-sister-restaurant-huarachis-taqueria-is-now-open-in-downtown-phoenix-17462216"
+   },
+   {
+    "curator": "Phoenix Magazine review (address)",
+    "url": "https://www.phoenixmag.com/2024/03/07/dining-review-huarachis-taqueria-in-phoenix"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900031,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-latha",
+  "acquired_via": "claude-research",
+  "name": "Latha",
+  "venue": "Latha",
+  "category": "food",
+  "also": [
+   "music"
+  ],
+  "address": "628 E Adams St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Pan-African / diaspora (Africa, Caribbean, Brazil, US South)",
+  "genres": [
+   "Afrobeats",
+   "R&B",
+   "soul"
+  ],
+  "best_nights": "Fri & Sat 6–9pm live local musicians / Afrobeats DJ",
+  "tags": [
+   "food",
+   "pan-african / diaspora (africa, caribbean, brazil, us south)",
+   "afrobeats",
+   "r&b",
+   "soul",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://theinfatuation.com/phoenix/reviews/latha",
+  "ticket_url": "https://theinfatuation.com/phoenix/reviews/latha",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://theinfatuation.com/phoenix/reviews/latha"
+   },
+   {
+    "curator": "OpenTable",
+    "url": "https://opentable.com/r/latha-restaurant-phoenix"
+   },
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://phoenixnewtimes.com/restaurants/new-downtown-phoenix-restaurant-latha-serves-flavors-from-africa-and-the-diaspora-16036792"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900032,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-lom-wong",
+  "acquired_via": "claude-research",
+  "name": "Lom Wong",
+  "venue": "Lom Wong",
+  "category": "food",
+  "address": "218 E. Portland St., Phoenix, AZ 85004",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "zip": "85004",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Thai (regional)",
+  "tags": [
+   "food",
+   "thai (regional)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/reviews/lom-wong",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/reviews/lom-wong",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/reviews/lom-wong"
+   },
+   {
+    "curator": "Arizona Republic (syndicated)",
+    "url": "https://www.aol.com/news/best-downtown-phoenix-restaurants-classic-120125701.html"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 (Best Restaurant overall)",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   },
+   {
+    "curator": "Phoenix New Times Top 50 (Aug 2026 refresh)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times location page",
+    "url": "https://www.phoenixnewtimes.com/location/lom-wong-13641611/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900033,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-lovebite-dumplings",
+  "acquired_via": "claude-research",
+  "name": "Lovebite Dumplings",
+  "venue": "Lovebite Dumplings",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Dumplings",
+  "tags": [
+   "food",
+   "dumplings",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900034,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-malegria-latin-cafe",
+  "acquired_via": "claude-research",
+  "name": "Malegria Latin Cafe",
+  "venue": "Malegria Latin Cafe",
+  "category": "food",
+  "also": [
+   "coffee"
+  ],
+  "address": "1031 Grand Ave., Phoenix",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Latin (Mexican, Guatemalan, Salvadoran)",
+  "tags": [
+   "food",
+   "latin (mexican, guatemalan, salvadoran)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Top 50 (new & noteworthy)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times opening story",
+    "url": "https://www.phoenixnewtimes.com/food-drink/new-latin-cafe-opens-on-grand-avenue-in-phoenix-meet-malegria-22166091/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Grand Ave & Fillmore, just west of 7th Ave edge.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900035,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-matilda-s-all-day",
+  "acquired_via": "claude-research",
+  "name": "Matilda's All Day",
+  "venue": "Matilda's All Day",
+  "category": "food",
+  "also": [
+   "coffee"
+  ],
+  "address": "822 N. Sixth Ave., Phoenix",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "All-day cafe / brunch",
+  "tags": [
+   "food",
+   "all-day cafe / brunch",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Top 50 (new & noteworthy)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times what to order",
+    "url": "https://www.phoenixnewtimes.com/food-drink/matildas-opens-downtown-what-to-order-at-new-phoenix-cafe-40656334/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900036,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-matt-s-big-breakfast",
+  "acquired_via": "claude-research",
+  "name": "Matt's Big Breakfast",
+  "venue": "Matt's Big Breakfast",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American breakfast",
+  "tags": [
+   "food",
+   "american breakfast",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900037,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-pa-la-downtown",
+  "acquired_via": "claude-research",
+  "name": "Pa'la Downtown",
+  "venue": "Pa'la Downtown",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Seafood (global)",
+  "tags": [
+   "food",
+   "seafood (global)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "ticket_url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900038,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-palma",
+  "acquired_via": "claude-research",
+  "name": "Palma",
+  "venue": "Palma",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "food",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Named in Visit Phoenix Roosevelt Row list without description — cuisine unknown; confirm.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900039,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-par-five-sports-grill",
+  "acquired_via": "claude-research",
+  "name": "Par Five Sports Grill",
+  "venue": "Par Five Sports Grill",
+  "category": "food",
+  "also": [
+   "sports"
+  ],
+  "address": "1 E Adams St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Modern Sonoran",
+  "tags": [
+   "food",
+   "modern sonoran",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/",
+  "ticket_url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900040,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-pinky-s",
+  "acquired_via": "claude-research",
+  "name": "Pinky's",
+  "venue": "Pinky's",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American (late-night)",
+  "tags": [
+   "food",
+   "american (late-night)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-late-night-eats-40698064/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-late-night-eats-40698064/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 (late-night eats)",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-late-night-eats-40698064/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900041,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-pizzeria-bianco-heritage-square",
+  "acquired_via": "claude-research",
+  "name": "Pizzeria Bianco (Heritage Square)",
+  "venue": "Pizzeria Bianco (Heritage Square)",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Pizza (wood-fired)",
+  "tags": [
+   "food",
+   "pizza (wood-fired)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+   },
+   {
+    "curator": "Arizona Republic (syndicated)",
+    "url": "https://www.aol.com/news/best-downtown-phoenix-restaurants-classic-120125701.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900042,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-pomo-pizzeria-downtown",
+  "acquired_via": "claude-research",
+  "name": "Pomo Pizzeria (Downtown)",
+  "venue": "Pomo Pizzeria (Downtown)",
+  "category": "food",
+  "address": "705 N First St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Pizza (Neapolitan)",
+  "tags": [
+   "food",
+   "pizza (neapolitan)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/",
+  "ticket_url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900043,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-pony-s-mich-s",
+  "acquired_via": "claude-research",
+  "name": "PoNy's Michés",
+  "venue": "PoNy's Michés",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Michelada bar / seafood snacks (shrimp fries)",
+  "tags": [
+   "food",
+   "michelada bar / seafood snacks (shrimp fries)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+  "ticket_url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Cuisine inferred from BOV award (Best Shrimp Fries) and name; confirm concept.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900044,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-saint-pasta",
+  "acquired_via": "claude-research",
+  "name": "Saint Pasta",
+  "venue": "Saint Pasta",
+  "category": "food",
+  "address": "100 W. Portland St., Phoenix",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Italian-American (red-sauce pasta)",
+  "tags": [
+   "food",
+   "italian-american (red-sauce pasta)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Top 50",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink (Caesar salad)",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900045,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-sake-haus",
+  "acquired_via": "claude-research",
+  "name": "Sake Haus",
+  "venue": "Sake Haus",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Japanese (sushi)",
+  "tags": [
+   "food",
+   "japanese (sushi)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900046,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-sottise",
+  "acquired_via": "claude-research",
+  "name": "Sottise",
+  "venue": "Sottise",
+  "category": "food",
+  "also": [
+   "nightlife",
+   "happyhour"
+  ],
+  "address": "1025 N. Second St., Phoenix",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "French",
+  "tags": [
+   "food",
+   "french",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+   },
+   {
+    "curator": "Phoenix New Times Top 50 (special-occasion)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900047,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-taco-boys",
+  "acquired_via": "claude-research",
+  "name": "Taco Boys",
+  "venue": "Taco Boys",
+  "category": "food",
+  "address": "620 E Roosevelt St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (Sonoran, mesquite carne asada)",
+  "tags": [
+   "food",
+   "mexican (sonoran, mesquite carne asada)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/perfect-for/drinking-great-cocktails",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/perfect-for/drinking-great-cocktails",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/perfect-for/drinking-great-cocktails"
+   },
+   {
+    "curator": "Arizona Republic (syndicated)",
+    "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900048,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-taco-chelo",
+  "acquired_via": "claude-research",
+  "name": "Taco Chelo",
+  "venue": "Taco Chelo",
+  "category": "food",
+  "also": [
+   "happyhour"
+  ],
+  "address": "501 E Roosevelt St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (tacos)",
+  "tags": [
+   "food",
+   "mexican (tacos)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+   },
+   {
+    "curator": "Arizona Republic (syndicated)",
+    "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Best Downtown Lunch",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-downtown-lunch-40698079/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900049,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-trapp-haus-bbq",
+  "acquired_via": "claude-research",
+  "name": "Trapp Haus BBQ",
+  "venue": "Trapp Haus BBQ",
+  "category": "food",
+  "address": "511 E Roosevelt St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "BBQ",
+  "tags": [
+   "food",
+   "bbq",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "yahoo.com",
+  "source_url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html",
+  "ticket_url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html",
+  "sources": [
+   {
+    "curator": "Arizona Republic (syndicated)",
+    "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900050,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-welcome-diner",
+  "acquired_via": "claude-research",
+  "name": "Welcome Diner",
+  "venue": "Welcome Diner",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Diner / Southern (fried chicken sandwich)",
+  "tags": [
+   "food",
+   "diner / southern (fried chicken sandwich)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/reviews/welcome-diner",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/reviews/welcome-diner",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/reviews/welcome-diner"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Technically Garfield, just east of the 7th St edge.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900051,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-wren-wolf",
+  "acquired_via": "claude-research",
+  "name": "Wren & Wolf",
+  "venue": "Wren & Wolf",
+  "category": "food",
+  "also": [
+   "nightlife"
+  ],
+  "address": "2 N Central Ave",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Modern American",
+  "tags": [
+   "food",
+   "modern american",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900052,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-ziggy-s-magic-pizza-shop",
+  "acquired_via": "claude-research",
+  "name": "Ziggy's Magic Pizza Shop",
+  "venue": "Ziggy's Magic Pizza Shop",
+  "category": "food",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Pizza",
+  "tags": [
+   "food",
+   "pizza",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife (Stardust Pinbar entry)",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900053,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-bunky-boutique",
+  "acquired_via": "claude-research",
+  "name": "Bunky Boutique",
+  "venue": "Bunky Boutique",
+  "category": "market",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 8,
+  "endHour": 13,
+  "time": "8:00 AM",
+  "end": "1:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "market",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/goods-and-services/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/goods-and-services/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Goods & Services",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/goods-and-services/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900054,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-the-churchill",
+  "acquired_via": "claude-research",
+  "name": "The Churchill",
+  "venue": "The Churchill",
+  "category": "market",
+  "also": [
+   "food",
+   "nightlife",
+   "community"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 8,
+  "endHour": 13,
+  "time": "8:00 AM",
+  "end": "1:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "food hall (multiple vendors)",
+  "tags": [
+   "market",
+   "food hall (multiple vendors)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+   },
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900055,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-arizona-financial-theatre",
+  "acquired_via": "claude-research",
+  "name": "Arizona Financial Theatre",
+  "venue": "Arizona Financial Theatre",
+  "category": "music",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "touring acts"
+  ],
+  "tags": [
+   "music",
+   "touring acts",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900056,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-copper-blues-rock-pub-kitchen",
+  "acquired_via": "claude-research",
+  "name": "Copper Blues Rock Pub & Kitchen",
+  "venue": "Copper Blues Rock Pub & Kitchen",
+  "category": "music",
+  "also": [
+   "nightlife",
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "rock",
+   "blues",
+   "tribute bands",
+   "acoustic",
+   "DJ"
+  ],
+  "best_nights": "Acoustic acts at happy hour; full bands weekends",
+  "tags": [
+   "music",
+   "rock",
+   "blues",
+   "tribute bands",
+   "acoustic",
+   "dj",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+   },
+   {
+    "curator": "Copper Blues (venue calendar)",
+    "url": "https://copperblueslive.com/phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Multi-location live-music pub brand (a Tempe bar of the same name is referenced); earns a spot as one of CityScape's few nightly live-music rooms with 60+ taps. | borderline: Touristy CityScape location; chain.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900057,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-crescent-ballroom",
+  "acquired_via": "claude-research",
+  "name": "Crescent Ballroom",
+  "venue": "Crescent Ballroom",
+  "category": "music",
+  "also": [
+   "nightlife",
+   "food"
+  ],
+  "address": "308 N Second Ave",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "indie",
+   "rock",
+   "metal",
+   "hip hop",
+   "Latin cumbia/tropical",
+   "local"
+  ],
+  "best_nights": "Clandestino! monthly Latin/cumbia night (date not stated in source)",
+  "tags": [
+   "music",
+   "indie",
+   "rock",
+   "metal",
+   "hip hop",
+   "latin cumbia/tropical",
+   "local",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+   },
+   {
+    "curator": "Songkick Phoenix",
+    "url": "https://www.songkick.com/venues/1417923-crescent-ballroom"
+   },
+   {
+    "curator": "Songkick Phoenix",
+    "url": "https://www.songkick.com/concerts/42899428-bleed-from-within-at-crescent-ballroom"
+   },
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/music/a-field-guide-to-the-valleys-latin-dance-clubs-11376063"
+   },
+   {
+    "curator": "Phoenix New Times 10 best music venues",
+    "url": "https://www.phoenixnewtimes.com/music/best-music-venues-phoenix-arizona-20573412/"
+   },
+   {
+    "curator": "Phoenix New Times 15th anniversary",
+    "url": "https://www.phoenixnewtimes.com/music/downtown-phoenix-concert-venue-crescent-ballroom-turns-15-40695055/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900058,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-the-lost-leaf",
+  "acquired_via": "claude-research",
+  "name": "The Lost Leaf",
+  "venue": "The Lost Leaf",
+  "category": "music",
+  "also": [
+   "nightlife",
+   "openmic"
+  ],
+  "address": "914 N 5th St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "jazz",
+   "experimental",
+   "indie",
+   "DJ"
+  ],
+  "best_nights": "Live music or DJs nightly, no cover; historic Tuesday 'Downtime' night (older PNT ref)",
+  "website": "https://www.thelostleaf.org",
+  "tags": [
+   "music",
+   "jazz",
+   "experimental",
+   "indie",
+   "dj",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "arizonafoothillsmagazine.com",
+  "source_url": "https://arizonafoothillsmagazine.com/aznightlife/bite-brew-plus-views-best-bars-coffee-shops-art-phoenix/5",
+  "ticket_url": "https://www.thelostleaf.org",
+  "sources": [
+   {
+    "curator": "Arizona Foothills Magazine",
+    "url": "https://arizonafoothillsmagazine.com/aznightlife/bite-brew-plus-views-best-bars-coffee-shops-art-phoenix/5"
+   },
+   {
+    "curator": "Fever",
+    "url": "https://feverup.com/en/phoenix/venue/the-lost-leaf"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900059,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-the-nash",
+  "acquired_via": "claude-research",
+  "name": "The Nash",
+  "venue": "The Nash",
+  "category": "music",
+  "also": [
+   "openmic",
+   "comedy"
+  ],
+  "address": "110 E Roosevelt St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "jazz",
+   "avant-garde jazz",
+   "traditional jazz"
+  ],
+  "best_nights": "Fri experimental/avant-garde; Sat traditional; Sun open jam session; monthly 'Jazz & Jokes' comedy + jazz night",
+  "website": "https://thenash.org",
+  "tags": [
+   "music",
+   "jazz",
+   "avant-garde jazz",
+   "traditional jazz",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/phoenix-faces-places-the-nash/",
+  "ticket_url": "https://thenash.org",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/phoenix-faces-places-the-nash/"
+   },
+   {
+    "curator": "The Nash (venue calendar)",
+    "url": "https://thenash.org/page/3"
+   },
+   {
+    "curator": "Jazzfuel",
+    "url": "https://jazzfuel.com/jazz-clubs-phoenix/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife (jazz)",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900060,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-valley-bar",
+  "acquired_via": "claude-research",
+  "name": "Valley Bar",
+  "venue": "Valley Bar",
+  "category": "music",
+  "also": [
+   "nightlife",
+   "comedy"
+  ],
+  "address": "130 N Central Ave",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "indie",
+   "Latin",
+   "soul",
+   "blues",
+   "pop",
+   "jazz",
+   "hip hop",
+   "R&B",
+   "West Coast hip hop/G-funk",
+   "local"
+  ],
+  "best_nights": "DJ nights: TEMPO (hip hop/R&B, DJ J3), '130 Club' hip hop/R&B, Ladies Night baile club; recurring Jazz & Jambalaya",
+  "tags": [
+   "music",
+   "indie",
+   "latin",
+   "soul",
+   "blues",
+   "pop",
+   "jazz",
+   "hip hop",
+   "r&b",
+   "west coast hip hop/g-funk",
+   "local",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+   },
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+   },
+   {
+    "curator": "Discotech",
+    "url": "https://app.discotech.me/events/38241991-function-with-dj-j3-west-coast-hip-hop-g-funk-hyphy-stoner-anthems-at-valley-bar"
+   },
+   {
+    "curator": "Songkick Phoenix",
+    "url": "https://songkick.com/concerts/43169010-kevian-kraemer-at-valley-bar"
+   },
+   {
+    "curator": "Phoenix New Times 9 downtown venues for local bands",
+    "url": "https://www.phoenixnewtimes.com/music/local-bands-downtown-phoenix-venues-comerica-van-buren-10395600/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900061,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-the-van-buren",
+  "acquired_via": "claude-research",
+  "name": "The Van Buren",
+  "venue": "The Van Buren",
+  "category": "music",
+  "address": "401 W. Van Buren St., Phoenix, AZ 85003",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "zip": "85003",
+  "hour": 19,
+  "endHour": 25,
+  "time": "7:00 PM",
+  "end": "1:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "indie",
+   "hip hop",
+   "country",
+   "rock",
+   "pop",
+   "touring acts (mixed)"
+  ],
+  "tags": [
+   "music",
+   "indie",
+   "hip hop",
+   "country",
+   "rock",
+   "pop",
+   "touring acts (mixed)",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+   },
+   {
+    "curator": "Songkick Phoenix",
+    "url": "https://songkick.com/venues/3477604-van-buren"
+   },
+   {
+    "curator": "Songkick Phoenix",
+    "url": "https://tickets.songkick.com/concerts/42533203-flatland-cavalry-at-van-buren"
+   },
+   {
+    "curator": "Phoenix New Times 10 best music venues",
+    "url": "https://www.phoenixnewtimes.com/music/best-music-venues-phoenix-arizona-20573412/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900062,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-angels-trumpet-ale-house",
+  "acquired_via": "claude-research",
+  "name": "Angels Trumpet Ale House",
+  "venue": "Angels Trumpet Ale House",
+  "category": "nightlife",
+  "also": [
+   "happyhour",
+   "food"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "gastropub",
+  "genres": [
+   "craft beer bar"
+  ],
+  "tags": [
+   "nightlife",
+   "gastropub",
+   "craft beer bar",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+   },
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900063,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-arizona-wilderness-brewing-co-dtphx",
+  "acquired_via": "claude-research",
+  "name": "Arizona Wilderness Brewing Co. (DTPHX)",
+  "venue": "Arizona Wilderness Brewing Co. (DTPHX)",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "brewpub",
+  "genres": [
+   "brewery"
+  ],
+  "tags": [
+   "nightlife",
+   "brewpub",
+   "brewery",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900064,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-barcoa-agaveria",
+  "acquired_via": "claude-research",
+  "name": "Barcoa Agaveria",
+  "venue": "Barcoa Agaveria",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican",
+  "genres": [
+   "agave/mezcal bar"
+  ],
+  "tags": [
+   "nightlife",
+   "mexican",
+   "agave/mezcal bar",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900065,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-bitter-twisted-cocktail-parlour",
+  "acquired_via": "claude-research",
+  "name": "Bitter & Twisted Cocktail Parlour",
+  "venue": "Bitter & Twisted Cocktail Parlour",
+  "category": "nightlife",
+  "also": [
+   "food",
+   "happyhour"
+  ],
+  "address": "1 W Jefferson St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "global bar food",
+  "genres": [
+   "craft cocktails"
+  ],
+  "tags": [
+   "nightlife",
+   "global bar food",
+   "craft cocktails",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+  "ticket_url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+   },
+   {
+    "curator": "Imbibe",
+    "url": "https://imbibemagazine.com/where-to-drink-in-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900066,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-blue-hound-kitchen-cocktails",
+  "acquired_via": "claude-research",
+  "name": "Blue Hound Kitchen & Cocktails",
+  "venue": "Blue Hound Kitchen & Cocktails",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "2 E Jefferson St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "New American",
+  "genres": [
+   "craft cocktails"
+  ],
+  "tags": [
+   "nightlife",
+   "new american",
+   "craft cocktails",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/",
+  "ticket_url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900067,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-club-downtown-club-dwntwn",
+  "acquired_via": "claude-research",
+  "name": "Club Downtown (Club DWNTWN)",
+  "venue": "Club Downtown (Club DWNTWN)",
+  "category": "nightlife",
+  "also": [
+   "music"
+  ],
+  "address": "702 N Central Ave",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "reggaeton",
+   "cumbia",
+   "salsa",
+   "bachata",
+   "merengue",
+   "norteña"
+  ],
+  "best_nights": "Saturday Latin night (Latin room: bachata/merengue/salsa/cumbia blocks); open to 3am+",
+  "tags": [
+   "nightlife",
+   "reggaeton",
+   "cumbia",
+   "salsa",
+   "bachata",
+   "merengue",
+   "norteña",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "salsavida.com",
+  "source_url": "https://www.salsavida.com/event/arizona/phoenix/latin-night-saturdays-at-club-downtown/",
+  "ticket_url": "https://www.salsavida.com/event/arizona/phoenix/latin-night-saturdays-at-club-downtown/",
+  "sources": [
+   {
+    "curator": "Salsa Vida",
+    "url": "https://www.salsavida.com/event/arizona/phoenix/latin-night-saturdays-at-club-downtown/"
+   },
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/music/a-field-guide-to-the-valleys-latin-dance-clubs-11376063"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Status in late 2026 not independently confirmed; Salsa Vida lists 2026 Saturday dates.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900068,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-club-dwntwn",
+  "acquired_via": "claude-research",
+  "name": "Club DWNTWN",
+  "venue": "Club DWNTWN",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "Top 40",
+   "hip hop",
+   "Latin urbano"
+  ],
+  "tags": [
+   "nightlife",
+   "top 40",
+   "hip hop",
+   "latin urbano",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "ticket_url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times best nightclubs & dance spots",
+    "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Older NT guide; current status not confirmed.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900069,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-coabana",
+  "acquired_via": "claude-research",
+  "name": "Coabana",
+  "venue": "Coabana",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Cuban tapas",
+  "genres": [
+   "cocktail lounge"
+  ],
+  "tags": [
+   "nightlife",
+   "cuban tapas",
+   "cocktail lounge",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/",
+  "ticket_url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Only 2022 source; status unverified.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900070,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-filthy-martini",
+  "acquired_via": "claude-research",
+  "name": "Filthy Martini",
+  "venue": "Filthy Martini",
+  "category": "nightlife",
+  "address": "455 N. Third St., #1005, Phoenix",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "speakeasy",
+   "cocktail bar"
+  ],
+  "tags": [
+   "nightlife",
+   "speakeasy",
+   "cocktail bar",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/best-new-speakeasy-40701780/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/best-new-speakeasy-40701780/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Best New Speakeasy",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/best-new-speakeasy-40701780/"
+   },
+   {
+    "curator": "Phoenix New Times best-bars party page (address)",
+    "url": "https://www.phoenixnewtimes.com/opinion/phoenix-new-times-best-bars-party-invitation-40709236/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900071,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-floor-13-rooftop-bar",
+  "acquired_via": "claude-research",
+  "name": "Floor 13 Rooftop Bar",
+  "venue": "Floor 13 Rooftop Bar",
+  "category": "nightlife",
+  "also": [
+   "vista"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "rooftop",
+   "craft cocktails"
+  ],
+  "tags": [
+   "nightlife",
+   "rooftop",
+   "craft cocktails",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+  "ticket_url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900072,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-ghost-donkey",
+  "acquired_via": "claude-research",
+  "name": "Ghost Donkey",
+  "venue": "Ghost Donkey",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "mezcal bar"
+  ],
+  "tags": [
+   "nightlife",
+   "mezcal bar",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": true,
+  "needs_review": true,
+  "review_note": "chain: Multi-city mezcal/agave bar brand; included because it anchors the Roosevelt Row bar crawl per Visit Phoenix and PNT Top 100. | borderline: Chain; touristy-leaning.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900073,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-gracie-s-tax-bar",
+  "acquired_via": "claude-research",
+  "name": "Gracie's Tax Bar",
+  "venue": "Gracie's Tax Bar",
+  "category": "nightlife",
+  "address": "711 N. 7th Ave., Phoenix, AZ 85007",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "zip": "85007",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "dive bar",
+   "neighborhood bar",
+   "theme nights"
+  ],
+  "tags": [
+   "nightlife",
+   "dive bar",
+   "neighborhood bar",
+   "theme nights",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+  "ticket_url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Best Bar Theme Nights",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/best-bar-theme-nights-40701798/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: On the 7th Ave west edge of the Downtown box.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900074,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-hanny-s",
+  "acquired_via": "claude-research",
+  "name": "Hanny's",
+  "venue": "Hanny's",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "American",
+  "genres": [
+   "martini lounge"
+  ],
+  "tags": [
+   "nightlife",
+   "american",
+   "martini lounge",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+   },
+   {
+    "curator": "Imbibe",
+    "url": "https://imbibemagazine.com/where-to-drink-in-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900075,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-highball",
+  "acquired_via": "claude-research",
+  "name": "Highball",
+  "venue": "Highball",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "craft cocktails",
+   "neighborhood lounge"
+  ],
+  "tags": [
+   "nightlife",
+   "craft cocktails",
+   "neighborhood lounge",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+  "ticket_url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+   },
+   {
+    "curator": "VinePair",
+    "url": "https://vinepair.com/city-guide/phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Reported to occupy the former SideBar space; exact address not shown in sources seen — confirm it sits inside the Downtown box (7th Ave edge).",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900076,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-little-rituals",
+  "acquired_via": "claude-research",
+  "name": "Little Rituals",
+  "venue": "Little Rituals",
+  "category": "nightlife",
+  "also": [
+   "vista"
+  ],
+  "address": "132 S. Central Ave., 4th Floor, Phoenix, AZ 85004",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "zip": "85004",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "cocktail bar"
+  ],
+  "tags": [
+   "nightlife",
+   "cocktail bar",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+   },
+   {
+    "curator": "Phoenix New Times location page",
+    "url": "https://www.phoenixnewtimes.com/location/little-rituals-11362936/"
+   },
+   {
+    "curator": "Phoenix New Times best hotel bar in U.S.",
+    "url": "https://www.phoenixnewtimes.com/food-drink/downtown-phoenix-staple-named-the-best-hotel-bar-in-us-22175008/"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: also cited for Warehouse District — zone settled by the geocode box check",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900077,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-off-the-record",
+  "acquired_via": "claude-research",
+  "name": "Off the Record",
+  "venue": "Off the Record",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "group singalong"
+  ],
+  "tags": [
+   "nightlife",
+   "group singalong",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/listing/off-the-record/26673/",
+  "ticket_url": "https://www.visitphoenix.com/listing/off-the-record/26673/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/listing/off-the-record/26673/"
+   },
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900078,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-phoenix-bourbon-room",
+  "acquired_via": "claude-research",
+  "name": "Phoenix Bourbon Room",
+  "venue": "Phoenix Bourbon Room",
+  "category": "nightlife",
+  "address": "2 E Jefferson St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "whiskey bar"
+  ],
+  "tags": [
+   "nightlife",
+   "whiskey bar",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/",
+  "ticket_url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Only 2022 source seen; status unverified.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900079,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-pigtails",
+  "acquired_via": "claude-research",
+  "name": "Pigtails",
+  "venue": "Pigtails",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "1 E Washington St",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "seafood raw bar",
+  "genres": [
+   "craft cocktails",
+   "speakeasy"
+  ],
+  "tags": [
+   "nightlife",
+   "seafood raw bar",
+   "craft cocktails",
+   "speakeasy",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/",
+  "ticket_url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Source is 2022; confirm still operating at CityScape.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900080,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-quartz",
+  "acquired_via": "claude-research",
+  "name": "Quartz",
+  "venue": "Quartz",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "cocktail-forward restaurant (cuisine not specified)",
+  "genres": [
+   "craft cocktails"
+  ],
+  "tags": [
+   "nightlife",
+   "cocktail-forward restaurant (cuisine not specified)",
+   "craft cocktails",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/",
+  "ticket_url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900081,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-roosevelt",
+  "acquired_via": "claude-research",
+  "name": "Roosevelt",
+  "venue": "Roosevelt",
+  "category": "nightlife",
+  "also": [
+   "music",
+   "film"
+  ],
+  "address": "815 N. Second St., Phoenix",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "house",
+   "DJ",
+   "vinyl / listening bar"
+  ],
+  "best_nights": "House music on weekends; local DJs and vinyl sessions weeknights; monthly Cinehaze cult-film screenings (from Sept 2026)",
+  "tags": [
+   "nightlife",
+   "house",
+   "dj",
+   "vinyl / listening bar",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/arts-culture/roosevelt-bar-downtown-phoenix-40691573/",
+  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/roosevelt-bar-downtown-phoenix-40691573/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times opening story",
+    "url": "https://www.phoenixnewtimes.com/arts-culture/roosevelt-bar-downtown-phoenix-40691573/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900082,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-the-rose-garden",
+  "acquired_via": "claude-research",
+  "name": "The Rose Garden",
+  "venue": "The Rose Garden",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "cocktail parlor"
+  ],
+  "tags": [
+   "nightlife",
+   "cocktail parlor",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+  "ticket_url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900083,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-rough-rider",
+  "acquired_via": "claude-research",
+  "name": "Rough Rider",
+  "venue": "Rough Rider",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Modern American",
+  "genres": [
+   "speakeasy",
+   "craft cocktails"
+  ],
+  "tags": [
+   "nightlife",
+   "modern american",
+   "speakeasy",
+   "craft cocktails",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+  "ticket_url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+   },
+   {
+    "curator": "Arizona Republic (syndicated)",
+    "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900084,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-sana-sana-cervecer-a",
+  "acquired_via": "claude-research",
+  "name": "Sana Sana Cervecería",
+  "venue": "Sana Sana Cervecería",
+  "category": "nightlife",
+  "also": [
+   "happyhour"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "brewery",
+   "brewery / taproom"
+  ],
+  "tags": [
+   "nightlife",
+   "brewery",
+   "brewery / taproom",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-brewery-sana-sana-cerveceria-to-open-on-roosevelt-row-20847358/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-brewery-sana-sana-cerveceria-to-open-on-roosevelt-row-20847358/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-brewery-sana-sana-cerveceria-to-open-on-roosevelt-row-20847358/"
+   },
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/long-awaited-new-phoenix-brewery-opens-on-roosevelt-row-22749103/"
+   },
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: PNT reported it opening on Roosevelt Row; the 'opens' headline seen may refer to it — confirm status.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900085,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-sazerac",
+  "acquired_via": "claude-research",
+  "name": "Sazerac",
+  "venue": "Sazerac",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "nightlife",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "ticket_url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Named in Visit Phoenix list only; status/type unverified.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900086,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-seamus-mccaffrey-s-irish-pub",
+  "acquired_via": "claude-research",
+  "name": "Seamus McCaffrey's Irish Pub",
+  "venue": "Seamus McCaffrey's Irish Pub",
+  "category": "nightlife",
+  "also": [
+   "food"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Irish pub",
+  "genres": [
+   "Irish pub"
+  ],
+  "tags": [
+   "nightlife",
+   "irish pub",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900087,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-sky-lounge",
+  "acquired_via": "claude-research",
+  "name": "Sky Lounge",
+  "venue": "Sky Lounge",
+  "category": "nightlife",
+  "also": [
+   "music"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "reggaeton",
+   "cumbia",
+   "hip hop",
+   "Latin"
+  ],
+  "best_nights": "Latin Ladies Saturdays",
+  "tags": [
+   "nightlife",
+   "reggaeton",
+   "cumbia",
+   "hip hop",
+   "latin",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of/2017/la-vida/best-latin-nightclub-9729447",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of/2017/la-vida/best-latin-nightclub-9729447",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/best-of/2017/la-vida/best-latin-nightclub-9729447"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Newest source is 2017; current status and address unverified — local model must confirm.",
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900088,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-stardust-pinbar",
+  "acquired_via": "claude-research",
+  "name": "Stardust Pinbar",
+  "venue": "Stardust Pinbar",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "pinball bar",
+   "karaoke",
+   "dance floor"
+  ],
+  "best_nights": "Karaoke Wednesdays",
+  "tags": [
+   "nightlife",
+   "pinball bar",
+   "karaoke",
+   "dance floor",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900089,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-trophy-room",
+  "acquired_via": "claude-research",
+  "name": "Trophy Room",
+  "venue": "Trophy Room",
+  "category": "nightlife",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 17,
+  "endHour": 26,
+  "time": "5:00 PM",
+  "end": "2:00 AM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "genres": [
+   "craft cocktails",
+   "speakeasy"
+  ],
+  "tags": [
+   "nightlife",
+   "craft cocktails",
+   "speakeasy",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+  "ticket_url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+   },
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "brick_mortar": true,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900090,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-footprint-center",
+  "acquired_via": "claude-research",
+  "name": "Footprint Center",
+  "venue": "Footprint Center",
+  "category": "sports",
+  "also": [
+   "music"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 23,
+  "time": "11:00 AM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "sports",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "visitphoenix.com",
+  "source_url": "https://www.visitphoenix.com/events/sports-events/phoenix-suns-schedule/phoenix-suns-game-day-guide/",
+  "ticket_url": "https://www.visitphoenix.com/events/sports-events/phoenix-suns-schedule/phoenix-suns-game-day-guide/",
+  "sources": [
+   {
+    "curator": "Visit Phoenix",
+    "url": "https://www.visitphoenix.com/events/sports-events/phoenix-suns-schedule/phoenix-suns-game-day-guide/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Only the Visit Phoenix Suns Game Day Guide page title was seen; venue facts not extracted.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900091,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-great-arizona-puppet-theater",
+  "acquired_via": "claude-research",
+  "name": "Great Arizona Puppet Theater",
+  "venue": "Great Arizona Puppet Theater",
+  "category": "theater",
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 22,
+  "time": "7:00 PM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "theater",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Address not seen; believed near the McDowell Rd edge (Downtown/Midtown boundary) — verify.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900092,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-orpheum-theatre",
+  "acquired_via": "claude-research",
+  "name": "Orpheum Theatre",
+  "venue": "Orpheum Theatre",
+  "category": "theater",
+  "also": [
+   "vista"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 22,
+  "time": "7:00 PM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "theater",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+  "ticket_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+    "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900093,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-1-street-mural-project",
+  "acquired_via": "claude-research",
+  "name": "1½ Street Mural Project",
+  "venue": "1½ Street Mural Project",
+  "category": "vista",
+  "also": [
+   "art"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "vista",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2020/04/15/roosevelt-row-murals-a-walking-tour/",
+  "ticket_url": "https://www.phoenixmag.com/2020/04/15/roosevelt-row-murals-a-walking-tour/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2020/04/15/roosevelt-row-murals-a-walking-tour/"
+   },
+   {
+    "curator": "neighborhoods.com",
+    "url": "https://neighborhoods.com/blog/a-guide-to-roosevelt-rows-colorful-art-scene"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900094,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-eden-rooftop-kimpton-hotel-palomar",
+  "acquired_via": "claude-research",
+  "name": "Eden rooftop (Kimpton Hotel Palomar)",
+  "venue": "Eden rooftop (Kimpton Hotel Palomar)",
+  "category": "vista",
+  "also": [
+   "nightlife"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "vista",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixmag.com",
+  "source_url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+  "ticket_url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+  "sources": [
+   {
+    "curator": "PHOENIX magazine",
+    "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900095,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-jane-goat-desert-mural-hyatt-regency-phoenix",
+  "acquired_via": "claude-research",
+  "name": "Jane Goat desert mural (Hyatt Regency Phoenix)",
+  "venue": "Jane Goat desert mural (Hyatt Regency Phoenix)",
+  "category": "vista",
+  "also": [
+   "art"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "vista",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "azbigmedia.com",
+  "source_url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/",
+  "ticket_url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/",
+  "sources": [
+   {
+    "curator": "AZ Big Media",
+    "url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Attribution came via a PNT guide referenced in the mural search; confirm placement.",
+  "last_checked": "2026-11-27"
+ },
+ {
+  "id": 900096,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-timeless-mural-by-clyde-renaissance-phoenix-downtown",
+  "acquired_via": "claude-research",
+  "name": "'Timeless' mural by Clyde (Renaissance Phoenix Downtown)",
+  "venue": "'Timeless' mural by Clyde (Renaissance Phoenix Downtown)",
+  "category": "vista",
+  "also": [
+   "art"
+  ],
+  "address": "",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 6,
+  "endHour": 20,
+  "time": "6:00 AM",
+  "end": "8:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "vista",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "azbigmedia.com",
+  "source_url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/",
+  "ticket_url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/",
+  "sources": [
+   {
+    "curator": "AZ Big Media",
+    "url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/"
+   }
+  ],
+  "lat": null,
+  "lng": null,
+  "needs_geocode": true,
+  "chain": false,
+  "last_checked": "2026-11-27"
+ }
+]

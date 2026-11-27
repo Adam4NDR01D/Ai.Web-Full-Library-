@@ -1,0 +1,1316 @@
+{
+ "zone": "downtown-tempe",
+ "name": "Downtown Tempe (ASU)",
+ "gate": "standard",
+ "updated": "2026-11-27",
+ "candidates": [
+  {
+   "name": "ASU Art Museum",
+   "category": "art",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Profiled in 2026 arts picks; address not seen.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "seeds"
+   ]
+  },
+  {
+   "name": "Cartel Coffee Lab (University Dr original)",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "225 W University Dr #101, Tempe, AZ 85281",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The State Press",
+     "url": "https://statepress.com/article/2014/04/cartel-coffee-lab"
+    },
+    {
+     "curator": "Brian's Coffee Spot",
+     "url": "https://www.brian-coffee-spot.com/2017/01/16/cartel-coffee-lab-tempe"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Original roastery/cafe (opened ~2007-08). Arizona roaster with several AZ locations (local multi-unit) - chain false. State Press 2018 Best of ASU best coffee.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Tempe Improv",
+   "category": "comedy",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "930 E. University Drive, Tempe, AZ 85281",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/?p=79499"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/location/tempe-improv-comedy-theatre-6474011"
+    },
+    {
+     "curator": "The State Press",
+     "url": "https://www.statepress.com/article/2007/04/tempe-improv-adds-second-stage-to-venue"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Near University & Rural - eastern edge of zone.",
+   "notes": "Since 1984; touring stand-up; shows listed through Dec 2026.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Snakes & Lattes Tempe",
+   "category": "community",
+   "also": [
+    "coffee",
+    "nightlife"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+    }
+   ],
+   "chain": true,
+   "chain_note": "Multi-location board-game cafe brand; earns a spot as Mill Ave's only big board-game library with coffee + booze - a non-club night option.",
+   "borderline_note": "",
+   "notes": "Address not seen.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Cafe Lalibela",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "849 W. University Dr., Tempe",
+   "website": "",
+   "cuisine": "Ethiopian",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 10 best restaurants in Tempe",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+    },
+    {
+     "curator": "Phoenix New Times Top 50 (neighborhood favorites)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "~30 years serving ASU; 'strong case for the best African food in metro Phoenix'.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "seeds"
+   ]
+  },
+  {
+   "name": "Caffe Boa",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "398 S. Mill Ave., Tempe",
+   "website": "",
+   "cuisine": "Italian",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 10 best restaurants in Tempe (Boan & Crocker, Aug 13 2026)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+    },
+    {
+     "curator": "Phoenix New Times location page",
+     "url": "https://www.phoenixnewtimes.com/location/caffe-boa-6482604/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "A Mill Ave classic. Cuisine from general reputation; snippet called it a 'classic' only — verify.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "seeds"
+   ]
+  },
+  {
+   "name": "Cornish Pasty Co. (Mill Ave)",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "425 S Mill Avenue, Suite 111, Tempe, AZ 85281",
+   "website": "",
+   "cuisine": "Cornish / British pasties (pub)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/cornish-pasty-co-is-now-open-on-mill-avenue-in-tempe-8147243"
+    },
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/go/cornishpastycomillave"
+    },
+    {
+     "curator": "Mouth by Southwest",
+     "url": "https://mouthbysouthwest.com/2016/03/15/now-open-cornish-pasty-co-in-downtown-tempe"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Founded 2005 by Dean Thomas in Tempe (original at 960 W University Dr - just west of zone). Local AZ group with several locations.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Culinary Dropout (Tempe)",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "American gastropub",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://tempetourism.com/blog/fun-tempe-bars/"
+    }
+   ],
+   "chain": true,
+   "chain_note": "Fox Restaurant Concepts multi-location brand; kept only as the large patio/games anchor of the Farmer Arts area per Tempe Tourism.",
+   "borderline_note": "Chain; include only if map needs a big-group patio option.",
+   "notes": "Address not seen.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Daily Jam",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "breakfast / waffles",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Waffle spot on South Mill Ave; address not seen.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Desert Roots Kitchen",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "414 S. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "eclectic / global (New Times: 'reads like a global grocery list')",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Exact cuisine label not confirmed in snippet.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Filthy Animal",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "740 S. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "creative American (jungle-themed)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Yelp best new restaurant story",
+     "url": "https://www.phoenixnewtimes.com/food-drink/tempe-eatery-named-the-best-new-restaurant-in-the-u-s-40703352/"
+    },
+    {
+     "curator": "Phoenix Magazine",
+     "url": "https://www.phoenixmag.com/?p=148280"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Bottom of Mill Ave in the former P.F. Chang's space; Yelp's best new restaurant in the U.S. (Sept 2026). Cuisine not in snippet. / Phoenix Magazine 2025 Best of the Valley - 'finally a grown-up reason to head to Mill Avenue'; free valet.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "seeds",
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "House of Tricks",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "114 E. 7th St., Tempe, AZ 85281",
+   "website": "",
+   "cuisine": "Contemporary American",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "OpenTable",
+     "url": "https://www.opentable.com/r/house-of-tricks-tempe"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/house-of-tricks-in-tempe-happy-hour-report-card-7798439"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "One Airbnb (HK) listing marks it permanently closed; OpenTable and others show it operating - status needs verification.",
+   "notes": "Patio bar between a 1920s cottage and a 1903 adobe house; 2 blocks from Veterans Way light rail.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Sexy Burger",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "burgers (Wagyu)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Mouth by Southwest",
+     "url": "https://mouthbysouthwest.com/2025/12/29/top-10-new-restaurants-of-2025-in-the-phoenix-metro-area/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "New 2025 Mill Ave concept with a cheeky theme - novelty; status/quality still settling.",
+   "notes": "MXSW top 10 new restaurants of 2025.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Wild Barbecue",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "601 W. University Dr., Tempe",
+   "website": "",
+   "cuisine": "Texas-style barbecue with Jordanian influences",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 10 best restaurants in Tempe",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Opened 2025.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "seeds"
+   ]
+  },
+  {
+   "name": "Four Peaks Brewing - 8th Street Pub",
+   "category": "happyhour",
+   "also": [
+    "nightlife",
+    "food"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "1340 E. 8th Street, Tempe, AZ",
+   "website": "https://fourpeaks.com/8th-street-pub",
+   "cuisine": "brewpub / American",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/brews-in-tempe/"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40410061"
+    },
+    {
+     "curator": "Four Peaks",
+     "url": "https://fourpeaks.com/8th-street-pub"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "1340 E. 8th St is ~1/2 mile east of ASU, slightly beyond Rural Rd edge.",
+   "notes": "Original 1996 brewery in historic Borden creamery (National Register). AB InBev-owned since 2015; Saturday brewery tours.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Pedal Haus Brewery",
+   "category": "happyhour",
+   "also": [
+    "nightlife",
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "730 S Mill Ave, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "acoustic",
+    "singer-songwriter"
+   ],
+   "best_nights": "Thursday 6-8 PM Stephen Ashbrook (DTA listing)",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+    },
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://downtowntempe.com/do/stephen-ashbrook-live-on-mill"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Called Mill Avenue's only brewery in the Republic bar crawl (may be dated).",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Marquee Theatre",
+   "category": "music",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "730 N. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "rock",
+    "hip hop",
+    "indie"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/"
+    },
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/explore/culture-and-entertainment"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40409035"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Standing-room ~1,000-cap touring venue, 150+ acts/yr. Some Tempe Tourism listing pages show other addresses (layout mismatch) - 730 N. Mill per most sources.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Record High",
+   "category": "music",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "vinyl / audiophile records"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://phoenixnewtimes.com/music/record-stores-in-metro-phoenix-12-best-spots-for-vinyl-collectors-11263390"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "On University Dr west of SR 143 (industrial area) - at or beyond the Priest Dr west edge; current status not confirmed.",
+   "notes": "Only Tempe vinyl shop surfaced after Eastside Records closures.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Yucca Tap Room",
+   "category": "music",
+   "also": [
+    "nightlife",
+    "openmic"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "29 W. Southern Ave., Tempe, AZ 85282",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "punk",
+    "metal",
+    "indie",
+    "rock"
+   ],
+   "best_nights": "Monday open mic (Tempe Tourism); free local/touring shows most nights",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/"
+    },
+    {
+     "curator": "The State Press",
+     "url": "https://www.statepress.com/article/2014/04/yucca-tap-room"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2024/nightlife/best-place-to-see-a-punk-show-20218135"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "29 W. Southern Ave. is south of Apache Blvd, outside the zone box; included as the essential Tempe music room.",
+   "notes": "Live music since the early 1970s; New Times Best Place to See a Punk Show 2022-2025; Electric Bat Arcade next door; many shows free/21+.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "414 Pub & Pizza",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "pizza / pub",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/explore/culture-and-entertainment"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Tagged under DTA culture & entertainment; address not seen.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "C.A.S.A.",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "Italian (organic/local) per New Times; DTA tags 'C.A.S.A Cantina'",
+   "genres": [
+    "DJ",
+    "dance"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    },
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/explore/culture-and-entertainment"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Older NT guide; current status not confirmed.",
+   "notes": "On Sixth Street; remodeled. / Sources conflict on concept (New Times: Italian 20+ years; DTA: 'C.A.S.A Cantina'). Same owner as Sunbar/Shady Park. Address not seen.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "seeds",
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Casey Moore's Oyster House",
+   "category": "nightlife",
+   "also": [
+    "food",
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "850 S. Ash Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "seafood / oysters (pub)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/location/casey-moores-oyster-house-6482675"
+    },
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/restaurants-in-tempe-with-great-patios/"
+    },
+    {
+     "curator": "Phoenix Magazine",
+     "url": "https://www.phoenixmag.com/?p=148280"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "c.1910 house with huge patio, multiple Best Patio/Best Bar awards; dogs until 5pm; locals' escape from Mill crowds; rumoured haunted. Phoenix Mag 2025 Best of the Valley 'old school' nod to 'Casey's' bungalow bar.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Darkstar",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ",
+    "live music"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Older NT guide; current status not confirmed.",
+   "notes": "Two-story nightclub/music venue in the historic Tempe National Bank Building.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "seeds"
+   ]
+  },
+  {
+   "name": "Electric Bat Arcade",
+   "category": "nightlife",
+   "also": [
+    "immersive"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/sponsored/yucca-tap-room-affordable-thing-to-do-tempe-40671691/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Next door to Yucca Tap Room (Southern Ave) - outside zone; mentioned in a sponsored New Times piece.",
+   "notes": "Arcade bar paired with Yucca shows.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "The Handlebar",
+   "category": "nightlife",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "680 S Mill Ave, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+    },
+    {
+     "curator": "Airbnb local tips",
+     "url": "https://www.airbnb.com/things-to-do/places/45cf7b66-8cdb-4f8d-bd14-f77a0554d6e7"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Bicycle-themed craft-beer bar; lower-key option on Mill.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Idle Hands / Devil's Hideaway",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "401 S Mill Ave, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40587287"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Search snippet called it one of the newest bars on Mill; naming between the two concepts is unclear in the snippet.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Long Wong's at the Firehouse",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "1639 E Apache Blvd, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "local bands"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Foursquare (via search)",
+     "url": "https://lv.foursquare.com/michaelw4846893/list/mustvisit-bars-in-tempe"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "East of Rural Rd on Apache - outside zone; cited only by a Foursquare user list.",
+   "notes": "Name carries the legendary Tempe Long Wong's legacy; live-music programming not confirmed in sources seen.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Mill Cue Club",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "607 S. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "Top 40",
+    "EDM",
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    },
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Older NT guide; current status not confirmed.",
+   "notes": "Dancing plus billiards. / Pool hall open 25+ years; signature Long Island iced tea / giant blue cocktails. Mill Ave survivor.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "seeds",
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Mill's Modern Social",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://tempetourism.com/blog/fun-tempe-bars/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Games/billiards social bar listed by the tourism board; more group-outing than gem.",
+   "notes": "Tempe Tourism also lists Social Hall for games; addresses not seen.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Rodeo Ranch",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "501 S Mill Ave, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ",
+    "country-themed party"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://downtowntempe.com/go/rodeo-ranch"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "21+ Mill Ave party bar with mechanical bull and bottle service - student/bro crowd, not a local-cherished pick.",
+   "notes": "Live DJs, light show, dancing.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Sunbar Tempe",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "house",
+    "techno",
+    "EDM",
+    "live bands"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/music/sunbar-music-venue-bar-opening-downtown-tempe-11354238/"
+    },
+    {
+     "curator": "Relentless Beats",
+     "url": "https://relentlessbeats.com/events/jason-ross-sunbar-090526/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Outdoor bar/eatery with hidden indoor music room; DJ bookings via Relentless Beats into fall 2026 (Jason Ross 9/5/2026, techno night 10/23/2026). Same owner (Scott Price) as the now-closed Shady Park and Darkstar - status after Oct 2026 unconfirmed; address not seen.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Taste of Tops",
+   "category": "nightlife",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "403 W University Dr, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Cozy wine bar with deep craft-beer list (New Times); address from Foursquare listing in search results.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Time Out Lounge",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "3129 S Mill Ave, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40410587"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Far south of the zone box (south of Southern Ave).",
+   "notes": "New Times: mix of students and locals, far enough from Mill to avoid the club types.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Zuma",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ",
+    "dance"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Mill Ave dance club with live DJ at night - student club scene; address not seen.",
+   "notes": "",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Mullett Arena",
+   "category": "sports",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "411 S. Packard Drive, Tempe, AZ 85281",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Sun Devil Athletics",
+     "url": "https://thesundevils.com/facilities-venues/mullett-arena"
+    },
+    {
+     "curator": "Stadium Journey",
+     "url": "https://www.stadiumjourney.com/stadiums/mullett-arena-arizona-state-sun-devils"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "~5,000-seat ASU hockey arena (former Coyotes home); cashless; Mill Ave is the pre/post-game hub.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Varsity Tavern",
+   "category": "sports",
+   "also": [
+    "nightlife",
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://downtowntempe.com/go/varsity-tavern"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Sports bar by day, party/nightclub crowd at night - ASU game-day utility pick rather than a gem.",
+   "notes": "Lounge + nightclub + open-air space over Mill Ave; happy hour.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Zipps Sports Grill (Mill Ave)",
+   "category": "sports",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "690 S. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "American sports grill",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Weekday happy hour; local AZ sports-bar group (multiple Valley locations).",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "ASU Gammage",
+   "category": "theater",
+   "also": [
+    "vista"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+    },
+    {
+     "curator": "ASU News",
+     "url": "https://news.asu.edu/20240917-sun-devil-community-asu-gammage-marks-60-years-dazzling-audiences"
+    },
+    {
+     "curator": "Broadway League",
+     "url": "https://broadway.org/theatres/asu-gammage-tempe"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Broadway touring house; last non-residential Frank Lloyd Wright design. / Frank Lloyd Wright-designed 3,000-seat hall (1964); Broadway Across America - Arizona home; National Register 1985; interior refresh 2025. Address not seen in sources.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "seeds",
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Tempe Center for the Arts",
+   "category": "theater",
+   "also": [
+    "art",
+    "vista"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "700 W. Rio Salado Parkway, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/go/tempe-center-for-the-arts"
+    },
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/performing-arts-in-tempe/"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/location/tempe-center-for-the-arts-6475753"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "600-seat + 200-seat theaters, free Gallery at TCA, sculpture garden and lakeside amphitheater on Tempe Town Lake's south bank.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Hayden Butte (\"A\" Mountain)",
+   "category": "vista",
+   "also": [
+    "fitness"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/take-a-hike-tempe/"
+    },
+    {
+     "curator": "Sepia Denim blog",
+     "url": "https://sepia-denim-maeb.squarespace.com/blog/2025/5/4/quick-sunset-escape-hiking-hayden-butte-in-tempe-arizona"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Short steep hike; sunset views over Tempe Town Lake, ASU, downtown; trailhead behind Tempe Mission Palms; light rail access.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Hayden Flour Mill",
+   "category": "vista",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "119 S. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "live music sessions"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music"
+    },
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/events/mill-music-sessions/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Historic mill hosting Mill Music Sessions; base of A Mountain.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  },
+  {
+   "name": "Mill Avenue Gateway Sign",
+   "category": "vista",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "NT's write-up was mixed/ironic (nearly $2M sign); a photo-op landmark rather than a cherished spot.",
+   "notes": "94-ft sign over Mill Ave near University Dr, installed April 2026.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "seeds"
+   ]
+  },
+  {
+   "name": "Tempe Town Lake",
+   "category": "vista",
+   "also": [
+    "fitness",
+    "community"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "City of Tempe",
+     "url": "https://www.tempe.gov/government/community-services/tempe-town-lake/public-projects-at-town-lake"
+    },
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/take-a-hike-tempe/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Lake/park anchor of the zone's north edge; views from A Mountain and TCA.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "tempe-scottsdale"
+   ]
+  }
+ ]
+}

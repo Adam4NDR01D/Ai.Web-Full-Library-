@@ -1,0 +1,661 @@
+{
+ "zone": "midtown-phoenix",
+ "name": "Midtown Phoenix",
+ "gate": "standard",
+ "updated": "2026-11-27",
+ "candidates": [
+  {
+   "name": "Phoenix Art Museum",
+   "category": "art",
+   "also": [
+    "community"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
+    },
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 (Best Art Museum)",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Search snippet named it the departure point for free First Friday shuttles; no direct museum listing was retrieved.",
+   "notes": "Central Ave & McDowell. / Kusama infinity room; 9,000-piece fashion design collection. Address not seen in source.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core",
+    "seeds"
+   ]
+  },
+  {
+   "name": "5th Avenue Cafe",
+   "category": "coffee",
+   "also": [
+    "food"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "breakfast cafe",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Atly",
+     "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Atly's 'Midtown' bounds are loose — confirm location inside box.",
+   "notes": "Lines on weekends; arrive before 9am.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Berdena's at the Fred",
+   "category": "coffee",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Atly",
+     "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Twin Peaks-themed; dog-friendly patio.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Case Study Coffee Lounge",
+   "category": "coffee",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Atly",
+     "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Espresso/cappuccino; cozy interior, scenic patio.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Lux Central",
+   "category": "coffee",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "4400 N Central Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "North of Indian School — just outside box.",
+   "notes": "People-watching institution; almost always a line.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Press Coffee Roasters (Central)",
+   "category": "coffee",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "1616 N Central Ave #102",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Arizona mini-chain roaster; just north of McDowell (zone's south edge).",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Window Coffee Bar",
+   "category": "coffee",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Atly",
+     "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee-date-spots"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Prize wheel spin at checkout.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "The Torch Theatre",
+   "category": "comedy",
+   "also": [
+    "workshop"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "4721 N Central Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "North of Indian School Rd — outside Midtown box.",
+   "notes": "Arizona's first long-form improv theater; classes in six levels; $10 shows.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Curaleaf – Midtown",
+   "category": "dispensary",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Leafly",
+     "url": "https://leafly.com/dispensary-info/midtown-roots-d5f2"
+    }
+   ],
+   "chain": true,
+   "chain_note": "National MSO; ~2,900 reviews averaging 4.6, 14 stations — the high-volume Midtown option.",
+   "borderline_note": "",
+   "notes": "",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Story Cannabis – Midtown Phoenix",
+   "category": "dispensary",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Leafly",
+     "url": "https://www.leafly.com/dispensary-info/story-midtown-phoenix/reviews"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Leafly 4.7; staff praised. Story operates multiple AZ stores — chain status unconfirmed.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Chick-a-Dee",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "49 W Thomas Rd",
+   "website": "",
+   "cuisine": "Thai (chicken rice)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "2023 source; status unverified.",
+   "notes": "",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "The Coronado",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Plant-based",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Coronado neighbourhood, east of 7th St.",
+   "notes": "",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Cowboy Seafood",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "3112 N Central Ave (Park Central)",
+   "website": "",
+   "cuisine": "Southern BBQ + coastal seafood",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2026/10/14/cowboy-seafood-midtown-phoenix-park-central-review"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Chef Chris Collins / Common Ground Culinary; opened Oct 2026; tempura green beans, bacon-cheddar biscuits. PHOENIX mag snippet also names 'Angie's The New Fast Food' at the same address — naming conflict, confirm.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Durant's",
+   "category": "food",
+   "also": [
+    "nightlife",
+    "happyhour"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "2611 N Central Ave",
+   "website": "https://durantsaz.com",
+   "cuisine": "Steakhouse",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2025/12/10/durants-phoenix-renovated-reopening-new-owners"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2025/12/10/durants-set-to-reopen-refreshed-and-renewed-after-10-month-restoration/"
+    },
+    {
+     "curator": "KTAR",
+     "url": "https://ktar.com/arizona-restaurant-news/durants-steakhouse-open"
+    },
+    {
+     "curator": "Arizona Foothills Magazine",
+     "url": "https://www.arizonafoothillsmagazine.com/taste/?p=30328"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Since 1950; reopened Dec 17, 2025 after 10-month restoration under Mastro family; vintage room preserved. Film/TV-worthy mid-century interior.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Hope's Brunch House",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "2508 N Central Ave",
+   "website": "",
+   "cuisine": "Brunch / American-Mexican (breakfast enchiladas)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2025/04/01/hopes-brunch-house-restaurant-phoenix"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "King Salmon",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "2825 N Central Ave",
+   "website": "",
+   "cuisine": "Japanese izakaya / sushi",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "2023 source; status unverified.",
+   "notes": "",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Ocotillo",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "American / Southwestern",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/reviews/ocotillo"
+    },
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Big patio for groups; smoked beets, mesquite chicken, wood-fired beef ribs. Address not shown.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Señor Taco Express",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican taco shop (quesabirria)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2024/06/18/senor-taco-opens-central-phoenix-quesabirria"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Central Ave a few blocks south of Osborn, in a former Jack in the Box (address not shown).",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Tacos Chiwas",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "1028 E Indian School Rd",
+   "website": "",
+   "cuisine": "Mexican (Chihuahuan tacos)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "East of 7th St on Indian School — outside the box edge.",
+   "notes": "Lengua, tripe; local mini-chain (original location).",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Tacos Huicho",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican (al pastor)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "PHOENIX mag 'Midtown taqueria'; address not shown.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Vayal's Indian Kitchen",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "507 W Thomas Rd",
+   "website": "",
+   "cuisine": "Indian",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2024/03/12/vayals-indian-kitchen-review"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "The Wild Thaiger",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Thai",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Midtown Neighborhood Association",
+     "url": "https://www.idealist.org/en/nonprofit/13c29618f63f4db49e5b53963464961f-midtown-neighborhood-association-phoenix"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "MNA held a 2024 community meeting here; address not shown.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "The Green Woodpecker",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "3110 N Central Ave (Park Central)",
+   "website": "",
+   "cuisine": "Tacos al pastor (limited menu)",
+   "genres": [
+    "beer bar"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "2023 source; status unverified.",
+   "notes": "Pool brothers' beer bar.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Kobalt",
+   "category": "nightlife",
+   "also": [
+    "comedy",
+    "music"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "3110 N Central Ave (Park Central)",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "karaoke",
+    "drag",
+    "LGBTQ+"
+   ],
+   "best_nights": "Wednesday comedy night; karaoke/drag; later Fri/Sat",
+   "cited_by": [
+    {
+     "curator": "Out x Out",
+     "url": "https://outxout.com/venue/kobaltphoenix"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/location/kobalt-6480764"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Midtown gay lounge off the light rail at Park Central; big patio; PNT Best Gay Bar 2025 result surfaced.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  }
+ ]
+}
