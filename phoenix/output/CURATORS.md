@@ -1,6 +1,6 @@
 # Phoenix curators — per zone
 
-Built 2026-11-27 from Claude research. 78 curators. This is the scrape list (`data/curators.json`): `mine-curators.js` on GroundControl fetches every `html` / `rss` / `calendar-html` source; `instagram-manual` and `newsletter` entries are follow-by-hand.
+Built 2026-11-28 from Claude research. 78 curators. This is the scrape list (`data/curators.json`): `mine-curators.js` on GroundControl fetches every `html` / `rss` / `calendar-html` source; `instagram-manual` and `newsletter` entries are follow-by-hand.
 
 ## Downtown Phoenix (38)
 

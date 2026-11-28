@@ -1,6 +1,6 @@
 {
  "_doc": "Phoenix curator scrape list. mine-curators.js fetches source_links of html/rss/calendar-html curators; instagram/newsletter are manual-follow.",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "curators": [
   {
    "name": "Amy Young",

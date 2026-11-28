@@ -2,7 +2,7 @@
  "zone": "downtown-phoenix",
  "name": "Downtown Phoenix",
  "gate": "standard",
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "candidates": [
   {
    "name": "Eye Lounge",
@@ -275,6 +275,31 @@
    ]
   },
   {
+   "name": "Press Coffee Roasters (Central)",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "1616 N Central Ave #102",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Arizona mini-chain roaster; just north of McDowell (zone's south edge).",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
    "name": "Royal Coffee Bar",
    "category": "coffee",
    "also": [],
@@ -458,35 +483,6 @@
    "acquired_via": "claude-research",
    "found_by": [
     "phx-core"
-   ]
-  },
-  {
-   "name": "Bacanora",
-   "category": "food",
-   "also": [],
-   "zone": "Downtown Phoenix",
-   "address": "1301 Grand Ave., #1, Phoenix, AZ 85007",
-   "website": "",
-   "cuisine": "Mexican (Sonoran, wood-fired)",
-   "genres": [],
-   "best_nights": "",
-   "cited_by": [
-    {
-     "curator": "Phoenix New Times Top 50 (special-occasion)",
-     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
-    },
-    {
-     "curator": "Phoenix New Times restaurant guide",
-     "url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/bacanora-11579618"
-    }
-   ],
-   "chain": false,
-   "chain_note": "",
-   "borderline_note": "Grand Ave corridor, just west of 7th Ave edge of Downtown.",
-   "notes": "Chef Rene Andrade (James Beard Award winner); one of Phoenix's signature Mexican restaurants.",
-   "acquired_via": "claude-research",
-   "found_by": [
-    "seeds"
    ]
   },
   {
@@ -948,37 +944,6 @@
    "acquired_via": "claude-research",
    "found_by": [
     "phx-core"
-   ]
-  },
-  {
-   "name": "Malegria Latin Cafe",
-   "category": "food",
-   "also": [
-    "coffee"
-   ],
-   "zone": "Downtown Phoenix",
-   "address": "1031 Grand Ave., Phoenix",
-   "website": "",
-   "cuisine": "Latin (Mexican, Guatemalan, Salvadoran)",
-   "genres": [],
-   "best_nights": "",
-   "cited_by": [
-    {
-     "curator": "Phoenix New Times Top 50 (new & noteworthy)",
-     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
-    },
-    {
-     "curator": "Phoenix New Times opening story",
-     "url": "https://www.phoenixnewtimes.com/food-drink/new-latin-cafe-opens-on-grand-avenue-in-phoenix-meet-malegria-22166091/"
-    }
-   ],
-   "chain": false,
-   "chain_note": "",
-   "borderline_note": "Grand Ave & Fillmore, just west of 7th Ave edge.",
-   "notes": "",
-   "acquired_via": "claude-research",
-   "found_by": [
-    "seeds"
    ]
   },
   {

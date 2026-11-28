@@ -1,17 +1,22 @@
 # Phoenix — candidate venues per zone
 
-Built 2026-11-27. **Status: candidates (unverified)** — sourced from curators by Claude; GroundControl verifies hours/address per venue (`curate-zone.js`) and Adam approves. Per-zone DWNTWN.LA-format files: `data/out/`.
+Built 2026-11-28. **Status: candidates (unverified)** — sourced from curators by Claude; GroundControl verifies hours/address per venue (`curate-zone.js`) and Adam approves. Per-zone DWNTWN.LA-format files: `data/out/`.
 
 | zone | candidates | music + nightlife | chains | borderline | top categories |
 |---|---|---|---|---|---|
-| Downtown Phoenix | 96 | 35 | 4 | 25 | food 36, nightlife 28, coffee 8, music 7, art 5, vista 4 |
-| Midtown Phoenix | 24 | 2 | 1 | 9 | food 12, coffee 6, nightlife 2, dispensary 2, art 1, comedy 1 |
+| Downtown Phoenix | 95 | 35 | 4 | 23 | food 34, nightlife 28, coffee 9, music 7, art 5, vista 4 |
+| Midtown Phoenix | 20 | 2 | 1 | 6 | food 11, coffee 4, nightlife 2, dispensary 2, art 1 |
 | Warehouse District | 11 | 6 | 0 | 5 | nightlife 4, food 3, music 2, art 2 |
 | Downtown Tempe (ASU) | 43 | 18 | 2 | 18 | nightlife 15, food 10, vista 4, music 3, sports 3, theater 2 |
 | Old Town Scottsdale | 66 | 26 | 1 | 29 | food 23, nightlife 20, art 8, music 6, coffee 4, vista 2 |
 | Glendale / Westgate (game day) | 34 | 7 | 12 | 23 | food 17, sports 8, nightlife 4, music 3, vista 1, coffee 1 |
+| Uptown / Melrose | 3 | 0 | 0 | 3 | coffee 1, comedy 1, food 1 |
+| Grand Ave / Roosevelt | 2 | 0 | 0 | 2 | food 2 |
+| Arcadia / Biltmore | 0 | 0 | 0 | 0 |  |
+| Downtown Mesa | 0 | 0 | 0 | 0 |  |
+| Downtown Chandler | 0 | 0 | 0 | 0 |  |
 
-## Downtown Phoenix (96)
+## Downtown Phoenix (95)
 
 | venue | category | detail | address | flags | cited by |
 |---|---|---|---|---|---|
@@ -24,6 +29,7 @@ Built 2026-11-27. **Status: candidates (unverified)** — sourced from curators 
 | **Fair Trade Cafe** | coffee |  | 1020 N First Ave | ◐ borderline | [1](https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/) |
 | **Jobot Coffee** | coffee |  |  |  | [1](https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/) · [2](https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933) |
 | **Kahvi Coffee + Cafe** | coffee |  |  |  | [1](https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix) |
+| **Press Coffee Roasters (Central)** | coffee |  | 1616 N Central Ave #102 |  | [1](https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/) |
 | **Royal Coffee Bar** | coffee |  |  |  | [1](https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933) |
 | **Songbird Coffee & Tea House** | coffee |  |  |  | [1](https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/) · [2](https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/) |
 | **The Brill Line** | coffee |  |  |  | [1](https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix) |
@@ -32,7 +38,6 @@ Built 2026-11-27. **Status: candidates (unverified)** — sourced from curators 
 | **Nirvana Cannabis – Downtown Phoenix** | dispensary |  |  | ⛓ chain ◐ borderline | [1](https://www.leafly.com/dispensary-info/nirvana-center-downtown-phoenix) |
 | **Trulieve – Roosevelt Row** | dispensary |  |  | ⛓ chain ◐ borderline | [1](https://www.leafly.com/dispensary-info/turlieve-roosevelt-row) |
 | **Anhelo** | food | Contemporary tasting menu |  |  | [1](https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/) |
-| **Bacanora** | food | Mexican (Sonoran, wood-fired) | 1301 Grand Ave., #1, Phoenix, AZ 85007 | ◐ borderline | [1](https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/) · [2](https://www.phoenixnewtimes.com/guide/phoenix-restaurants/bacanora-11579618) |
 | **Bad Jimmy's** | food | Burgers (smash) | 108 E Pierce St |  | [1](https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/) · [2](https://www.theinfatuation.com/phoenix/reviews) |
 | **Carly's Bistro** | food | American bistro | 128 E Roosevelt St |  | [1](https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html) · [2](https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/) |
 | **Casa de Julia** | food | Mexican (pork belly, aguachile) |  |  | [1](https://www.phoenixmag.com/2024/12/28/a-guide-to-dining-in-central-phoenix-in-2025/) · [2](https://www.phoenixmag.com/2025/11/03/best-new-restaurants-of-2025/) |
@@ -48,7 +53,6 @@ Built 2026-11-27. **Status: candidates (unverified)** — sourced from curators 
 | **Latha** | food | Pan-African / diaspora (Africa, Caribbean, Brazil, US South) | 628 E Adams St |  | [1](https://theinfatuation.com/phoenix/reviews/latha) · [2](https://opentable.com/r/latha-restaurant-phoenix) · [3](https://phoenixnewtimes.com/restaurants/new-downtown-phoenix-restaurant-latha-serves-flavors-from-africa-and-the-diaspora-16036792) |
 | **Lom Wong** | food | Thai (regional) | 218 E. Portland St., Phoenix, AZ 85004 |  | [1](https://www.theinfatuation.com/phoenix/reviews/lom-wong) · [2](https://www.aol.com/news/best-downtown-phoenix-restaurants-classic-120125701.html) · [3](https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/) |
 | **Lovebite Dumplings** | food | Dumplings |  |  | [1](https://www.theinfatuation.com/phoenix/neighborhoods/downtown) |
-| **Malegria Latin Cafe** | food | Latin (Mexican, Guatemalan, Salvadoran) | 1031 Grand Ave., Phoenix | ◐ borderline | [1](https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/) · [2](https://www.phoenixnewtimes.com/food-drink/new-latin-cafe-opens-on-grand-avenue-in-phoenix-meet-malegria-22166091/) |
 | **Matilda's All Day** | food | All-day cafe / brunch | 822 N. Sixth Ave., Phoenix |  | [1](https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/) · [2](https://www.phoenixnewtimes.com/food-drink/matildas-opens-downtown-what-to-order-at-new-phoenix-cafe-40656334/) |
 | **Matt's Big Breakfast** | food | American breakfast |  |  | [1](https://www.theinfatuation.com/phoenix/neighborhoods/downtown) |
 | **Pa'la Downtown** | food | Seafood (global) |  |  | [1](https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/) |
@@ -112,7 +116,7 @@ Built 2026-11-27. **Status: candidates (unverified)** — sourced from curators 
 | **Eden rooftop (Kimpton Hotel Palomar)** | vista |  |  |  | [1](https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/) |
 | **Jane Goat desert mural (Hyatt Regency Phoenix)** | vista |  |  | ◐ borderline | [1](https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/) |
 
-## Midtown Phoenix (24)
+## Midtown Phoenix (20)
 
 | venue | category | detail | address | flags | cited by |
 |---|---|---|---|---|---|
@@ -120,10 +124,7 @@ Built 2026-11-27. **Status: candidates (unverified)** — sourced from curators 
 | **5th Avenue Cafe** | coffee |  |  | ◐ borderline | [1](https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee) |
 | **Berdena's at the Fred** | coffee |  |  |  | [1](https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee) |
 | **Case Study Coffee Lounge** | coffee |  |  |  | [1](https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee) |
-| **Lux Central** | coffee |  | 4400 N Central Ave | ◐ borderline | [1](https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/) |
-| **Press Coffee Roasters (Central)** | coffee |  | 1616 N Central Ave #102 |  | [1](https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/) |
 | **Window Coffee Bar** | coffee |  |  |  | [1](https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee-date-spots) |
-| **The Torch Theatre** | comedy |  | 4721 N Central Ave | ◐ borderline | [1](https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/) |
 | **Curaleaf – Midtown** | dispensary |  |  | ⛓ chain | [1](https://leafly.com/dispensary-info/midtown-roots-d5f2) |
 | **Story Cannabis – Midtown Phoenix** | dispensary |  |  |  | [1](https://www.leafly.com/dispensary-info/story-midtown-phoenix/reviews) |
 | **Chick-a-Dee** | food | Thai (chicken rice) | 49 W Thomas Rd | ◐ borderline | [1](https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/) |
@@ -133,7 +134,6 @@ Built 2026-11-27. **Status: candidates (unverified)** — sourced from curators 
 | **King Salmon** | food | Japanese izakaya / sushi | 2825 N Central Ave | ◐ borderline | [1](https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/) |
 | **Ocotillo** | food | American / Southwestern |  |  | [1](https://www.theinfatuation.com/phoenix/reviews/ocotillo) · [2](https://www.theinfatuation.com/phoenix/neighborhoods/midtown) |
 | **Señor Taco Express** | food | Mexican taco shop (quesabirria) |  |  | [1](https://www.axios.com/local/phoenix/2024/06/18/senor-taco-opens-central-phoenix-quesabirria) |
-| **Tacos Chiwas** | food | Mexican (Chihuahuan tacos) | 1028 E Indian School Rd | ◐ borderline | [1](https://www.theinfatuation.com/phoenix/neighborhoods/midtown) |
 | **Tacos Huicho** | food | Mexican (al pastor) |  |  | [1](https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/) |
 | **The Coronado** | food | Plant-based |  | ◐ borderline | [1](https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/) |
 | **The Wild Thaiger** | food | Thai |  |  | [1](https://www.idealist.org/en/nonprofit/13c29618f63f4db49e5b53963464961f-midtown-neighborhood-association-phoenix) |
@@ -314,4 +314,34 @@ Built 2026-11-27. **Status: candidates (unverified)** — sourced from curators 
 | **Topgolf Glendale** | sports |  | 6101 N 99th Ave, Glendale, AZ 85305 | ⛓ chain ◐ borderline | [1](https://ktar.com/story/2225431/latest-valley-topgolf-location-set-to-open-friday/) · [2](https://www.abc15.com/entertainment/events/first-look-topgolf-preparing-to-open-in-glendale) |
 | **Yard House (Westgate)** | sports |  | 9401 W Westgate Blvd, Glendale, AZ 85305 | ⛓ chain | [1](https://blog.ticketmaster.com/things-to-do-near-state-farm-stadium/) · [2](https://www.phoenixnewtimes.com/location/yard-house-6487687) · [3](https://visitphoenix.com/events/sports-events/arizona-cardinals-schedule/arizona-cardinals-game-day-guide/) |
 | **WaterDance Plaza (Westgate dancing fountain)** | vista |  |  | ◐ borderline | [1](https://westgateaz.com/venue/waterdance-plaza/) · [2](https://www.phoenixnewtimes.com/location/waterdance-plaza-at-westgate-entertainment-district-6498146) · [3](https://visitglendale.com/blog/post/spend-the-holidays-in-glendale-az/) |
+
+## Uptown / Melrose (3)
+
+| venue | category | detail | address | flags | cited by |
+|---|---|---|---|---|---|
+| **Lux Central** | coffee |  | 4400 N Central Ave | ◐ borderline | [1](https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/) |
+| **The Torch Theatre** | comedy |  | 4721 N Central Ave | ◐ borderline | [1](https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/) |
+| **Tacos Chiwas** | food | Mexican (Chihuahuan tacos) | 1028 E Indian School Rd | ◐ borderline | [1](https://www.theinfatuation.com/phoenix/neighborhoods/midtown) |
+
+## Grand Ave / Roosevelt (2)
+
+| venue | category | detail | address | flags | cited by |
+|---|---|---|---|---|---|
+| **Bacanora** | food | Mexican (Sonoran, wood-fired) | 1301 Grand Ave., #1, Phoenix, AZ 85007 | ◐ borderline | [1](https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/) · [2](https://www.phoenixnewtimes.com/guide/phoenix-restaurants/bacanora-11579618) |
+| **Malegria Latin Cafe** | food | Latin (Mexican, Guatemalan, Salvadoran) | 1031 Grand Ave., Phoenix | ◐ borderline | [1](https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/) · [2](https://www.phoenixnewtimes.com/food-drink/new-latin-cafe-opens-on-grand-avenue-in-phoenix-meet-malegria-22166091/) |
+
+## Arcadia / Biltmore (0)
+
+| venue | category | detail | address | flags | cited by |
+|---|---|---|---|---|---|
+
+## Downtown Mesa (0)
+
+| venue | category | detail | address | flags | cited by |
+|---|---|---|---|---|---|
+
+## Downtown Chandler (0)
+
+| venue | category | detail | address | flags | cited by |
+|---|---|---|---|---|---|
 

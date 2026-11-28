@@ -1,0 +1,12 @@
+{
+  "_doc": "Adam-approved zone moves. build-from-research.py applies these after every rebuild so a re-run never undoes them. venue name -> zone key.",
+  "updated": "2026-11-28",
+  "moves": {
+    "Lux Central": "uptown-melrose",
+    "The Torch Theatre": "uptown-melrose",
+    "Tacos Chiwas": "uptown-melrose",
+    "Bacanora": "grand-ave",
+    "Malegria Latin Cafe": "grand-ave",
+    "Press Coffee Roasters (Central)": "downtown-phoenix"
+  }
+}

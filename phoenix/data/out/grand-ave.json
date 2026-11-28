@@ -1,0 +1,124 @@
+[
+ {
+  "id": 900173,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-grand-bacanora",
+  "acquired_via": "claude-research",
+  "name": "Bacanora",
+  "venue": "Bacanora",
+  "category": "food",
+  "address": "1301 Grand Ave., #1, Phoenix, AZ 85007",
+  "hood": "Grand Ave / Roosevelt",
+  "zone": "grand-ave",
+  "city": "Phoenix",
+  "scope": "phx",
+  "zip": "85007",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (Sonoran, wood-fired)",
+  "tags": [
+   "food",
+   "mexican (sonoran, wood-fired)",
+   "grand ave / roosevelt",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Top 50 (special-occasion)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times restaurant guide",
+    "url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/bacanora-11579618"
+   }
+  ],
+  "lat": 33.456978,
+  "lng": -112.089309,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Grand Ave corridor, just west of 7th Ave edge of Downtown.",
+  "last_checked": "2026-11-28"
+ },
+ {
+  "id": 900174,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-grand-malegria-latin-cafe",
+  "acquired_via": "claude-research",
+  "name": "Malegria Latin Cafe",
+  "venue": "Malegria Latin Cafe",
+  "category": "food",
+  "also": [
+   "coffee"
+  ],
+  "address": "1031 Grand Ave., Phoenix",
+  "hood": "Grand Ave / Roosevelt",
+  "zone": "grand-ave",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Latin (Mexican, Guatemalan, Salvadoran)",
+  "tags": [
+   "food",
+   "latin (mexican, guatemalan, salvadoran)",
+   "grand ave / roosevelt",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Top 50 (new & noteworthy)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times opening story",
+    "url": "https://www.phoenixnewtimes.com/food-drink/new-latin-cafe-opens-on-grand-avenue-in-phoenix-meet-malegria-22166091/"
+   }
+  ],
+  "lat": 33.454491,
+  "lng": -112.086298,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Grand Ave & Fillmore, just west of 7th Ave edge.",
+  "last_checked": "2026-11-28"
+ }
+]

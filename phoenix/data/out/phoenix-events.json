@@ -545,6 +545,57 @@
   "confidence": "hours",
   "status": "auto",
   "curation_confidence": "unverified",
+  "curated_id": "phx-downtown-press-coffee-roasters-central",
+  "acquired_via": "claude-research",
+  "name": "Press Coffee Roasters (Central)",
+  "venue": "Press Coffee Roasters (Central)",
+  "category": "coffee",
+  "address": "1616 N Central Ave #102",
+  "hood": "Downtown Phoenix",
+  "zone": "downtown-phoenix",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "downtown phoenix",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
+   }
+  ],
+  "lat": 33.46593,
+  "lng": -112.07385,
+  "chain": false,
+  "last_checked": "2026-11-28"
+ },
+ {
+  "id": 900012,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
   "curated_id": "phx-downtown-royal-coffee-bar",
   "acquired_via": "claude-research",
   "name": "Royal Coffee Bar",
@@ -592,7 +643,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900012,
+  "id": 900013,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -648,7 +699,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900013,
+  "id": 900014,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -700,7 +751,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900014,
+  "id": 900015,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -758,7 +809,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900015,
+  "id": 900016,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -812,7 +863,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900016,
+  "id": 900017,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -866,7 +917,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900017,
+  "id": 900018,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -917,66 +968,6 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-28"
- },
- {
-  "id": 900018,
-  "type": "listing",
-  "confidence": "hours",
-  "status": "auto",
-  "curation_confidence": "unverified",
-  "curated_id": "phx-downtown-bacanora",
-  "acquired_via": "claude-research",
-  "name": "Bacanora",
-  "venue": "Bacanora",
-  "category": "food",
-  "address": "1301 Grand Ave., #1, Phoenix, AZ 85007",
-  "hood": "Downtown Phoenix",
-  "zone": "downtown-phoenix",
-  "city": "Phoenix",
-  "scope": "phx",
-  "zip": "85007",
-  "hour": 11,
-  "endHour": 22,
-  "time": "11:00 AM",
-  "end": "10:00 PM",
-  "recurring_days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "hours_vary": true,
-  "_note": "hours vary — typical range shown; tap for details",
-  "holiday_hours": "?",
-  "cuisine": "Mexican (Sonoran, wood-fired)",
-  "tags": [
-   "food",
-   "mexican (sonoran, wood-fired)",
-   "downtown phoenix",
-   "phoenix"
-  ],
-  "source": "phoenixnewtimes.com",
-  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
-  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
-  "sources": [
-   {
-    "curator": "Phoenix New Times Top 50 (special-occasion)",
-    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
-   },
-   {
-    "curator": "Phoenix New Times restaurant guide",
-    "url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/bacanora-11579618"
-   }
-  ],
-  "lat": 33.456978,
-  "lng": -112.089309,
-  "chain": false,
-  "needs_review": true,
-  "review_note": "outside Downtown Phoenix box — sits in Grand Ave / Roosevelt; move? | borderline: Grand Ave corridor, just west of 7th Ave edge of Downtown.",
   "last_checked": "2026-11-28"
  },
  {
@@ -1886,68 +1877,6 @@
   "confidence": "hours",
   "status": "auto",
   "curation_confidence": "unverified",
-  "curated_id": "phx-downtown-malegria-latin-cafe",
-  "acquired_via": "claude-research",
-  "name": "Malegria Latin Cafe",
-  "venue": "Malegria Latin Cafe",
-  "category": "food",
-  "also": [
-   "coffee"
-  ],
-  "address": "1031 Grand Ave., Phoenix",
-  "hood": "Downtown Phoenix",
-  "zone": "downtown-phoenix",
-  "city": "Phoenix",
-  "scope": "phx",
-  "hour": 11,
-  "endHour": 22,
-  "time": "11:00 AM",
-  "end": "10:00 PM",
-  "recurring_days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "hours_vary": true,
-  "_note": "hours vary — typical range shown; tap for details",
-  "holiday_hours": "?",
-  "cuisine": "Latin (Mexican, Guatemalan, Salvadoran)",
-  "tags": [
-   "food",
-   "latin (mexican, guatemalan, salvadoran)",
-   "downtown phoenix",
-   "phoenix"
-  ],
-  "source": "phoenixnewtimes.com",
-  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
-  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
-  "sources": [
-   {
-    "curator": "Phoenix New Times Top 50 (new & noteworthy)",
-    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
-   },
-   {
-    "curator": "Phoenix New Times opening story",
-    "url": "https://www.phoenixnewtimes.com/food-drink/new-latin-cafe-opens-on-grand-avenue-in-phoenix-meet-malegria-22166091/"
-   }
-  ],
-  "lat": 33.454491,
-  "lng": -112.086298,
-  "chain": false,
-  "needs_review": true,
-  "review_note": "outside Downtown Phoenix box — sits in Grand Ave / Roosevelt; move? | borderline: Grand Ave & Fillmore, just west of 7th Ave edge.",
-  "last_checked": "2026-11-28"
- },
- {
-  "id": 900035,
-  "type": "listing",
-  "confidence": "hours",
-  "status": "auto",
-  "curation_confidence": "unverified",
   "curated_id": "phx-downtown-matilda-s-all-day",
   "acquired_via": "claude-research",
   "name": "Matilda's All Day",
@@ -2003,7 +1932,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900036,
+  "id": 900035,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2057,7 +1986,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900037,
+  "id": 900036,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2111,7 +2040,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900038,
+  "id": 900037,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2165,7 +2094,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900039,
+  "id": 900038,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2221,7 +2150,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900040,
+  "id": 900039,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2278,7 +2207,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900041,
+  "id": 900040,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2340,7 +2269,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900042,
+  "id": 900041,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2393,7 +2322,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900043,
+  "id": 900042,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2449,7 +2378,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900044,
+  "id": 900043,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2506,7 +2435,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900045,
+  "id": 900044,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2560,7 +2489,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900046,
+  "id": 900045,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2625,7 +2554,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900047,
+  "id": 900046,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2682,7 +2611,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900048,
+  "id": 900047,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2746,7 +2675,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900049,
+  "id": 900048,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2799,7 +2728,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900050,
+  "id": 900049,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2862,7 +2791,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900051,
+  "id": 900050,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2922,7 +2851,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900052,
+  "id": 900051,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -2976,7 +2905,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900053,
+  "id": 900052,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3028,7 +2957,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900054,
+  "id": 900053,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3091,7 +3020,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900055,
+  "id": 900054,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3148,7 +3077,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900056,
+  "id": 900055,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3224,7 +3153,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900057,
+  "id": 900056,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3315,7 +3244,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900058,
+  "id": 900057,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3387,7 +3316,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900059,
+  "id": 900058,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3465,7 +3394,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900060,
+  "id": 900059,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3560,7 +3489,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900061,
+  "id": 900060,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3639,7 +3568,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900062,
+  "id": 900061,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3706,7 +3635,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900063,
+  "id": 900062,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3768,7 +3697,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900064,
+  "id": 900063,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3830,7 +3759,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900065,
+  "id": 900064,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3900,7 +3829,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900066,
+  "id": 900065,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -3965,7 +3894,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900067,
+  "id": 900066,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4041,7 +3970,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900068,
+  "id": 900067,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4104,7 +4033,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900069,
+  "id": 900068,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4168,7 +4097,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900070,
+  "id": 900069,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4230,7 +4159,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900071,
+  "id": 900070,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4296,7 +4225,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900072,
+  "id": 900071,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4355,7 +4284,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900073,
+  "id": 900072,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4422,7 +4351,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900074,
+  "id": 900073,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4488,7 +4417,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900075,
+  "id": 900074,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4553,7 +4482,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900076,
+  "id": 900075,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4631,7 +4560,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900077,
+  "id": 900076,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4692,7 +4621,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900078,
+  "id": 900077,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4750,7 +4679,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900079,
+  "id": 900078,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4815,7 +4744,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900080,
+  "id": 900079,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4877,7 +4806,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900081,
+  "id": 900080,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -4946,7 +4875,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900082,
+  "id": 900081,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5007,7 +4936,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900083,
+  "id": 900082,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5079,7 +5008,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900084,
+  "id": 900083,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5151,7 +5080,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900085,
+  "id": 900084,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5206,7 +5135,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900086,
+  "id": 900085,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5267,7 +5196,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900087,
+  "id": 900086,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5336,7 +5265,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900088,
+  "id": 900087,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5398,7 +5327,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900089,
+  "id": 900088,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5461,7 +5390,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900090,
+  "id": 900089,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5518,7 +5447,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900091,
+  "id": 900090,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5572,7 +5501,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900092,
+  "id": 900091,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5627,7 +5556,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900093,
+  "id": 900092,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5686,7 +5615,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900094,
+  "id": 900093,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5741,7 +5670,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900095,
+  "id": 900094,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5798,7 +5727,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900096,
+  "id": 900095,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5853,7 +5782,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900097,
+  "id": 900096,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5905,7 +5834,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900098,
+  "id": 900097,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -5965,7 +5894,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900099,
+  "id": 900098,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6027,7 +5956,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900100,
+  "id": 900099,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6085,7 +6014,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900101,
+  "id": 900100,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6142,7 +6071,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900102,
+  "id": 900101,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6199,7 +6128,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900103,
+  "id": 900102,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6264,7 +6193,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900104,
+  "id": 900103,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6323,7 +6252,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900105,
+  "id": 900104,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6377,7 +6306,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900106,
+  "id": 900105,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6430,7 +6359,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900107,
+  "id": 900106,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6490,7 +6419,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900108,
+  "id": 900107,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6553,7 +6482,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900109,
+  "id": 900108,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6609,7 +6538,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900110,
+  "id": 900109,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6662,7 +6591,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900111,
+  "id": 900110,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6730,7 +6659,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900112,
+  "id": 900111,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6796,7 +6725,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900113,
+  "id": 900112,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6864,7 +6793,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900114,
+  "id": 900113,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -6923,7 +6852,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900115,
+  "id": 900114,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7001,7 +6930,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900116,
+  "id": 900115,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7059,7 +6988,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900117,
+  "id": 900116,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7130,7 +7059,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900118,
+  "id": 900117,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7196,7 +7125,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900119,
+  "id": 900118,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7260,7 +7189,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900120,
+  "id": 900119,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7318,7 +7247,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900121,
+  "id": 900120,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7377,7 +7306,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900122,
+  "id": 900121,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7429,7 +7358,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900123,
+  "id": 900122,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7490,7 +7419,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900124,
+  "id": 900123,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7556,7 +7485,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900125,
+  "id": 900124,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7611,7 +7540,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900126,
+  "id": 900125,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7674,7 +7603,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900127,
+  "id": 900126,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7748,7 +7677,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900128,
+  "id": 900127,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7803,7 +7732,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900129,
+  "id": 900128,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7857,7 +7786,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900130,
+  "id": 900129,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7918,7 +7847,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900131,
+  "id": 900130,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -7975,7 +7904,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900132,
+  "id": 900131,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8037,7 +7966,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900133,
+  "id": 900132,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8093,7 +8022,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900134,
+  "id": 900133,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8156,7 +8085,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900135,
+  "id": 900134,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8219,7 +8148,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900136,
+  "id": 900135,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8278,7 +8207,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900137,
+  "id": 900136,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8341,7 +8270,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900138,
+  "id": 900137,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8395,7 +8324,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900139,
+  "id": 900138,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8455,7 +8384,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900140,
+  "id": 900139,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8511,7 +8440,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900141,
+  "id": 900140,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8567,7 +8496,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900142,
+  "id": 900141,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8623,7 +8552,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900143,
+  "id": 900142,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8688,7 +8617,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900144,
+  "id": 900143,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8755,7 +8684,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900145,
+  "id": 900144,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8811,7 +8740,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900146,
+  "id": 900145,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8875,7 +8804,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900147,
+  "id": 900146,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8934,7 +8863,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900148,
+  "id": 900147,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -8990,7 +8919,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900149,
+  "id": 900148,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9046,7 +8975,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900150,
+  "id": 900149,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9106,7 +9035,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900151,
+  "id": 900150,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9170,7 +9099,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900152,
+  "id": 900151,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9233,7 +9162,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900153,
+  "id": 900152,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9289,7 +9218,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900154,
+  "id": 900153,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9356,7 +9285,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900155,
+  "id": 900154,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9410,7 +9339,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900156,
+  "id": 900155,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9474,7 +9403,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900157,
+  "id": 900156,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9540,7 +9469,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900158,
+  "id": 900157,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9620,7 +9549,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900159,
+  "id": 900158,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9688,7 +9617,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900160,
+  "id": 900159,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9764,7 +9693,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900161,
+  "id": 900160,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9837,7 +9766,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900162,
+  "id": 900161,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9910,7 +9839,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900163,
+  "id": 900162,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -9986,7 +9915,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900164,
+  "id": 900163,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10054,7 +9983,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900165,
+  "id": 900164,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10116,7 +10045,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900166,
+  "id": 900165,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10184,7 +10113,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900167,
+  "id": 900166,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10244,7 +10173,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900168,
+  "id": 900167,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10313,7 +10242,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900169,
+  "id": 900168,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10380,7 +10309,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900170,
+  "id": 900169,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10449,7 +10378,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900171,
+  "id": 900170,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10511,7 +10440,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900172,
+  "id": 900171,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10583,7 +10512,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900173,
+  "id": 900172,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10650,7 +10579,129 @@
   "last_checked": "2026-11-28"
  },
  {
+  "id": 900173,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-grand-bacanora",
+  "acquired_via": "claude-research",
+  "name": "Bacanora",
+  "venue": "Bacanora",
+  "category": "food",
+  "address": "1301 Grand Ave., #1, Phoenix, AZ 85007",
+  "hood": "Grand Ave / Roosevelt",
+  "zone": "grand-ave",
+  "city": "Phoenix",
+  "scope": "phx",
+  "zip": "85007",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (Sonoran, wood-fired)",
+  "tags": [
+   "food",
+   "mexican (sonoran, wood-fired)",
+   "grand ave / roosevelt",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Top 50 (special-occasion)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times restaurant guide",
+    "url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/bacanora-11579618"
+   }
+  ],
+  "lat": 33.456978,
+  "lng": -112.089309,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Grand Ave corridor, just west of 7th Ave edge of Downtown.",
+  "last_checked": "2026-11-28"
+ },
+ {
   "id": 900174,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-grand-malegria-latin-cafe",
+  "acquired_via": "claude-research",
+  "name": "Malegria Latin Cafe",
+  "venue": "Malegria Latin Cafe",
+  "category": "food",
+  "also": [
+   "coffee"
+  ],
+  "address": "1031 Grand Ave., Phoenix",
+  "hood": "Grand Ave / Roosevelt",
+  "zone": "grand-ave",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Latin (Mexican, Guatemalan, Salvadoran)",
+  "tags": [
+   "food",
+   "latin (mexican, guatemalan, salvadoran)",
+   "grand ave / roosevelt",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times Top 50 (new & noteworthy)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+   },
+   {
+    "curator": "Phoenix New Times opening story",
+    "url": "https://www.phoenixnewtimes.com/food-drink/new-latin-cafe-opens-on-grand-avenue-in-phoenix-meet-malegria-22166091/"
+   }
+  ],
+  "lat": 33.454491,
+  "lng": -112.086298,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: Grand Ave & Fillmore, just west of 7th Ave edge.",
+  "last_checked": "2026-11-28"
+ },
+ {
+  "id": 900175,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10711,7 +10762,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900175,
+  "id": 900176,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10770,7 +10821,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900176,
+  "id": 900177,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10822,7 +10873,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900177,
+  "id": 900178,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -10874,113 +10925,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900178,
-  "type": "listing",
-  "confidence": "hours",
-  "status": "auto",
-  "curation_confidence": "unverified",
-  "curated_id": "phx-midtown-lux-central",
-  "acquired_via": "claude-research",
-  "name": "Lux Central",
-  "venue": "Lux Central",
-  "category": "coffee",
-  "address": "4400 N Central Ave",
-  "hood": "Midtown Phoenix",
-  "zone": "midtown-phoenix",
-  "city": "Phoenix",
-  "scope": "phx",
-  "hour": 7,
-  "endHour": 15,
-  "time": "7:00 AM",
-  "end": "3:00 PM",
-  "recurring_days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "hours_vary": true,
-  "_note": "hours vary — typical range shown; tap for details",
-  "holiday_hours": "?",
-  "tags": [
-   "coffee",
-   "midtown phoenix",
-   "phoenix"
-  ],
-  "source": "phoenixnewtimes.com",
-  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
-  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
-  "sources": [
-   {
-    "curator": "Phoenix New Times (cited only; mined by other agent)",
-    "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
-   }
-  ],
-  "lat": 33.50016,
-  "lng": -112.07384,
-  "chain": false,
-  "needs_review": true,
-  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: North of Indian School — just outside box.",
-  "last_checked": "2026-11-28"
- },
- {
   "id": 900179,
-  "type": "listing",
-  "confidence": "hours",
-  "status": "auto",
-  "curation_confidence": "unverified",
-  "curated_id": "phx-midtown-press-coffee-roasters-central",
-  "acquired_via": "claude-research",
-  "name": "Press Coffee Roasters (Central)",
-  "venue": "Press Coffee Roasters (Central)",
-  "category": "coffee",
-  "address": "1616 N Central Ave #102",
-  "hood": "Midtown Phoenix",
-  "zone": "midtown-phoenix",
-  "city": "Phoenix",
-  "scope": "phx",
-  "hour": 7,
-  "endHour": 15,
-  "time": "7:00 AM",
-  "end": "3:00 PM",
-  "recurring_days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "hours_vary": true,
-  "_note": "hours vary — typical range shown; tap for details",
-  "holiday_hours": "?",
-  "tags": [
-   "coffee",
-   "midtown phoenix",
-   "phoenix"
-  ],
-  "source": "phoenixnewtimes.com",
-  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
-  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
-  "sources": [
-   {
-    "curator": "Phoenix New Times (cited only; mined by other agent)",
-    "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
-   }
-  ],
-  "lat": 33.46593,
-  "lng": -112.07385,
-  "chain": false,
-  "needs_review": true,
-  "review_note": "outside Midtown Phoenix box — sits in Downtown Phoenix; move?",
-  "last_checked": "2026-11-28"
- },
- {
-  "id": 900180,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11032,63 +10977,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900181,
-  "type": "listing",
-  "confidence": "hours",
-  "status": "auto",
-  "curation_confidence": "unverified",
-  "curated_id": "phx-midtown-the-torch-theatre",
-  "acquired_via": "claude-research",
-  "name": "The Torch Theatre",
-  "venue": "The Torch Theatre",
-  "category": "comedy",
-  "also": [
-   "workshop"
-  ],
-  "address": "4721 N Central Ave",
-  "hood": "Midtown Phoenix",
-  "zone": "midtown-phoenix",
-  "city": "Phoenix",
-  "scope": "phx",
-  "hour": 19,
-  "endHour": 23,
-  "time": "7:00 PM",
-  "end": "11:00 PM",
-  "recurring_days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "hours_vary": true,
-  "_note": "hours vary — typical range shown; tap for details",
-  "holiday_hours": "?",
-  "tags": [
-   "comedy",
-   "midtown phoenix",
-   "phoenix"
-  ],
-  "source": "phoenixnewtimes.com",
-  "source_url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/",
-  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/",
-  "sources": [
-   {
-    "curator": "Phoenix New Times (cited only; mined by other agent)",
-    "url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/"
-   }
-  ],
-  "lat": 33.505868,
-  "lng": -112.073687,
-  "chain": false,
-  "needs_review": true,
-  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: North of Indian School Rd — outside Midtown box.",
-  "last_checked": "2026-11-28"
- },
- {
-  "id": 900182,
+  "id": 900180,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11142,7 +11031,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900183,
+  "id": 900181,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11194,7 +11083,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900184,
+  "id": 900182,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11249,7 +11138,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900185,
+  "id": 900183,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11305,7 +11194,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900186,
+  "id": 900184,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11365,7 +11254,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900187,
+  "id": 900185,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11435,7 +11324,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900188,
+  "id": 900186,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11488,7 +11377,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900189,
+  "id": 900187,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11543,7 +11432,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900190,
+  "id": 900188,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11604,7 +11493,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900191,
+  "id": 900189,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11658,62 +11547,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900192,
-  "type": "listing",
-  "confidence": "hours",
-  "status": "auto",
-  "curation_confidence": "unverified",
-  "curated_id": "phx-midtown-tacos-chiwas",
-  "acquired_via": "claude-research",
-  "name": "Tacos Chiwas",
-  "venue": "Tacos Chiwas",
-  "category": "food",
-  "address": "1028 E Indian School Rd",
-  "hood": "Midtown Phoenix",
-  "zone": "midtown-phoenix",
-  "city": "Phoenix",
-  "scope": "phx",
-  "hour": 11,
-  "endHour": 22,
-  "time": "11:00 AM",
-  "end": "10:00 PM",
-  "recurring_days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "hours_vary": true,
-  "_note": "hours vary — typical range shown; tap for details",
-  "holiday_hours": "?",
-  "cuisine": "Mexican (Chihuahuan tacos)",
-  "tags": [
-   "food",
-   "mexican (chihuahuan tacos)",
-   "midtown phoenix",
-   "phoenix"
-  ],
-  "source": "theinfatuation.com",
-  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown",
-  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown",
-  "sources": [
-   {
-    "curator": "The Infatuation Phoenix",
-    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
-   }
-  ],
-  "lat": 33.494793,
-  "lng": -112.059549,
-  "chain": false,
-  "needs_review": true,
-  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: East of 7th St on Indian School — outside the box edge.",
-  "last_checked": "2026-11-28"
- },
- {
-  "id": 900193,
+  "id": 900190,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11767,7 +11601,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900194,
+  "id": 900191,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11820,7 +11654,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900195,
+  "id": 900192,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11874,7 +11708,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900196,
+  "id": 900193,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -11937,7 +11771,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900197,
+  "id": 900194,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12006,7 +11840,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900198,
+  "id": 900195,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12057,7 +11891,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900199,
+  "id": 900196,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12108,7 +11942,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900200,
+  "id": 900197,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12159,7 +11993,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900201,
+  "id": 900198,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12211,7 +12045,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900202,
+  "id": 900199,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12274,7 +12108,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900203,
+  "id": 900200,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12332,7 +12166,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900204,
+  "id": 900201,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12389,7 +12223,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900205,
+  "id": 900202,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12440,7 +12274,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900206,
+  "id": 900203,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12496,7 +12330,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900207,
+  "id": 900204,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12552,7 +12386,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900208,
+  "id": 900205,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12607,7 +12441,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900209,
+  "id": 900206,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12659,7 +12493,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900210,
+  "id": 900207,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12717,7 +12551,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900211,
+  "id": 900208,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12781,7 +12615,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900212,
+  "id": 900209,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12837,7 +12671,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900213,
+  "id": 900210,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12894,7 +12728,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900214,
+  "id": 900211,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -12951,7 +12785,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900215,
+  "id": 900212,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13020,7 +12854,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900216,
+  "id": 900213,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13081,7 +12915,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900217,
+  "id": 900214,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13137,7 +12971,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900218,
+  "id": 900215,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13192,7 +13026,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900219,
+  "id": 900216,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13262,7 +13096,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900220,
+  "id": 900217,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13316,7 +13150,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900221,
+  "id": 900218,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13370,7 +13204,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900222,
+  "id": 900219,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13430,7 +13264,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900223,
+  "id": 900220,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13501,7 +13335,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900224,
+  "id": 900221,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13563,7 +13397,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900225,
+  "id": 900222,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13622,7 +13456,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900226,
+  "id": 900223,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13683,7 +13517,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900227,
+  "id": 900224,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13744,7 +13578,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900228,
+  "id": 900225,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13800,7 +13634,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900229,
+  "id": 900226,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13865,7 +13699,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900230,
+  "id": 900227,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13921,7 +13755,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900231,
+  "id": 900228,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -13977,7 +13811,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900232,
+  "id": 900229,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14036,7 +13870,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900233,
+  "id": 900230,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14102,7 +13936,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900234,
+  "id": 900231,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14164,7 +13998,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900235,
+  "id": 900232,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14230,7 +14064,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900236,
+  "id": 900233,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14303,7 +14137,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900237,
+  "id": 900234,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14368,7 +14202,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900238,
+  "id": 900235,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14435,7 +14269,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900239,
+  "id": 900236,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14505,7 +14339,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900240,
+  "id": 900237,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14571,7 +14405,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900241,
+  "id": 900238,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14638,7 +14472,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900242,
+  "id": 900239,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14691,7 +14525,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900243,
+  "id": 900240,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14750,7 +14584,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900244,
+  "id": 900241,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14817,7 +14651,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900245,
+  "id": 900242,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14887,7 +14721,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900246,
+  "id": 900243,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -14946,7 +14780,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900247,
+  "id": 900244,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15013,7 +14847,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900248,
+  "id": 900245,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15075,7 +14909,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900249,
+  "id": 900246,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15135,7 +14969,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900250,
+  "id": 900247,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15204,7 +15038,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900251,
+  "id": 900248,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15259,7 +15093,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900252,
+  "id": 900249,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15321,7 +15155,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900253,
+  "id": 900250,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15387,7 +15221,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900254,
+  "id": 900251,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15450,7 +15284,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900255,
+  "id": 900252,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15511,7 +15345,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900256,
+  "id": 900253,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15570,7 +15404,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900257,
+  "id": 900254,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15639,7 +15473,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900258,
+  "id": 900255,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15698,7 +15532,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900259,
+  "id": 900256,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15757,7 +15591,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900260,
+  "id": 900257,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15818,7 +15652,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900261,
+  "id": 900258,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15874,7 +15708,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900262,
+  "id": 900259,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15934,7 +15768,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900263,
+  "id": 900260,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -15986,6 +15820,170 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
+  "last_checked": "2026-11-28"
+ },
+ {
+  "id": 900261,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-uptown-lux-central",
+  "acquired_via": "claude-research",
+  "name": "Lux Central",
+  "venue": "Lux Central",
+  "category": "coffee",
+  "address": "4400 N Central Ave",
+  "hood": "Uptown / Melrose",
+  "zone": "uptown-melrose",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 7,
+  "endHour": 15,
+  "time": "7:00 AM",
+  "end": "3:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "coffee",
+   "uptown / melrose",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
+  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
+   }
+  ],
+  "lat": 33.50016,
+  "lng": -112.07384,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: North of Indian School — just outside box.",
+  "last_checked": "2026-11-28"
+ },
+ {
+  "id": 900262,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-uptown-the-torch-theatre",
+  "acquired_via": "claude-research",
+  "name": "The Torch Theatre",
+  "venue": "The Torch Theatre",
+  "category": "comedy",
+  "also": [
+   "workshop"
+  ],
+  "address": "4721 N Central Ave",
+  "hood": "Uptown / Melrose",
+  "zone": "uptown-melrose",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 19,
+  "endHour": 23,
+  "time": "7:00 PM",
+  "end": "11:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "tags": [
+   "comedy",
+   "uptown / melrose",
+   "phoenix"
+  ],
+  "source": "phoenixnewtimes.com",
+  "source_url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/",
+  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/",
+  "sources": [
+   {
+    "curator": "Phoenix New Times (cited only; mined by other agent)",
+    "url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/"
+   }
+  ],
+  "lat": 33.505868,
+  "lng": -112.073687,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: North of Indian School Rd — outside Midtown box.",
+  "last_checked": "2026-11-28"
+ },
+ {
+  "id": 900263,
+  "type": "listing",
+  "confidence": "hours",
+  "status": "auto",
+  "curation_confidence": "unverified",
+  "curated_id": "phx-uptown-tacos-chiwas",
+  "acquired_via": "claude-research",
+  "name": "Tacos Chiwas",
+  "venue": "Tacos Chiwas",
+  "category": "food",
+  "address": "1028 E Indian School Rd",
+  "hood": "Uptown / Melrose",
+  "zone": "uptown-melrose",
+  "city": "Phoenix",
+  "scope": "phx",
+  "hour": 11,
+  "endHour": 22,
+  "time": "11:00 AM",
+  "end": "10:00 PM",
+  "recurring_days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "hours_vary": true,
+  "_note": "hours vary — typical range shown; tap for details",
+  "holiday_hours": "?",
+  "cuisine": "Mexican (Chihuahuan tacos)",
+  "tags": [
+   "food",
+   "mexican (chihuahuan tacos)",
+   "uptown / melrose",
+   "phoenix"
+  ],
+  "source": "theinfatuation.com",
+  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown",
+  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown",
+  "sources": [
+   {
+    "curator": "The Infatuation Phoenix",
+    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
+   }
+  ],
+  "lat": 33.494793,
+  "lng": -112.059549,
+  "chain": false,
+  "needs_review": true,
+  "review_note": "borderline: East of 7th St on Indian School — outside the box edge.",
   "last_checked": "2026-11-28"
  },
  {

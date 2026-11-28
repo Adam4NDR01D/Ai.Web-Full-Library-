@@ -1,0 +1,85 @@
+{
+ "zone": "uptown-melrose",
+ "name": "Uptown / Melrose",
+ "gate": "standard",
+ "updated": "2026-11-28",
+ "candidates": [
+  {
+   "name": "Lux Central",
+   "category": "coffee",
+   "also": [],
+   "zone": "Uptown / Melrose",
+   "address": "4400 N Central Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "North of Indian School — just outside box.",
+   "notes": "People-watching institution; almost always a line.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "The Torch Theatre",
+   "category": "comedy",
+   "also": [
+    "workshop"
+   ],
+   "zone": "Uptown / Melrose",
+   "address": "4721 N Central Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "North of Indian School Rd — outside Midtown box.",
+   "notes": "Arizona's first long-form improv theater; classes in six levels; $10 shows.",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  },
+  {
+   "name": "Tacos Chiwas",
+   "category": "food",
+   "also": [],
+   "zone": "Uptown / Melrose",
+   "address": "1028 E Indian School Rd",
+   "website": "",
+   "cuisine": "Mexican (Chihuahuan tacos)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "East of 7th St on Indian School — outside the box edge.",
+   "notes": "Lengua, tripe; local mini-chain (original location).",
+   "acquired_via": "claude-research",
+   "found_by": [
+    "phx-core"
+   ]
+  }
+ ]
+}

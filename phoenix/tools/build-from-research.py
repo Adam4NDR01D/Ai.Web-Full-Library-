@@ -116,6 +116,17 @@ for r in rejects:
         removed_closed.append((BY_KEY[zk]["name"], cand[zk].pop(k)["name"]))
         r["was_candidate"] = True
 
+# Adam-approved zone moves (config/zone-overrides.json) win over where the research filed a venue
+_ov = os.path.join(ROOT, "config", "zone-overrides.json")
+if os.path.exists(_ov):
+    for vname, dest in json.load(open(_ov)).get("moves", {}).items():
+        for zk in list(cand):
+            k = norm(vname)
+            if zk != dest and k in cand[zk]:
+                c = cand[zk].pop(k)
+                c["zone"] = BY_KEY[dest]["name"]
+                cand[dest][k] = c
+
 # one venue cited for two zones: keep it in the higher-priority zone, note the other (bbox check settles it)
 first = {}
 for z in ZONES:

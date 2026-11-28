@@ -1,6 +1,6 @@
 [
  {
-  "id": 900174,
+  "id": 900175,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -61,7 +61,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900175,
+  "id": 900176,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -120,7 +120,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900176,
+  "id": 900177,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -172,7 +172,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900177,
+  "id": 900178,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -224,113 +224,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900178,
-  "type": "listing",
-  "confidence": "hours",
-  "status": "auto",
-  "curation_confidence": "unverified",
-  "curated_id": "phx-midtown-lux-central",
-  "acquired_via": "claude-research",
-  "name": "Lux Central",
-  "venue": "Lux Central",
-  "category": "coffee",
-  "address": "4400 N Central Ave",
-  "hood": "Midtown Phoenix",
-  "zone": "midtown-phoenix",
-  "city": "Phoenix",
-  "scope": "phx",
-  "hour": 7,
-  "endHour": 15,
-  "time": "7:00 AM",
-  "end": "3:00 PM",
-  "recurring_days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "hours_vary": true,
-  "_note": "hours vary — typical range shown; tap for details",
-  "holiday_hours": "?",
-  "tags": [
-   "coffee",
-   "midtown phoenix",
-   "phoenix"
-  ],
-  "source": "phoenixnewtimes.com",
-  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
-  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
-  "sources": [
-   {
-    "curator": "Phoenix New Times (cited only; mined by other agent)",
-    "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
-   }
-  ],
-  "lat": 33.50016,
-  "lng": -112.07384,
-  "chain": false,
-  "needs_review": true,
-  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: North of Indian School — just outside box.",
-  "last_checked": "2026-11-28"
- },
- {
   "id": 900179,
-  "type": "listing",
-  "confidence": "hours",
-  "status": "auto",
-  "curation_confidence": "unverified",
-  "curated_id": "phx-midtown-press-coffee-roasters-central",
-  "acquired_via": "claude-research",
-  "name": "Press Coffee Roasters (Central)",
-  "venue": "Press Coffee Roasters (Central)",
-  "category": "coffee",
-  "address": "1616 N Central Ave #102",
-  "hood": "Midtown Phoenix",
-  "zone": "midtown-phoenix",
-  "city": "Phoenix",
-  "scope": "phx",
-  "hour": 7,
-  "endHour": 15,
-  "time": "7:00 AM",
-  "end": "3:00 PM",
-  "recurring_days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "hours_vary": true,
-  "_note": "hours vary — typical range shown; tap for details",
-  "holiday_hours": "?",
-  "tags": [
-   "coffee",
-   "midtown phoenix",
-   "phoenix"
-  ],
-  "source": "phoenixnewtimes.com",
-  "source_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
-  "ticket_url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/",
-  "sources": [
-   {
-    "curator": "Phoenix New Times (cited only; mined by other agent)",
-    "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
-   }
-  ],
-  "lat": 33.46593,
-  "lng": -112.07385,
-  "chain": false,
-  "needs_review": true,
-  "review_note": "outside Midtown Phoenix box — sits in Downtown Phoenix; move?",
-  "last_checked": "2026-11-28"
- },
- {
-  "id": 900180,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -382,63 +276,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900181,
-  "type": "listing",
-  "confidence": "hours",
-  "status": "auto",
-  "curation_confidence": "unverified",
-  "curated_id": "phx-midtown-the-torch-theatre",
-  "acquired_via": "claude-research",
-  "name": "The Torch Theatre",
-  "venue": "The Torch Theatre",
-  "category": "comedy",
-  "also": [
-   "workshop"
-  ],
-  "address": "4721 N Central Ave",
-  "hood": "Midtown Phoenix",
-  "zone": "midtown-phoenix",
-  "city": "Phoenix",
-  "scope": "phx",
-  "hour": 19,
-  "endHour": 23,
-  "time": "7:00 PM",
-  "end": "11:00 PM",
-  "recurring_days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "hours_vary": true,
-  "_note": "hours vary — typical range shown; tap for details",
-  "holiday_hours": "?",
-  "tags": [
-   "comedy",
-   "midtown phoenix",
-   "phoenix"
-  ],
-  "source": "phoenixnewtimes.com",
-  "source_url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/",
-  "ticket_url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/",
-  "sources": [
-   {
-    "curator": "Phoenix New Times (cited only; mined by other agent)",
-    "url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/"
-   }
-  ],
-  "lat": 33.505868,
-  "lng": -112.073687,
-  "chain": false,
-  "needs_review": true,
-  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: North of Indian School Rd — outside Midtown box.",
-  "last_checked": "2026-11-28"
- },
- {
-  "id": 900182,
+  "id": 900180,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -492,7 +330,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900183,
+  "id": 900181,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -544,7 +382,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900184,
+  "id": 900182,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -599,7 +437,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900185,
+  "id": 900183,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -655,7 +493,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900186,
+  "id": 900184,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -715,7 +553,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900187,
+  "id": 900185,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -785,7 +623,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900188,
+  "id": 900186,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -838,7 +676,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900189,
+  "id": 900187,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -893,7 +731,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900190,
+  "id": 900188,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -954,7 +792,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900191,
+  "id": 900189,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -1008,62 +846,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900192,
-  "type": "listing",
-  "confidence": "hours",
-  "status": "auto",
-  "curation_confidence": "unverified",
-  "curated_id": "phx-midtown-tacos-chiwas",
-  "acquired_via": "claude-research",
-  "name": "Tacos Chiwas",
-  "venue": "Tacos Chiwas",
-  "category": "food",
-  "address": "1028 E Indian School Rd",
-  "hood": "Midtown Phoenix",
-  "zone": "midtown-phoenix",
-  "city": "Phoenix",
-  "scope": "phx",
-  "hour": 11,
-  "endHour": 22,
-  "time": "11:00 AM",
-  "end": "10:00 PM",
-  "recurring_days": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "hours_vary": true,
-  "_note": "hours vary — typical range shown; tap for details",
-  "holiday_hours": "?",
-  "cuisine": "Mexican (Chihuahuan tacos)",
-  "tags": [
-   "food",
-   "mexican (chihuahuan tacos)",
-   "midtown phoenix",
-   "phoenix"
-  ],
-  "source": "theinfatuation.com",
-  "source_url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown",
-  "ticket_url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown",
-  "sources": [
-   {
-    "curator": "The Infatuation Phoenix",
-    "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
-   }
-  ],
-  "lat": 33.494793,
-  "lng": -112.059549,
-  "chain": false,
-  "needs_review": true,
-  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: East of 7th St on Indian School — outside the box edge.",
-  "last_checked": "2026-11-28"
- },
- {
-  "id": 900193,
+  "id": 900190,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -1117,7 +900,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900194,
+  "id": 900191,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -1170,7 +953,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900195,
+  "id": 900192,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -1224,7 +1007,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900196,
+  "id": 900193,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
@@ -1287,7 +1070,7 @@
   "last_checked": "2026-11-28"
  },
  {
-  "id": 900197,
+  "id": 900194,
   "type": "listing",
   "confidence": "hours",
   "status": "auto",
