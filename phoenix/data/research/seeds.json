@@ -1,0 +1,1723 @@
+{
+ "agent": "seeds",
+ "generated": "2026-11-27",
+ "curators": [
+  {
+   "name": "Phoenix New Times — Food & Drink",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Warehouse District",
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale",
+    "Glendale / Westgate"
+   ],
+   "handle_or_url": "https://www.phoenixnewtimes.com/category/food-drink/",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/category/food-drink/",
+    "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+    "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/",
+    "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+   ],
+   "coverage": "Restaurant news, openings/closings, ranked lists (Top 50, Tempe Top 10, Scottsdale 12), monthly 'best dishes' roundups.",
+   "ingest": "rss",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Site is WordPress (?p= IDs, /category/ paths) so /feed/ RSS likely exists — unverified because the host was unreachable. Also /location-neighborhood/downtown-phoenix/ and /location-city/tempe/ archive pages exist."
+  },
+  {
+   "name": "Sara Crocker",
+   "type": "writer",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Warehouse District",
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale",
+    "Glendale / Westgate"
+   ],
+   "handle_or_url": "https://www.phoenixnewtimes.com/author/sara-crocker/",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/author/sara-crocker/",
+    "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+   ],
+   "coverage": "Staff food writer (freelance from July 2022, staff since Feb 2023); openings, guides (hot dogs, Tempe top 10), festivals.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Author page URL confirmed via search result. Co-bylined the Aug 13 2026 Tempe top-10 with Tirion Boan."
+  },
+  {
+   "name": "Tirion Boan",
+   "type": "writer",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Warehouse District",
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale",
+    "Glendale / Westgate"
+   ],
+   "handle_or_url": "",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/?p=40522484",
+    "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+   ],
+   "coverage": "Food & Drink Editor; lists and guides.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Author page URL NOT confirmed — search did not return it and phoenixnewtimes.com could not be fetched. Title 'Food & Drink Editor' seen on NT newsletter page."
+  },
+  {
+   "name": "Phoenix New Times — The Top 50 restaurants in Phoenix right now (2026)",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale",
+    "Glendale / Westgate"
+   ],
+   "handle_or_url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/",
+    "https://x.com/phoenixnewtimes/status/2027031619979063799"
+   ],
+   "coverage": "Annual ranked list, cut from 100 to 50 for 2026; four sections (new & noteworthy July 2025–July 2026, special-occasion, neighborhood favorites, casual/counter). Published Feb 2026, late-summer refresh dated ~Aug 20 2026.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Found the Top 50 (not a '100 Favorite Dishes' list). Only partial names recoverable from snippets (~33 of 50). Out-of-zone names skipped (e.g. Valentine, Tratto, Brasserie Melrose, Mister Pio, Feringhee, Las 15 Salsas, Bar Capri, Hush Public House, Andreoli, Glai Baan, Beckett's Table). Per-entry pages live under /guide/best-phoenix-restaurants/<slug>-<id>."
+  },
+  {
+   "name": "Phoenix New Times — Best of Phoenix 2026",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale",
+    "Glendale / Westgate"
+   ],
+   "handle_or_url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/",
+    "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/",
+    "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/",
+    "https://www.phoenixnewtimes.com/best-of-phoenix/2026/goods-and-services/",
+    "https://www.phoenixnewtimes.com/best-of-phoenix/2026/la-vida/",
+    "https://www.phoenixnewtimes.com/best-of-phoenix/2026/fun-and-games/"
+   ],
+   "coverage": "Editors' picks in Food & Drink, Nightlife, Megalopolitan Life (arts/culture/landmarks), Goods & Services (shopping), La Vida (Latino), Fun & Games, plus Readers' Choice.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Each award has its own page /best-of-phoenix/2026/<section>/<slug>-<id>/. Readers' poll results posted at bestofphoenix2026.com (seen in snippet, not visited)."
+  },
+  {
+   "name": "Benjamin Leatherman",
+   "type": "writer",
+   "zones": [
+    "Downtown Phoenix",
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/arts-culture/where-to-party-in-metro-phoenix-on-thanksgiving-eve-and-turkey-day-40719010/",
+    "https://www.phoenixnewtimes.com/music/phoenix-music-festivals-fall-2026-40707431/"
+   ],
+   "coverage": "Staff writer since 2003 on arts, culture, music and nightlife; party guides, club roundups.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Best New Times nightlife curator found. Author page URL not seen."
+  },
+  {
+   "name": "Jennifer Goldberg",
+   "type": "writer",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://www.phoenixnewtimes.com/author/jennifer-goldberg/",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/author/jennifer-goldberg/"
+   ],
+   "coverage": "Senior Editor of Culture; local/regional musician profiles, show previews, entertainment guides.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "Amy Young",
+   "type": "writer",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Downtown Tempe (ASU)"
+   ],
+   "handle_or_url": "https://www.phoenixnewtimes.com/author/amy-young/",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/author/amy-young/",
+    "https://www.phoenixnewtimes.com/music/introducing-amy-young-new-music-editor-phoenix-new-times-21865855/"
+   ],
+   "coverage": "Music (named music editor 2025; author page now says former).",
+   "ingest": "html",
+   "paywall": false,
+   "active": "unclear",
+   "notes": "Current NT music editor not identified."
+  },
+  {
+   "name": "Phoenix New Times — music/nightlife lists",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://www.phoenixnewtimes.com/topic/nightlife-6396210",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/",
+    "https://www.phoenixnewtimes.com/music/27-nightclubs-hot-spots-and-places-to-party-around-phoenix-scottsdale-tempe-clubs-15488518/",
+    "https://www.phoenixnewtimes.com/music/best-music-venues-phoenix-arizona-20573412/",
+    "https://www.phoenixnewtimes.com/music/best-record-stores-in-phoenix-11263390/",
+    "https://www.phoenixnewtimes.com/food-drink/best-bars-in-phoenix-40620219/"
+   ],
+   "coverage": "Nightclub guides, 10 best music venues, record stores, '100 best bars in Phoenix' (2025–26).",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Club guides are years old — several Tempe/Scottsdale entries flagged borderline. The '100 best bars' list (https://www.phoenixnewtimes.com/food-drink/best-bars-in-phoenix-40620219/) was not mined — high-value next step."
+  },
+  {
+   "name": "Phoenix New Times Food & Drink newsletter",
+   "type": "newsletter",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Warehouse District",
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale",
+    "Glendale / Westgate"
+   ],
+   "handle_or_url": "https://www.phoenixnewtimes.com/?p=40522484",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/?p=40522484"
+   ],
+   "coverage": "Weekly food & drink stories to inbox.",
+   "ingest": "newsletter",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "Phoenix New Times on X",
+   "type": "other",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Warehouse District",
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale",
+    "Glendale / Westgate"
+   ],
+   "handle_or_url": "https://x.com/phoenixnewtimes",
+   "source_links": [
+    "https://x.com/phoenixnewtimes/status/2027031619979063799"
+   ],
+   "coverage": "Story promotion incl. Top 50 issue.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Instagram handle not seen."
+  },
+  {
+   "name": "Downtown Phoenix Inc. (formerly Downtown Phoenix Partnership)",
+   "type": "bid",
+   "zones": [
+    "Downtown Phoenix",
+    "Warehouse District"
+   ],
+   "handle_or_url": "https://dtphx.org",
+   "source_links": [
+    "https://dtphx.org/?p=22957",
+    "https://dtphx.org/?p=15555",
+    "https://dtphx.org/things-to-do/howloween/mossa",
+    "https://dtphx.org/wp-content/uploads/2015/01/2016-2017-Downtown-Map-Directory-1.pdf",
+    "https://www.investinphoenix.com/Documents/DPI-DTPHX-Map-Web.pdf"
+   ],
+   "coverage": "Downtown Directory with category map layers ('Browse by category'), dining listings (dtphx.org/dining per a Visit Phoenix late-night PDF), printed DTPHX Map + Directory (Eat section by cuisine), events.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "dtphx.org could not be fetched (DNS blocked in this sandbox) and the shared WebSearch budget ran out before directory/Instagram/newsletter searches — Instagram handle, newsletter URL and events-calendar URL NOT confirmed. Directory was not mined; only one listing surfaced (Hyatt Regency Phoenix rooftop restaurant, 122 N. Second St. — name not shown). Top priority for a re-run."
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Lom Wong",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "218 E. Portland St., Phoenix, AZ 85004",
+   "website": "",
+   "cuisine": "Thai (regional)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 (Best Restaurant overall)",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    },
+    {
+     "curator": "Phoenix New Times Top 50 (Aug 2026 refresh)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    },
+    {
+     "curator": "Phoenix New Times location page",
+     "url": "https://www.phoenixnewtimes.com/location/lom-wong-13641611/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Named best restaurant across the board for 2026; chef Yotaka 'Sunny' Martin. Black bungalow at Second St & Portland."
+  },
+  {
+   "name": "Sottise",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "1025 N. Second St., Phoenix",
+   "website": "",
+   "cuisine": "French bistro / natural wine bar",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Top 50 (special-occasion)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    },
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Historic house with covered porch; natural wine list, rotating baked Brie, duck."
+  },
+  {
+   "name": "Saint Pasta",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "100 W. Portland St., Phoenix",
+   "website": "",
+   "cuisine": "Italian-American (red-sauce pasta)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Top 50",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    },
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink (Caesar salad)",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Started as a food truck; near Roosevelt Row. 2025 BoP Best Sauce (vodka sauce)."
+  },
+  {
+   "name": "First & Last",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "1001 N. Third Ave., #1, Phoenix",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Top 50 (neighborhood favorites)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "In the historic Gold Spot building at Roosevelt & Third Ave (opened 2022). Cuisine not stated in the snippets seen — fill in at verification."
+  },
+  {
+   "name": "Huarachis Taqueria",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "814 N. Central Ave., Phoenix, AZ 85004",
+   "website": "huarachis.com",
+   "cuisine": "Mexican (taqueria)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Top 50",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    },
+    {
+     "curator": "Phoenix New Times opening story",
+     "url": "https://www.phoenixnewtimes.com/restaurants/bacanoras-sister-restaurant-huarachis-taqueria-is-now-open-in-downtown-phoenix-17462216"
+    },
+    {
+     "curator": "Phoenix Magazine review (address)",
+     "url": "https://www.phoenixmag.com/2024/03/07/dining-review-huarachis-taqueria-in-phoenix"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Sister to Bacanora, chef Rene Andrade (James Beard winner). Address from Phoenix Magazine, not New Times."
+  },
+  {
+   "name": "Matilda's All Day",
+   "category": "food",
+   "also": [
+    "coffee"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "822 N. Sixth Ave., Phoenix",
+   "website": "",
+   "cuisine": "All-day cafe / brunch",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Top 50 (new & noteworthy)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    },
+    {
+     "curator": "Phoenix New Times what to order",
+     "url": "https://www.phoenixnewtimes.com/food-drink/matildas-opens-downtown-what-to-order-at-new-phoenix-cafe-40656334/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Former Garden Bar space; from First Place Coffee owners. NT calls it the hottest brunch ticket in town (long weekend line)."
+  },
+  {
+   "name": "Taco Chelo",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican (Sonoran-style tacos)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Best Downtown Lunch",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-downtown-lunch-40698079/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "On Roosevelt Row since 2018."
+  },
+  {
+   "name": "Valley Coffee Company",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink (breakfast sandwiches)",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Roosevelt Row-area coffee shop praised for breakfast sandwiches; likely the Best Breakfast Sandwich category (https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-breakfast-sandwich-40698213/) but category match not confirmed."
+  },
+  {
+   "name": "Songbird Coffee & Tea House",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Downtown coffeehouse in a converted historic bungalow; NT: 'Phoenix's finest'."
+  },
+  {
+   "name": "Sana Sana Cervecería",
+   "category": "nightlife",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "brewery / taproom"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Small Roosevelt Row brewer; 'one of the Valley's most essential places for a pint' after just over a year."
+  },
+  {
+   "name": "Seamus McCaffrey's Irish Pub",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Irish pub",
+   "genres": [
+    "Irish pub"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Open since the late '90s; dim, cozy, draft Guinness, Irish-leaning menu."
+  },
+  {
+   "name": "Pinky's",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "American (late-night)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 (late-night eats)",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-late-night-eats-40698064/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "'In a downtown with scant late-night eats, this Americana-style joint blossoms as an after-dark oasis.' Category match is from the search listing."
+  },
+  {
+   "name": "Chacónne Patisserie (downtown)",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Bakery / French pastry",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Snippet says it has a downtown location that bakes breads; address not seen. May be a multi-location local bakery."
+  },
+  {
+   "name": "Little Rituals",
+   "category": "nightlife",
+   "also": [
+    "vista"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "132 S. Central Ave., 4th Floor, Phoenix, AZ 85004",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "cocktail bar"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+    },
+    {
+     "curator": "Phoenix New Times location page",
+     "url": "https://www.phoenixnewtimes.com/location/little-rituals-11362936/"
+    },
+    {
+     "curator": "Phoenix New Times best hotel bar in U.S.",
+     "url": "https://www.phoenixnewtimes.com/food-drink/downtown-phoenix-staple-named-the-best-hotel-bar-in-us-22175008/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "From the Bitter & Twisted team; inside Residence Inn Phoenix Downtown; named country's top hotel bar in 2025; views."
+  },
+  {
+   "name": "Roosevelt",
+   "category": "nightlife",
+   "also": [
+    "music",
+    "film"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "815 N. Second St., Phoenix",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "house",
+    "DJ",
+    "vinyl / listening bar"
+   ],
+   "best_nights": "House music on weekends; local DJs and vinyl sessions weeknights; monthly Cinehaze cult-film screenings (from Sept 2026)",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times opening story",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/roosevelt-bar-downtown-phoenix-40691573/"
+    },
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Opened Aug 2026 in the former FilmBar space; 4,000 sq ft listening-focused bar/restaurant/dance spot with Arizona's only in-club Funktion-One system. Hours at opening: Tue–Sun 4pm–midnight, Fri–Sat to 2am."
+  },
+  {
+   "name": "Stardust Pinbar",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "pinball bar",
+    "karaoke",
+    "dance floor"
+   ],
+   "best_nights": "Karaoke Wednesdays",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Hidden behind the walk-in freezer door at Ziggy's Magic Pizza Shop, next to The Van Buren; classic pinball machines; glowing dance floor."
+  },
+  {
+   "name": "Ziggy's Magic Pizza Shop",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Pizza",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife (Stardust Pinbar entry)",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Next to The Van Buren; fronts Stardust Pinbar. Address not seen."
+  },
+  {
+   "name": "The Nash",
+   "category": "music",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "jazz"
+   ],
+   "best_nights": "Late Friday no-cover series starting 10 p.m.",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife (jazz)",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Roosevelt Row; opened 2012, renovated 2024; named for drummer Lewis Nash."
+  },
+  {
+   "name": "Filthy Martini",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "455 N. Third St., #1005, Phoenix",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "speakeasy",
+    "cocktail bar"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Best New Speakeasy",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/best-new-speakeasy-40701780/"
+    },
+    {
+     "curator": "Phoenix New Times best-bars party page (address)",
+     "url": "https://www.phoenixnewtimes.com/opinion/phoenix-new-times-best-bars-party-invitation-40709236/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "No password; behind a curtain inside Cleaverman steakhouse or via side door. Address from a single NT page."
+  },
+  {
+   "name": "Cleaverman",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Steakhouse",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Best New Speakeasy",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/best-new-speakeasy-40701780/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Downtown steakhouse housing Filthy Martini; presumably same address (455 N. Third St.) but not separately confirmed."
+  },
+  {
+   "name": "Crescent Ballroom",
+   "category": "music",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "308 N. Second Ave., Phoenix, AZ 85003",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "indie",
+    "rock",
+    "local"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 10 best music venues",
+     "url": "https://www.phoenixnewtimes.com/music/best-music-venues-phoenix-arizona-20573412/"
+    },
+    {
+     "curator": "Phoenix New Times 15th anniversary",
+     "url": "https://www.phoenixnewtimes.com/music/downtown-phoenix-concert-venue-crescent-ballroom-turns-15-40695055/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "NT best small venue (2024 BoP); turned 15 in 2026; same owners as Valley Bar."
+  },
+  {
+   "name": "The Van Buren",
+   "category": "music",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "401 W. Van Buren St., Phoenix, AZ 85003",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "touring acts (mixed)"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 10 best music venues",
+     "url": "https://www.phoenixnewtimes.com/music/best-music-venues-phoenix-arizona-20573412/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Best midsize venue, ~1,800 capacity. Same operators as Crescent Ballroom (not confirmed in snippet)."
+  },
+  {
+   "name": "Valley Bar",
+   "category": "music",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "130 N. Central Ave., Phoenix",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "indie",
+    "local"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 9 downtown venues for local bands",
+     "url": "https://www.phoenixnewtimes.com/music/local-bands-downtown-phoenix-venues-comerica-van-buren-10395600/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Address from an older NT article. Shares ownership with Crescent Ballroom."
+  },
+  {
+   "name": "Arizona Financial Theatre",
+   "category": "music",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "touring acts"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Nightlife",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "NT: 'easygoing vibe and strong lineups'. Address not seen in source."
+  },
+  {
+   "name": "Bar Smith",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Cited only in an older NT club guide; current status not confirmed.",
+   "notes": "Operating since 2009; turntables for local and touring selectors. Genre mix not stated."
+  },
+  {
+   "name": "Monarch Theatre",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "Latin",
+    "hip hop",
+    "EDM"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Cited only in an older NT club guide; current status not confirmed.",
+   "notes": "Two floors; Latin dance nights, hip-hop sessions, EDM ragers."
+  },
+  {
+   "name": "Club DWNTWN",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "Top 40",
+    "hip hop",
+    "Latin urbano"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Older NT guide; current status not confirmed.",
+   "notes": "Open until 2:30 a.m. or later."
+  },
+  {
+   "name": "Gracie's Tax Bar",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "711 N. 7th Ave., Phoenix, AZ 85007",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "neighborhood bar",
+    "theme nights"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Best Bar Theme Nights",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/best-bar-theme-nights-40701798/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "On the 7th Ave west edge of the Downtown box.",
+   "notes": "Address from a 2024 NT BoP listing."
+  },
+  {
+   "name": "Bacanora",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "1301 Grand Ave., #1, Phoenix, AZ 85007",
+   "website": "",
+   "cuisine": "Mexican (Sonoran, wood-fired)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Top 50 (special-occasion)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    },
+    {
+     "curator": "Phoenix New Times restaurant guide",
+     "url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/bacanora-11579618"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Grand Ave corridor, just west of 7th Ave edge of Downtown.",
+   "notes": "Chef Rene Andrade (James Beard Award winner); one of Phoenix's signature Mexican restaurants."
+  },
+  {
+   "name": "Malegria Latin Cafe",
+   "category": "food",
+   "also": [
+    "coffee"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "1031 Grand Ave., Phoenix",
+   "website": "",
+   "cuisine": "Latin (Mexican, Guatemalan, Salvadoran)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Top 50 (new & noteworthy)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    },
+    {
+     "curator": "Phoenix New Times opening story",
+     "url": "https://www.phoenixnewtimes.com/food-drink/new-latin-cafe-opens-on-grand-avenue-in-phoenix-meet-malegria-22166091/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Grand Ave & Fillmore, just west of 7th Ave edge.",
+   "notes": ""
+  },
+  {
+   "name": "Welcome Diner",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Diner / elevated comfort food",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Garfield neighborhood, east of 7th St — just outside the Downtown box.",
+   "notes": "Address not seen."
+  },
+  {
+   "name": "Cibo",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Italian (Neapolitan pizza)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2025 Best Restaurant Patio",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2025/food-and-drink/best-restaurant-patio-22738493"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "1913 bungalow in a historic downtown neighborhood; covered patio. 2025 citation (not 2026). Address not seen."
+  },
+  {
+   "name": "Bunky Boutique",
+   "category": "market",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Goods & Services",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/goods-and-services/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Small downtown shop: jewelry, hats, stickers, kids' clothes, menswear, art, candles. Taxonomy has no 'shopping' key; filed under market."
+  },
+  {
+   "name": "Orpheum Theatre",
+   "category": "theater",
+   "also": [
+    "vista"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "NT notes guided tours. Address not seen in source; zone from venue's well-known downtown location."
+  },
+  {
+   "name": "Great Arizona Puppet Theater",
+   "category": "theater",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Address not seen; believed near the McDowell Rd edge (Downtown/Midtown boundary) — verify.",
+   "notes": "Part show, part puppet museum."
+  },
+  {
+   "name": "Phoenix Art Museum",
+   "category": "art",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 (Best Art Museum)",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Kusama infinity room; 9,000-piece fashion design collection. Address not seen in source."
+  },
+  {
+   "name": "Caffe Boa",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "398 S. Mill Ave., Tempe",
+   "website": "",
+   "cuisine": "Italian",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 10 best restaurants in Tempe (Boan & Crocker, Aug 13 2026)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+    },
+    {
+     "curator": "Phoenix New Times location page",
+     "url": "https://www.phoenixnewtimes.com/location/caffe-boa-6482604/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "A Mill Ave classic. Cuisine from general reputation; snippet called it a 'classic' only — verify."
+  },
+  {
+   "name": "Cafe Lalibela",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "849 W. University Dr., Tempe",
+   "website": "",
+   "cuisine": "Ethiopian",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 10 best restaurants in Tempe",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+    },
+    {
+     "curator": "Phoenix New Times Top 50 (neighborhood favorites)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "~30 years serving ASU; 'strong case for the best African food in metro Phoenix'."
+  },
+  {
+   "name": "Wild Barbecue",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "601 W. University Dr., Tempe",
+   "website": "",
+   "cuisine": "Texas-style barbecue with Jordanian influences",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 10 best restaurants in Tempe",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Opened 2025."
+  },
+  {
+   "name": "Filthy Animal",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Yelp best new restaurant story",
+     "url": "https://www.phoenixnewtimes.com/food-drink/tempe-eatery-named-the-best-new-restaurant-in-the-u-s-40703352/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Bottom of Mill Ave in the former P.F. Chang's space; Yelp's best new restaurant in the U.S. (Sept 2026). Cuisine not in snippet."
+  },
+  {
+   "name": "Darkstar",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ",
+    "live music"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Older NT guide; current status not confirmed.",
+   "notes": "Two-story nightclub/music venue in the historic Tempe National Bank Building."
+  },
+  {
+   "name": "C.A.S.A.",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ",
+    "dance"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Older NT guide; current status not confirmed.",
+   "notes": "On Sixth Street; remodeled."
+  },
+  {
+   "name": "Mill Cue Club",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "Top 40",
+    "EDM"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Older NT guide; current status not confirmed.",
+   "notes": "Dancing plus billiards."
+  },
+  {
+   "name": "ASU Gammage",
+   "category": "theater",
+   "also": [
+    "vista"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Broadway touring house; last non-residential Frank Lloyd Wright design."
+  },
+  {
+   "name": "ASU Art Museum",
+   "category": "art",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Profiled in 2026 arts picks; address not seen."
+  },
+  {
+   "name": "Mill Avenue Gateway Sign",
+   "category": "vista",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Megalopolitan Life",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/megalopolitan-life/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "NT's write-up was mixed/ironic (nearly $2M sign); a photo-op landmark rather than a cherished spot.",
+   "notes": "94-ft sign over Mill Ave near University Dr, installed April 2026."
+  },
+  {
+   "name": "Pizzeria Virtù",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "6952 E. Main St., Scottsdale",
+   "website": "",
+   "cuisine": "Italian (wood-fired pizza)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Best Pizza",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-pizza-40698188/"
+    },
+    {
+     "curator": "Phoenix New Times Top 50",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    },
+    {
+     "curator": "Phoenix New Times 12 best Scottsdale",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Chef Gio Osso; order the Affumicata; bungalow with yard patio."
+  },
+  {
+   "name": "The Ends",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "7137 E. Stetson Dr., Scottsdale",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Top 50 (special-occasion)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
+    },
+    {
+     "curator": "Phoenix New Times BoP 2025 Best Restaurant",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2025/food-and-drink/best-restaurant-22738263/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Bourdain-inspired newcomer. Cuisine not in snippet."
+  },
+  {
+   "name": "FnB",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "7125 E. Fifth Ave., #31, Scottsdale",
+   "website": "",
+   "cuisine": "Arizona farm-driven New American",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 12 best Scottsdale",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+    },
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Chef Charleen Badman, 17-year fixture."
+  },
+  {
+   "name": "Citizen Public House",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "7111 E. Fifth Ave., Scottsdale",
+   "website": "",
+   "cuisine": "Gastropub (chopped salad, burgers)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 12 best Scottsdale",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": ""
+  },
+  {
+   "name": "Liquor Pig",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "7217 E. Fourth Ave., Scottsdale",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 12 best Scottsdale",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Restaurant-bar hybrid opened March 2025. Cuisine not in snippet."
+  },
+  {
+   "name": "Cafe Monarch",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "6939 E. First Ave., Scottsdale",
+   "website": "",
+   "cuisine": "Fine dining (romantic)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 12 best Scottsdale",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Named among nation's best restaurants of 2025."
+  },
+  {
+   "name": "Ponderosa House",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "Indian School Rd & Marshall Way, Scottsdale",
+   "website": "",
+   "cuisine": "'Arizona-born' food",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times review",
+     "url": "https://www.phoenixnewtimes.com/food-drink/new-scottsdale-restaurant-is-the-locals-spot-old-town-needed-40684129/"
+    },
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 (historic restaurant listing)",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-historic-restaurant-40698038/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Opened May 2026; cantina-style bar; 'the neighborhood restaurant Old Town needed'. Category attribution in BoP snippet was ambiguous."
+  },
+  {
+   "name": "Drake's Hollywood",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "Scottsdale Rd & First St (former Buca di Beppo), Scottsdale",
+   "website": "",
+   "cuisine": "Steakhouse",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times opening story",
+     "url": "https://www.phoenixnewtimes.com/food-drink/old-hollywood-style-dining-is-coming-to-old-town-scottsdale-22664211/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Brand-new (Nov 2026) glam steakhouse; may skew touristy — no review yet.",
+   "notes": ""
+  },
+  {
+   "name": "Goldwater Brewing Co.",
+   "category": "nightlife",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "brewery / taproom"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times Best of Phoenix 2026 Food & Drink",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Old Town 'mothership' with rooftop patio. Local brewery with more than one location (local mini-chain)."
+  },
+  {
+   "name": "Cake Nightclub",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "club / Top 40"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Older NT guide; status unconfirmed; Entertainment District club may skew touristy.",
+   "notes": ""
+  },
+  {
+   "name": "Pretty Please Lounge",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "club"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Older NT guide; status unconfirmed.",
+   "notes": "NT: a genuine nightclub in an area of bar/restaurant hybrids."
+  },
+  {
+   "name": "El Hefe",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "club",
+    "dance"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times best nightclubs & dance spots",
+     "url": "https://www.phoenixnewtimes.com/music/phoenix-best-nightclubs-dance-clubs-15531400/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Older NT guide; status unconfirmed; Saddlebag Trail party bar, touristy lean.",
+   "notes": "Local multi-location brand (Riot Hospitality) — mini-chain; check."
+  },
+  {
+   "name": "Carousel",
+   "category": "sports",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Glendale / Westgate",
+   "address": "6770 N. Sunrise Blvd., Glendale",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "sports bar",
+    "arcade"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times World Cup bars guide",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-phoenix-bars-and-restaurants-to-watch-world-cup-40673148/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Arcade + sports bar in Westgate; NFL, UFC and World Cup crowds."
+  },
+  {
+   "name": "Lil' Capo Pizzeria",
+   "category": "food",
+   "also": [],
+   "zone": "Glendale / Westgate",
+   "address": "",
+   "website": "",
+   "cuisine": "Pizza",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times 10 best pizzerias",
+     "url": "https://www.phoenixnewtimes.com/food-drink/the-best-pizzerias-in-phoenix-9199976/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "From the Il Capo owners; at Westgate. Article date unclear — verify still open."
+  }
+ ],
+ "rejects": [],
+ "blocked_sources": [
+  {
+   "url": "https://www.phoenixnewtimes.com/ (all pages)",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.phoenixnewtimes.com — host outside the session's allowed network domains. Worked from search snippets only."
+  },
+  {
+   "url": "https://dtphx.org",
+   "error": "WebFetch: getaddrinfo ENOTFOUND dtphx.org — host outside allowed network domains."
+  },
+  {
+   "url": "WebSearch",
+   "error": "Shared per-turn WebSearch budget (200 calls) exhausted mid-task; DTPHX directory/Instagram/newsletter searches and Warehouse District / Midtown / Westgate deep-dives were not run."
+  }
+ ]
+}

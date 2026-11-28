@@ -1,0 +1,3469 @@
+{
+ "agent": "phx-core",
+ "generated": "2026-11-27",
+ "curators": [
+  {
+   "name": "PHOENIX magazine",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Warehouse District"
+   ],
+   "handle_or_url": "https://www.phoenixmag.com",
+   "source_links": [
+    "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/",
+    "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/",
+    "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/",
+    "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/",
+    "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
+   ],
+   "coverage": "Best of the Valley (2026), monthly restaurant openings/closings, 'Phoenix After Dark' nightlife series, Eater's Triangle crawls, neighbourhood Day Trips, mural walks",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Writers seen: Madison Rutherford ('The Cocktail Circuit', Nov 17 2026); Craig Outhier author page surfaced with Eater's Triangle results. Monthly openings/closings at /category/desert-digest/openings-closings/ is the best change-feed. WebFetch blocked here (ENOTFOUND) — content came via search snippets."
+  },
+  {
+   "name": "The Infatuation Phoenix",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix"
+   ],
+   "handle_or_url": "https://www.theinfatuation.com/phoenix",
+   "source_links": [
+    "https://www.theinfatuation.com/phoenix/neighborhoods/downtown",
+    "https://www.theinfatuation.com/phoenix/neighborhoods/midtown",
+    "https://www.theinfatuation.com/phoenix/reviews/lom-wong",
+    "https://www.theinfatuation.com/phoenix/perfect-for/drinking-great-cocktails"
+   ],
+   "coverage": "Restaurant/bar reviews with neighbourhood pages (Downtown, Midtown) and 'perfect for' guides (cocktails, big groups, cheap eats)",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Some reviews are 2–6 years old; filter by date."
+  },
+  {
+   "name": "Axios Phoenix",
+   "type": "newsletter",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix"
+   ],
+   "handle_or_url": "https://www.axios.com/local/phoenix",
+   "source_links": [
+    "https://www.axios.com/local/phoenix/2026/07/07/cleaverman-steakhouse-review-downtown-phoenix",
+    "https://www.axios.com/local/phoenix/2026/10/14/cowboy-seafood-midtown-phoenix-park-central-review",
+    "https://www.axios.com/local/phoenix/2026/05/01/roosevelt-row-reckoning-first-friday-changes",
+    "https://www.axios.com/local/phoenix/2026/11/16/phoenx-ellis-building-hotel-plans-aperture"
+   ],
+   "coverage": "Daily local newsletter; short restaurant reviews (Cleaverman, Cowboy Seafood, Durant's), downtown development, First Friday policy",
+   "ingest": "newsletter",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Also web HTML per story."
+  },
+  {
+   "name": "Visit Phoenix",
+   "type": "other",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Warehouse District"
+   ],
+   "handle_or_url": "https://www.visitphoenix.com",
+   "source_links": [
+    "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/",
+    "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/",
+    "https://www.visitphoenix.com/stories/post/the-warehouse-district/",
+    "https://www.visitphoenix.com/stories/post/phoenix-faces-places-the-nash/",
+    "https://www.visitphoenix.com/stories/post/greater-phoenix-comedy-clubs/"
+   ],
+   "coverage": "Tourism board: live-music venue guide, downtown/Roosevelt Row bar lists, Warehouse District history, comedy clubs, galleries, Suns game day",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Several pages 150–1,600 days old; tourist-leaning — use for venue discovery, not taste."
+  },
+  {
+   "name": "Arizona Republic / azcentral (food & dining)",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "https://www.azcentral.com",
+   "source_links": [
+    "https://www.aol.com/news/best-downtown-phoenix-restaurants-classic-120125701.html",
+    "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html",
+    "https://www.yahoo.com/lifestyle/100-essential-restaurants-metro-phoenix-120248718.html"
+   ],
+   "coverage": "'16 essential downtown restaurants', Roosevelt Row eat/drink guide, 100 essential metro restaurants",
+   "ingest": "html",
+   "paywall": true,
+   "active": "yes",
+   "notes": "azcentral.com refused by search API (400) and AOL syndication unreachable; seen only via AOL/Yahoo syndicated titles. Named writers not captured."
+  },
+  {
+   "name": "Roosevelt Row CDC (First Friday)",
+   "type": "neighborhood-group",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "",
+   "source_links": [
+    "https://www.abc15.com/entertainment/events/roosevelt-row-cdc-and-downtown-phoenix-will-modify-first-friday-closing-arts-market",
+    "https://www.azfamily.com/2026/09/12/phoenix-first-fridays-pilot-program-bring-back-outdoor-vendors/",
+    "https://www.phoenix.gov/newsroom/pdd-news/new-first-fridays-pilot-program-opens-door-for-local-artists-and.html",
+    "https://www.axios.com/local/phoenix/2026/05/01/roosevelt-row-reckoning-first-friday-changes",
+    "https://www.eventeny.com/events/first-friday-on-roosevelt-row-23767"
+   ],
+   "coverage": "Arts district CDC; organizes First Friday on Roosevelt Row with DTPHX + Artlink; Sept 2026 city pilot re-allows arts vending in traditional footprint",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Volatile 2026: street ARTS Market dropped after violence; AZFamily (Aug 2026) reported a 'First Fridays' move to Cannon Beach in Mesa, then city pilot (Sept 2026) — galleries stay open. Eventeny hosts vendor event pages. Official site URL not captured."
+  },
+  {
+   "name": "Artlink / Art Detour",
+   "type": "other",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "https://artdetour.com",
+   "source_links": [
+    "https://coppercourier.com/2026/03/12/art-detour-festival-phoenix/",
+    "https://kjzz.org/content/1765005/art-detour-celebrates-34-years-one-phoenix-artist-reflects-its-humble-beginnings",
+    "https://southwestcontemporary.com/art-detour-in-phoenix-now-a-month-long-takes-a-left-turn/"
+   ],
+   "coverage": "Nonprofit behind Art Detour (March, month-long since 2026) and First Friday partner; gallery tours along Roosevelt Row & Grand Ave",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "artdetour.com named in Copper Courier coverage."
+  },
+  {
+   "name": "Warehouse District Council",
+   "type": "bid",
+   "zones": [
+    "Warehouse District"
+   ],
+   "handle_or_url": "",
+   "source_links": [
+    "https://www.visitphoenix.com/stories/post/the-warehouse-district/",
+    "https://kjzz.org/content/248053/downtown-phoenix’s-warehouse-district-next-meatpacking-district",
+    "https://azbigmedia.com/tech-hub-downtown-phoenix-warehouse-district/"
+   ],
+   "coverage": "Coalition of district business owners/residents (chair Brian Cassidy, CCBG Architects) preserving historic warehouses",
+   "ingest": "html",
+   "paywall": false,
+   "active": "unclear",
+   "notes": "Council's own website did not surface in search."
+  },
+  {
+   "name": "Midtown Neighborhood Association (Midtown Muse)",
+   "type": "neighborhood-group",
+   "zones": [
+    "Midtown Phoenix"
+   ],
+   "handle_or_url": "https://www.midtownphx.org",
+   "source_links": [
+    "https://www.idealist.org/en/nonprofit/13c29618f63f4db49e5b53963464961f-midtown-neighborhood-association-phoenix",
+    "https://midtownphoenixtesting.squarespace.com/about",
+    "https://northcentralnews.net/?p=39946"
+   ],
+   "coverage": "501(c)3 running Sunday Off Central block party, Midtown Urban Living Tour, quarterly meetings at local businesses, quarterly 'Midtown Muse' publication",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Facebook @MidtownPHX (instagram-manual / facebook)."
+  },
+  {
+   "name": "North Central News",
+   "type": "publication",
+   "zones": [
+    "Midtown Phoenix"
+   ],
+   "handle_or_url": "https://northcentralnews.net",
+   "source_links": [
+    "https://northcentralnews.net/?p=39946"
+   ],
+   "coverage": "Community paper covering Midtown/North Central neighbourhood news incl. MNA",
+   "ingest": "html",
+   "paywall": false,
+   "active": "unclear",
+   "notes": ""
+  },
+  {
+   "name": "Songkick Phoenix metro + venue pages",
+   "type": "venue-calendar",
+   "zones": [
+    "Downtown Phoenix",
+    "Warehouse District"
+   ],
+   "handle_or_url": "https://www.songkick.com/metro-areas/23068-us-phoenix",
+   "source_links": [
+    "https://www.songkick.com/metro-areas/23068-us-phoenix/2026",
+    "https://www.songkick.com/venues/1417923-crescent-ballroom",
+    "https://songkick.com/venues/3477604-van-buren",
+    "https://www.songkick.com/venues/2156054-last-exit-live",
+    "https://developer.songkick.com/venues/1021161-pressroom"
+   ],
+   "coverage": "Concert listings for Crescent Ballroom, Valley Bar, The Van Buren, Last Exit Live, The Pressroom (also Linger Longer Lounge, 6522 N 16th St — outside all zones)",
+   "ingest": "api",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Cached snapshots can lag; JamBase also lists these venues."
+  },
+  {
+   "name": "Discotech (Phoenix nightlife calendar)",
+   "type": "venue-calendar",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "https://app.discotech.me",
+   "source_links": [
+    "https://app.discotech.me/articles/best-nightclubs-in-downtown-phoenix--phoenix-scottsdale",
+    "https://app.discotech.me/events/38241991-function-with-dj-j3-west-coast-hip-hop-g-funk-hyphy-stoner-anthems-at-valley-bar"
+   ],
+   "coverage": "DJ/club night listings (Valley Bar hip hop/R&B nights; formerly Monarch/Bar Smith)",
+   "ingest": "calendar-html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Still shows stale Monarch Theatre listings — filter closed venues."
+  },
+  {
+   "name": "The Nash calendar",
+   "type": "venue-calendar",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "https://thenash.org",
+   "source_links": [
+    "https://thenash.org/page/3",
+    "https://www.visitphoenix.com/stories/post/phoenix-faces-places-the-nash/"
+   ],
+   "coverage": "Nightly jazz programming, jam sessions, Jazz & Jokes",
+   "ingest": "calendar-html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "Copper Blues Live calendar",
+   "type": "venue-calendar",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "https://copperblueslive.com/phoenix/",
+   "source_links": [
+    "https://copperblueslive.com/phoenix/"
+   ],
+   "coverage": "Nightly live-music calendar at CityScape",
+   "ingest": "calendar-html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "The Lost Leaf",
+   "type": "venue-calendar",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "https://www.thelostleaf.org",
+   "source_links": [
+    "https://arizonafoothillsmagazine.com/aznightlife/bite-brew-plus-views-best-bars-coffee-shops-art-phoenix/5",
+    "https://feverup.com/en/phoenix/venue/the-lost-leaf"
+   ],
+   "coverage": "Indie/jazz/experimental nightly bookings, no cover",
+   "ingest": "calendar-html",
+   "paywall": false,
+   "active": "unclear",
+   "notes": "2026 schedule not confirmed."
+  },
+  {
+   "name": "Arizona Foothills Magazine",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix"
+   ],
+   "handle_or_url": "https://www.arizonafoothillsmagazine.com",
+   "source_links": [
+    "https://www.arizonafoothillsmagazine.com/taste/?p=30328",
+    "https://arizonafoothillsmagazine.com/aznightlife/bite-brew-plus-views-best-bars-coffee-shops-art-phoenix/5"
+   ],
+   "coverage": "Taste/nightlife features (Durant's restoration, Phoenix bars/coffee/art roundups)",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Scottsdale-leaning; light on downtown."
+  },
+  {
+   "name": "KTAR Arizona restaurant news",
+   "type": "publication",
+   "zones": [
+    "Midtown Phoenix",
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "https://ktar.com/arizona-restaurant-news/",
+   "source_links": [
+    "https://ktar.com/arizona-restaurant-news/durants-steakhouse-open"
+   ],
+   "coverage": "Restaurant openings/reopenings news",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "Mouth by Southwest",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Warehouse District"
+   ],
+   "handle_or_url": "https://mouthbysouthwest.com",
+   "source_links": [
+    "https://mouthbysouthwest.com/2024/06/04/sushi-eatery-kaizen-closes-in-downtown-phoenix"
+   ],
+   "coverage": "Phoenix restaurant openings/closings blog (e.g. Kaizen closure)",
+   "ingest": "rss",
+   "paywall": false,
+   "active": "unclear",
+   "notes": "WordPress-style dated URLs — RSS likely; not verified. Further searches blocked by budget."
+  },
+  {
+   "name": "What Now Phoenix",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Warehouse District"
+   ],
+   "handle_or_url": "https://whatnow.com/phoenix/",
+   "source_links": [
+    "https://whatnow.com/?p=384821"
+   ],
+   "coverage": "Coming-soon/openings scoops (Otra Pizzeria & Better Days)",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "AZ Big Media",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Warehouse District"
+   ],
+   "handle_or_url": "https://azbigmedia.com",
+   "source_links": [
+    "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/",
+    "https://azbigmedia.com/tech-hub-downtown-phoenix-warehouse-district/"
+   ],
+   "coverage": "Downtown mural roundups; Warehouse District business/tech",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "Copper Courier",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "https://coppercourier.com",
+   "source_links": [
+    "https://coppercourier.com/2026/03/12/art-detour-festival-phoenix/"
+   ],
+   "coverage": "Arts/events explainers (Art Detour 2026)",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "KJZZ (91.5)",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Warehouse District"
+   ],
+   "handle_or_url": "https://kjzz.org",
+   "source_links": [
+    "https://kjzz.org/content/1765005/art-detour-celebrates-34-years-one-phoenix-artist-reflects-its-humble-beginnings",
+    "https://kjzz.org/content/248053/downtown-phoenix’s-warehouse-district-next-meatpacking-district"
+   ],
+   "coverage": "Public radio arts/urban coverage: Art Detour, Warehouse District development",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "AZFamily / ABC15 (local TV)",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "",
+   "source_links": [
+    "https://www.azfamily.com/2026/09/12/phoenix-first-fridays-pilot-program-bring-back-outdoor-vendors/",
+    "https://www.azfamily.com/2026/08/07/first-fridays-relocate-roosevelt-row-mesa-entertainment-center/",
+    "https://www.abc15.com/entertainment/events/roosevelt-row-cdc-and-downtown-phoenix-will-modify-first-friday-closing-arts-market"
+   ],
+   "coverage": "First Friday changes, openings",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "News, not taste-makers."
+  },
+  {
+   "name": "Atly (Midtown lists)",
+   "type": "other",
+   "zones": [
+    "Midtown Phoenix"
+   ],
+   "handle_or_url": "https://www.atly.com/united-states/arizona/phoenix/midtown/",
+   "source_links": [
+    "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee",
+    "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee-date-spots"
+   ],
+   "coverage": "Crowd-sourced 'best of' lists for Midtown coffee/cafes (updated 2026)",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Aggregator — lower authority."
+  },
+  {
+   "name": "Salsa Vida",
+   "type": "venue-calendar",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "https://www.salsavida.com",
+   "source_links": [
+    "https://www.salsavida.com/event/arizona/phoenix/latin-night-saturdays-at-club-downtown/"
+   ],
+   "coverage": "Latin dance night listings (Club Downtown Saturdays)",
+   "ingest": "calendar-html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "Leafly",
+   "type": "other",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix"
+   ],
+   "handle_or_url": "https://www.leafly.com/dispensaries/arizona/phoenix",
+   "source_links": [
+    "https://www.leafly.com/dispensary-info/turlieve-roosevelt-row",
+    "https://leafly.com/dispensary-info/midtown-roots-d5f2",
+    "https://www.leafly.com/dispensary-info/story-midtown-phoenix/reviews"
+   ],
+   "coverage": "Dispensary listings/reviews",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "Out x Out",
+   "type": "other",
+   "zones": [
+    "Midtown Phoenix"
+   ],
+   "handle_or_url": "https://outxout.com",
+   "source_links": [
+    "https://outxout.com/venue/kobaltphoenix"
+   ],
+   "coverage": "LGBTQ+ venue guide (Kobalt)",
+   "ingest": "html",
+   "paywall": false,
+   "active": "unclear",
+   "notes": ""
+  },
+  {
+   "name": "joe.coffee (Roosevelt Row page)",
+   "type": "other",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix",
+   "source_links": [
+    "https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix"
+   ],
+   "coverage": "Indie coffee shop directory by neighbourhood",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "VinePair / Imbibe city guides",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix"
+   ],
+   "handle_or_url": "",
+   "source_links": [
+    "https://vinepair.com/city-guide/phoenix/",
+    "https://imbibemagazine.com/where-to-drink-in-phoenix/"
+   ],
+   "coverage": "National drinks-media Phoenix bar guides (Bitter & Twisted, Highball, etc.)",
+   "ingest": "html",
+   "paywall": false,
+   "active": "unclear",
+   "notes": ""
+  },
+  {
+   "name": "Phoenix New Times (cited only)",
+   "type": "publication",
+   "zones": [
+    "Downtown Phoenix",
+    "Midtown Phoenix",
+    "Warehouse District"
+   ],
+   "handle_or_url": "https://www.phoenixnewtimes.com",
+   "source_links": [
+    "https://voice-media-group.dcatalog.com/v/PNT-02262026?page=22",
+    "https://www.phoenixnewtimes.com/music/a-field-guide-to-the-valleys-latin-dance-clubs-11376063"
+   ],
+   "coverage": "Mined by the other agent; cited here only for closures (Bar Smith/Monarch), Latin clubs, galleries, coffee",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Do not double-count."
+  },
+  {
+   "name": "Downtown Phoenix Inc. (cited only)",
+   "type": "bid",
+   "zones": [
+    "Downtown Phoenix",
+    "Warehouse District"
+   ],
+   "handle_or_url": "https://dtphx.org",
+   "source_links": [
+    "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/",
+    "https://dtphx.org/go/warehouse-215"
+   ],
+   "coverage": "Mined by other agent; cited for coffee guide and Warehouse215",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Do not double-count."
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Valley Bar",
+   "category": "music",
+   "also": [
+    "nightlife",
+    "comedy"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "130 N Central Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "indie",
+    "Latin",
+    "soul",
+    "blues",
+    "pop",
+    "jazz",
+    "hip hop",
+    "R&B",
+    "West Coast hip hop/G-funk"
+   ],
+   "best_nights": "DJ nights: TEMPO (hip hop/R&B, DJ J3), '130 Club' hip hop/R&B, Ladies Night baile club; recurring Jazz & Jambalaya",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+    },
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+    },
+    {
+     "curator": "Discotech",
+     "url": "https://app.discotech.me/events/38241991-function-with-dj-j3-west-coast-hip-hop-g-funk-hyphy-stoner-anthems-at-valley-bar"
+    },
+    {
+     "curator": "Songkick Phoenix",
+     "url": "https://songkick.com/concerts/43169010-kevian-kraemer-at-valley-bar"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Basement music hall + bar reached via alley; Infatuation: cocktails, dancing, bar games. Sister venue to Crescent Ballroom. DJ night listings dated 2025-Jan 2026 — confirm current cadence."
+  },
+  {
+   "name": "Crescent Ballroom",
+   "category": "music",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "308 N Second Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "indie",
+    "rock",
+    "metal",
+    "hip hop",
+    "Latin cumbia/tropical"
+   ],
+   "best_nights": "Clandestino! monthly Latin/cumbia night (date not stated in source)",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+    },
+    {
+     "curator": "Songkick Phoenix",
+     "url": "https://www.songkick.com/venues/1417923-crescent-ballroom"
+    },
+    {
+     "curator": "Songkick Phoenix",
+     "url": "https://www.songkick.com/concerts/42899428-bleed-from-within-at-crescent-ballroom"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/music/a-field-guide-to-the-valleys-latin-dance-clubs-11376063"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Opened 2011 by promoter Charlie Levy; national and local acts most nights. Songkick shows 2026 bookings incl. metal (Bleed From Within) and Armand Hammer (Nov 4, 2026)."
+  },
+  {
+   "name": "The Van Buren",
+   "category": "music",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "indie",
+    "hip hop",
+    "country",
+    "rock",
+    "pop"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+    },
+    {
+     "curator": "Songkick Phoenix",
+     "url": "https://songkick.com/venues/3477604-van-buren"
+    },
+    {
+     "curator": "Songkick Phoenix",
+     "url": "https://tickets.songkick.com/concerts/42533203-flatland-cavalry-at-van-buren"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "~1,000-capacity room hosting national touring acts most nights; 2026 bookings on Songkick include T.I., MUNA, Peter Hook, Flatland Cavalry (country). Address not shown in sources seen."
+  },
+  {
+   "name": "The Nash",
+   "category": "music",
+   "also": [
+    "openmic",
+    "comedy"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "110 E Roosevelt St",
+   "website": "https://thenash.org",
+   "cuisine": "",
+   "genres": [
+    "jazz",
+    "avant-garde jazz",
+    "traditional jazz"
+   ],
+   "best_nights": "Fri experimental/avant-garde; Sat traditional; Sun open jam session; monthly 'Jazz & Jokes' comedy + jazz night",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/phoenix-faces-places-the-nash/"
+    },
+    {
+     "curator": "The Nash (venue calendar)",
+     "url": "https://thenash.org/page/3"
+    },
+    {
+     "curator": "Jazzfuel",
+     "url": "https://jazzfuel.com/jazz-clubs-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Nonprofit jazz club, live music ~300 nights/yr; DownBeat named it among top US jazz venues (per Visit Phoenix)."
+  },
+  {
+   "name": "The Lost Leaf",
+   "category": "music",
+   "also": [
+    "nightlife",
+    "openmic"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "914 N 5th St",
+   "website": "https://www.thelostleaf.org",
+   "cuisine": "",
+   "genres": [
+    "jazz",
+    "experimental",
+    "indie",
+    "DJ"
+   ],
+   "best_nights": "Live music or DJs nightly, no cover; historic Tuesday 'Downtime' night (older PNT ref)",
+   "cited_by": [
+    {
+     "curator": "Arizona Foothills Magazine",
+     "url": "https://arizonafoothillsmagazine.com/aznightlife/bite-brew-plus-views-best-bars-coffee-shops-art-phoenix/5"
+    },
+    {
+     "curator": "Fever",
+     "url": "https://feverup.com/en/phoenix/venue/the-lost-leaf"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Historic Fifth Street bungalow steps from Roosevelt Row; also poetry readings and improv nights per listings. Changed hands post-pandemic; 2026 schedule not confirmed."
+  },
+  {
+   "name": "Copper Blues Rock Pub & Kitchen",
+   "category": "music",
+   "also": [
+    "nightlife",
+    "happyhour"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "rock",
+    "blues",
+    "tribute bands",
+    "acoustic",
+    "DJ"
+   ],
+   "best_nights": "Acoustic acts at happy hour; full bands weekends",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+    },
+    {
+     "curator": "Copper Blues (venue calendar)",
+     "url": "https://copperblueslive.com/phoenix/"
+    }
+   ],
+   "chain": true,
+   "chain_note": "Multi-location live-music pub brand (a Tempe bar of the same name is referenced); earns a spot as one of CityScape's few nightly live-music rooms with 60+ taps.",
+   "borderline_note": "Touristy CityScape location; chain.",
+   "notes": "At CityScape. 2026 event listings seen through Aug 2026."
+  },
+  {
+   "name": "Off the Record",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "group singalong"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/listing/off-the-record/26673/"
+    },
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Billed as the Valley's first and only group sing-along bar; on First Avenue (full address not shown in snippet)."
+  },
+  {
+   "name": "Club Downtown (Club DWNTWN)",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "702 N Central Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "reggaeton",
+    "cumbia",
+    "salsa",
+    "bachata",
+    "merengue",
+    "norteña"
+   ],
+   "best_nights": "Saturday Latin night (Latin room: bachata/merengue/salsa/cumbia blocks); open to 3am+",
+   "cited_by": [
+    {
+     "curator": "Salsa Vida",
+     "url": "https://www.salsavida.com/event/arizona/phoenix/latin-night-saturdays-at-club-downtown/"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/music/a-field-guide-to-the-valleys-latin-dance-clubs-11376063"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Status in late 2026 not independently confirmed; Salsa Vida lists 2026 Saturday dates.",
+   "notes": "~20-year-old Latinx dance club; $10 cover per listing."
+  },
+  {
+   "name": "Sky Lounge",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "reggaeton",
+    "cumbia",
+    "hip hop",
+    "Latin"
+   ],
+   "best_nights": "Latin Ladies Saturdays",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/best-of/2017/la-vida/best-latin-nightclub-9729447"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Newest source is 2017; current status and address unverified — local model must confirm.",
+   "notes": "Two-story downtown discoteca, Latin club since the '90s."
+  },
+  {
+   "name": "Bitter & Twisted Cocktail Parlour",
+   "category": "nightlife",
+   "also": [
+    "food",
+    "happyhour"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "1 W Jefferson St",
+   "website": "",
+   "cuisine": "global bar food",
+   "genres": [
+    "craft cocktails"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+    },
+    {
+     "curator": "Imbibe",
+     "url": "https://imbibemagazine.com/where-to-drink-in-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Luhrs Building (former Prohibition HQ). PHOENIX mag: blueprint for Phoenix mixology since 2014; BOV 2026 top cocktail bar; N. America's 50 Best (2022). Try Hurricane popcorn."
+  },
+  {
+   "name": "Trophy Room",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "craft cocktails",
+    "speakeasy"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Device-free cocktail den styled as turn-of-century hunting lodge, next door to Wren & Wolf (2 N Central Ave)."
+  },
+  {
+   "name": "Rough Rider",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Modern American",
+   "genres": [
+    "speakeasy",
+    "craft cocktails"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+    },
+    {
+     "curator": "Arizona Republic (syndicated)",
+     "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "PHOENIX mag BOV 2026 Best Downtown Speakeasy — hidden elevator down to Victorian-era cocktails (recipes inspired by late 1800s)."
+  },
+  {
+   "name": "The Rose Garden",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "cocktail parlor"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Floral/gold/jewel-tone drinking parlor; PHOENIX mag 2026 'For the Girls' pick."
+  },
+  {
+   "name": "Highball",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "craft cocktails",
+    "neighborhood lounge"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+    },
+    {
+     "curator": "VinePair",
+     "url": "https://vinepair.com/city-guide/phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Reported to occupy the former SideBar space; exact address not shown in sources seen — confirm it sits inside the Downtown box (7th Ave edge).",
+   "notes": "PHOENIX mag 2026 'Classics' list."
+  },
+  {
+   "name": "Floor 13 Rooftop Bar",
+   "category": "nightlife",
+   "also": [
+    "vista"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "rooftop",
+    "craft cocktails"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "13th floor of the Hilton Garden Inn; sweeping skyline views — sunset photo op."
+  },
+  {
+   "name": "Hanny's",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "American",
+   "genres": [
+    "martini lounge"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+    },
+    {
+     "curator": "Imbibe",
+     "url": "https://imbibemagazine.com/where-to-drink-in-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Swanky lounge in a former department store; Infatuation: drink martinis."
+  },
+  {
+   "name": "Gracie's Tax Bar",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "dive bar"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "PHOENIX mag BOV 2026 Best Bathroom: 'everyone's favorite Downtown drinking hole' (added a third stall)."
+  },
+  {
+   "name": "Blue Hound Kitchen & Cocktails",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "2 E Jefferson St",
+   "website": "",
+   "cuisine": "New American",
+   "genres": [
+    "craft cocktails"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "In Kimpton Hotel Palomar; bartenders improvise drinks to taste. Cuisine label inferred as kitchen/cocktail lounge — source does not specify cuisine."
+  },
+  {
+   "name": "Quartz",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "cocktail-forward restaurant (cuisine not specified)",
+   "genres": [
+    "craft cocktails"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Head mixologist Max Berlin works savory flavors into classics; PNT Best New Bar 2024."
+  },
+  {
+   "name": "Pigtails",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "1 E Washington St",
+   "website": "",
+   "cuisine": "seafood raw bar",
+   "genres": [
+    "craft cocktails",
+    "speakeasy"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Source is 2022; confirm still operating at CityScape.",
+   "notes": "PNT Best Speakeasy 2024 also surfaced in search."
+  },
+  {
+   "name": "Phoenix Bourbon Room",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "2 E Jefferson St",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "whiskey bar"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Only 2022 source seen; status unverified.",
+   "notes": ""
+  },
+  {
+   "name": "Coabana",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Cuban tapas",
+   "genres": [
+    "cocktail lounge"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Only 2022 source; status unverified.",
+   "notes": "CityScape."
+  },
+  {
+   "name": "Ghost Donkey",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "mezcal bar"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+    }
+   ],
+   "chain": true,
+   "chain_note": "Multi-city mezcal/agave bar brand; included because it anchors the Roosevelt Row bar crawl per Visit Phoenix and PNT Top 100.",
+   "borderline_note": "Chain; touristy-leaning.",
+   "notes": ""
+  },
+  {
+   "name": "Barcoa Agaveria",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican",
+   "genres": [
+    "agave/mezcal bar"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Roosevelt Row Arts District per Visit Phoenix."
+  },
+  {
+   "name": "Angels Trumpet Ale House",
+   "category": "nightlife",
+   "also": [
+    "happyhour",
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "gastropub",
+   "genres": [
+    "craft beer bar"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+    },
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Roosevelt Row craft beer bar."
+  },
+  {
+   "name": "Arizona Wilderness Brewing Co. (DTPHX)",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "brewpub",
+   "genres": [
+    "brewery"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Large downtown taproom on Roosevelt Row; Arizona mini-chain (Gilbert original) — chain:false per brief."
+  },
+  {
+   "name": "Palma",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Named in Visit Phoenix Roosevelt Row list without description — cuisine unknown; confirm.",
+   "notes": "Roosevelt Row Arts District."
+  },
+  {
+   "name": "Sazerac",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Named in Visit Phoenix list only; status/type unverified.",
+   "notes": ""
+  },
+  {
+   "name": "Sana Sana Cervecería",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "brewery"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-brewery-sana-sana-cerveceria-to-open-on-roosevelt-row-20847358/"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/long-awaited-new-phoenix-brewery-opens-on-roosevelt-row-22749103/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "PNT reported it opening on Roosevelt Row; the 'opens' headline seen may refer to it — confirm status.",
+   "notes": ""
+  },
+  {
+   "name": "The Brill Line",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "joe.coffee",
+     "url": "https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Roosevelt Row; 4.6 stars on joe.coffee neighborhood page."
+  },
+  {
+   "name": "Pizzeria Bianco (Heritage Square)",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Pizza (wood-fired)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+    },
+    {
+     "curator": "Arizona Republic (syndicated)",
+     "url": "https://www.aol.com/news/best-downtown-phoenix-restaurants-classic-120125701.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "The original Chris Bianco location; Infatuation: some of the best pizza in the country. Heritage Square (street address not shown)."
+  },
+  {
+   "name": "Lom Wong",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Thai (regional)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/reviews/lom-wong"
+    },
+    {
+     "curator": "Arizona Republic (syndicated)",
+     "url": "https://www.aol.com/news/best-downtown-phoenix-restaurants-classic-120125701.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Black bungalow at Second & Portland streets; heated/misted patio; order green mango salad + fried chicken with red chile sauce."
+  },
+  {
+   "name": "Sottise",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "French",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Infatuation: French but not stuffy."
+  },
+  {
+   "name": "Sake Haus",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Japanese (sushi)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Infatuation: sit at the sushi counter."
+  },
+  {
+   "name": "Matt's Big Breakfast",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "American breakfast",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Local Phoenix mini-chain (several Valley locations) — chain:false."
+  },
+  {
+   "name": "Taco Chelo",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "501 E Roosevelt St",
+   "website": "",
+   "cuisine": "Mexican (tacos)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+    },
+    {
+     "curator": "Arizona Republic (syndicated)",
+     "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Infatuation: go with a group, order everything; fun cocktails."
+  },
+  {
+   "name": "Taco Boys",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "620 E Roosevelt St",
+   "website": "",
+   "cuisine": "Mexican (Sonoran, mesquite carne asada)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/perfect-for/drinking-great-cocktails"
+    },
+    {
+     "curator": "Arizona Republic (syndicated)",
+     "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Order the michelada. Local mini-chain."
+  },
+  {
+   "name": "Huarachis Taqueria",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "814 N Central Ave",
+   "website": "",
+   "cuisine": "Mexican (taqueria, ceviche)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/perfect-for/drinking-great-cocktails"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Loud cumbia-friendly music; fruity Mariposa cocktails."
+  },
+  {
+   "name": "Lovebite Dumplings",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Dumplings",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Infatuation: go-to quick meal on Roosevelt Row."
+  },
+  {
+   "name": "Wren & Wolf",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "2 N Central Ave",
+   "website": "",
+   "cuisine": "Modern American",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Bread service + truffle butter; baroque cocktail list; Trophy Room next door."
+  },
+  {
+   "name": "Bad Jimmy's",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "108 E Pierce St",
+   "website": "",
+   "cuisine": "Burgers (smash)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/"
+    },
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/reviews"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Lower RoRo; inventive cocktail program; Infatuation: loud, rebellious burger joint, fun after dark."
+  },
+  {
+   "name": "Pomo Pizzeria (Downtown)",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "705 N First St",
+   "website": "",
+   "cuisine": "Pizza (Neapolitan)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Arizona mini-chain — chain:false."
+  },
+  {
+   "name": "Cibo",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Pizza (Neapolitan, wood-fired)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "1913 bungalow; early standout of Valley Neapolitan scene."
+  },
+  {
+   "name": "Anhelo",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Contemporary tasting menu",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "PHOENIX mag: the grown-up restaurant Downtown always needed."
+  },
+  {
+   "name": "Pa'la Downtown",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Seafood (global)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Pristine seafood with za'atar/togarashi accents."
+  },
+  {
+   "name": "Farish House",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "unspecified in source (pre-show dinner / wine)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Refurbished 120-year-old house; quiet pre-show dinner."
+  },
+  {
+   "name": "Casa de Julia",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican (pork belly, aguachile)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2024/12/28/a-guide-to-dining-in-central-phoenix-in-2025/"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2025/11/03/best-new-restaurants-of-2025/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Debut downtown eatery in the Luhrs Building."
+  },
+  {
+   "name": "Harumi Sushi Bar",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Japanese (sushi)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "BOV 2026 Best Non-Traditional Caesar (Japanese Caesar)."
+  },
+  {
+   "name": "Cornish Pasty Co. (Downtown)",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "7 W Monroe St",
+   "website": "",
+   "cuisine": "British (pasties) / pub",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "BOV 2026 Best Bar Photo Booth. Multi-location Arizona brand — treated as local mini-chain; confirm if any out-of-state units."
+  },
+  {
+   "name": "PoNy's Michés",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Michelada bar / seafood snacks (shrimp fries)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Cuisine inferred from BOV award (Best Shrimp Fries) and name; confirm concept.",
+   "notes": "Roosevelt Row."
+  },
+  {
+   "name": "Trapp Haus BBQ",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "511 E Roosevelt St",
+   "website": "",
+   "cuisine": "BBQ",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic (syndicated)",
+     "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Philly Crack wings. Citation from search snippet of the Republic Roosevelt Row guide; attribution approximate."
+  },
+  {
+   "name": "Carly's Bistro",
+   "category": "food",
+   "also": [
+    "vista",
+    "happyhour"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "128 E Roosevelt St",
+   "website": "",
+   "cuisine": "American bistro",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic (syndicated)",
+     "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
+    },
+    {
+     "curator": "AZ Big Media",
+     "url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Skyline-view patio; Lalo Cota Phoenix Suns mural on the Second St side."
+  },
+  {
+   "name": "Latha",
+   "category": "food",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "628 E Adams St",
+   "website": "",
+   "cuisine": "Pan-African / diaspora (Africa, Caribbean, Brazil, US South)",
+   "genres": [
+    "Afrobeats",
+    "R&B",
+    "soul"
+   ],
+   "best_nights": "Fri & Sat 6–9pm live local musicians / Afrobeats DJ",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://theinfatuation.com/phoenix/reviews/latha"
+    },
+    {
+     "curator": "OpenTable",
+     "url": "https://opentable.com/r/latha-restaurant-phoenix"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://phoenixnewtimes.com/restaurants/new-downtown-phoenix-restaurant-latha-serves-flavors-from-africa-and-the-diaspora-16036792"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Silva House bungalow, Heritage Square; owner Evelia Davis."
+  },
+  {
+   "name": "Cleaverman",
+   "category": "food",
+   "also": [
+    "music",
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Steakhouse",
+   "genres": [
+    "live music (lounge)"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2026/07/07/cleaverman-steakhouse-review-downtown-phoenix"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Arizona Center; includes the Filthy martini bar with live music. Address not shown in snippet."
+  },
+  {
+   "name": "Par Five Sports Grill",
+   "category": "food",
+   "also": [
+    "sports"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "1 E Adams St",
+   "website": "",
+   "cuisine": "Modern Sonoran",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Opened Oct 2026 in Denu Hotel & Spa; all-day; 'fire, smoke and cast iron'."
+  },
+  {
+   "name": "Hero (Vivili Hospitality Group)",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "1030 N First St",
+   "website": "https://phxhero.com",
+   "cuisine": "Modern Italian with Japanese influences",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Name inferred from the website domain (phxhero.com) given in the Oct 2026 roundup snippet — confirm exact name.",
+   "notes": "First of three Vivili restaurants planned near Roosevelt Row; opened Oct 2026."
+  },
+  {
+   "name": "The Churchill",
+   "category": "market",
+   "also": [
+    "food",
+    "nightlife",
+    "community"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "food hall (multiple vendors)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/downtown"
+    },
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/where-to-go-in-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Shipping-container market: seven bars/restaurants + three retail shops; 1½ Street murals next door."
+  },
+  {
+   "name": "Welcome Diner",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Diner / Southern (fried chicken sandwich)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/reviews/welcome-diner"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Technically Garfield, just east of the 7th St edge.",
+   "notes": "Open late (till 2am) — post-bar-hop stop."
+  },
+  {
+   "name": "Songbird Coffee & Tea House",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Phoenix Inc. (cited only; mined by other agent)",
+     "url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "1904 bungalow on Roosevelt Row; laid-back hangout; espresso, tea, kombucha."
+  },
+  {
+   "name": "Jobot Coffee",
+   "category": "coffee",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "crepes",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Phoenix Inc. (cited only; mined by other agent)",
+     "url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Roosevelt Row staple serving Cartel beans; favourite of artists and students."
+  },
+  {
+   "name": "Fair Trade Cafe",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "1020 N First Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Phoenix Inc. (cited only; mined by other agent)",
+     "url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Snippet did not name the cafe explicitly against the address; confirm.",
+   "notes": ""
+  },
+  {
+   "name": "Royal Coffee Bar",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "On PNT's central/downtown coffee list; address not shown."
+  },
+  {
+   "name": "Cartel Coffee Lab (Downtown)",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/5-best-coffee-shops-in-central-downtown-phoenix-quick-phx-6548933"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Arizona mini-chain roaster; address not shown."
+  },
+  {
+   "name": "Kahvi Coffee + Cafe",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "joe.coffee",
+     "url": "https://joe.coffee/locations/az/phoenix/neighborhoods/roosevelt-row-phoenix"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "joe.coffee: best WFH spot among Roosevelt Row locals."
+  },
+  {
+   "name": "Stand Up Live",
+   "category": "comedy",
+   "also": [
+    "openmic"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "50 W Jefferson St",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/greater-phoenix-comedy-clubs/"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/5-great-comedy-clubs-in-phoenix-18830344/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "National headliners; occasional open mics. Sister club Tempe Improv."
+  },
+  {
+   "name": "Eye Lounge",
+   "category": "art",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "419 E Roosevelt St",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
+    },
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Artist-run collective since 2001; new local show monthly; First Friday stop."
+  },
+  {
+   "name": "Modified Arts",
+   "category": "art",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "407 E Roosevelt St",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/twenty-years-of-modified-arts-how-the-gallery-changed-roosevelt-row-11402724/"
+    },
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Founded by Kimber Lanning (c.1999); concert-and-art venue turned contemporary art house."
+  },
+  {
+   "name": "monOrchid",
+   "category": "art",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "214 E Roosevelt St",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
+    },
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Wayne Rainey's large-scale group-show space."
+  },
+  {
+   "name": "Five15 Arts",
+   "category": "art",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "515 E Roosevelt St",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": ""
+  },
+  {
+   "name": "Perihelion Arts",
+   "category": "art",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "610 E Roosevelt St",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "First Friday mainstay."
+  },
+  {
+   "name": "1½ Street Mural Project",
+   "category": "vista",
+   "also": [
+    "art"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2020/04/15/roosevelt-row-murals-a-walking-tour/"
+    },
+    {
+     "curator": "neighborhoods.com",
+     "url": "https://neighborhoods.com/blog/a-guide-to-roosevelt-rows-colorful-art-scene"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Best concentration of Roosevelt Row street art; next to The Churchill; Instagram favourite. Some RoRo walls east of Third St blocked by construction."
+  },
+  {
+   "name": "'Timeless' mural by Clyde (Renaissance Phoenix Downtown)",
+   "category": "vista",
+   "also": [
+    "art"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "AZ Big Media",
+     "url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "144-ft mural on Central Ave, completed fall 2019."
+  },
+  {
+   "name": "Jane Goat desert mural (Hyatt Regency Phoenix)",
+   "category": "vista",
+   "also": [
+    "art"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "AZ Big Media",
+     "url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Attribution came via a PNT guide referenced in the mural search; confirm placement.",
+   "notes": ""
+  },
+  {
+   "name": "Eden rooftop (Kimpton Hotel Palomar)",
+   "category": "vista",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Rooftop bar & pool overlooking the Warehouse District; Palomar is at 2 E Jefferson St."
+  },
+  {
+   "name": "Footprint Center",
+   "category": "sports",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/events/sports-events/phoenix-suns-schedule/phoenix-suns-game-day-guide/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Only the Visit Phoenix Suns Game Day Guide page title was seen; venue facts not extracted.",
+   "notes": "Suns/Mercury arena; included per brief zone definition."
+  },
+  {
+   "name": "Trulieve – Roosevelt Row",
+   "category": "dispensary",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Leafly",
+     "url": "https://www.leafly.com/dispensary-info/turlieve-roosevelt-row"
+    }
+   ],
+   "chain": true,
+   "chain_note": "National MSO; the dispensary category is chain-dominated — nearest rec store to Roosevelt Row.",
+   "borderline_note": "At Roosevelt & 7th St — eastern zone edge. Mixed reviews.",
+   "notes": "Listed hours 8am–10pm."
+  },
+  {
+   "name": "Nirvana Cannabis – Downtown Phoenix",
+   "category": "dispensary",
+   "also": [],
+   "zone": "Downtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Leafly",
+     "url": "https://www.leafly.com/dispensary-info/nirvana-center-downtown-phoenix"
+    }
+   ],
+   "chain": true,
+   "chain_note": "Multi-location AZ/regional brand; 4.7 on Leafly.",
+   "borderline_note": "A Leafly user review says the store is 'going away soon' — unconfirmed.",
+   "notes": ""
+  },
+  {
+   "name": "Durant's",
+   "category": "food",
+   "also": [
+    "nightlife",
+    "happyhour"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "2611 N Central Ave",
+   "website": "https://durantsaz.com",
+   "cuisine": "Steakhouse",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2025/12/10/durants-phoenix-renovated-reopening-new-owners"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2025/12/10/durants-set-to-reopen-refreshed-and-renewed-after-10-month-restoration/"
+    },
+    {
+     "curator": "KTAR",
+     "url": "https://ktar.com/arizona-restaurant-news/durants-steakhouse-open"
+    },
+    {
+     "curator": "Arizona Foothills Magazine",
+     "url": "https://www.arizonafoothillsmagazine.com/taste/?p=30328"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Since 1950; reopened Dec 17, 2025 after 10-month restoration under Mastro family; vintage room preserved. Film/TV-worthy mid-century interior."
+  },
+  {
+   "name": "Kobalt",
+   "category": "nightlife",
+   "also": [
+    "comedy",
+    "music"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "3110 N Central Ave (Park Central)",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "karaoke",
+    "drag",
+    "LGBTQ+"
+   ],
+   "best_nights": "Wednesday comedy night; karaoke/drag; later Fri/Sat",
+   "cited_by": [
+    {
+     "curator": "Out x Out",
+     "url": "https://outxout.com/venue/kobaltphoenix"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/location/kobalt-6480764"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Midtown gay lounge off the light rail at Park Central; big patio; PNT Best Gay Bar 2025 result surfaced."
+  },
+  {
+   "name": "Cowboy Seafood",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "3112 N Central Ave (Park Central)",
+   "website": "",
+   "cuisine": "Southern BBQ + coastal seafood",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2026/10/14/cowboy-seafood-midtown-phoenix-park-central-review"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Chef Chris Collins / Common Ground Culinary; opened Oct 2026; tempura green beans, bacon-cheddar biscuits. PHOENIX mag snippet also names 'Angie's The New Fast Food' at the same address — naming conflict, confirm."
+  },
+  {
+   "name": "The Green Woodpecker",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "3110 N Central Ave (Park Central)",
+   "website": "",
+   "cuisine": "Tacos al pastor (limited menu)",
+   "genres": [
+    "beer bar"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "2023 source; status unverified.",
+   "notes": "Pool brothers' beer bar."
+  },
+  {
+   "name": "King Salmon",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "2825 N Central Ave",
+   "website": "",
+   "cuisine": "Japanese izakaya / sushi",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "2023 source; status unverified.",
+   "notes": ""
+  },
+  {
+   "name": "Chick-a-Dee",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "49 W Thomas Rd",
+   "website": "",
+   "cuisine": "Thai (chicken rice)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "2023 source; status unverified.",
+   "notes": ""
+  },
+  {
+   "name": "Hope's Brunch House",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "2508 N Central Ave",
+   "website": "",
+   "cuisine": "Brunch / American-Mexican (breakfast enchiladas)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2025/04/01/hopes-brunch-house-restaurant-phoenix"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": ""
+  },
+  {
+   "name": "Señor Taco Express",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican taco shop (quesabirria)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2024/06/18/senor-taco-opens-central-phoenix-quesabirria"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Central Ave a few blocks south of Osborn, in a former Jack in the Box (address not shown)."
+  },
+  {
+   "name": "Vayal's Indian Kitchen",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "507 W Thomas Rd",
+   "website": "",
+   "cuisine": "Indian",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Axios Phoenix",
+     "url": "https://www.axios.com/local/phoenix/2024/03/12/vayals-indian-kitchen-review"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": ""
+  },
+  {
+   "name": "Ocotillo",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "American / Southwestern",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/reviews/ocotillo"
+    },
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Big patio for groups; smoked beets, mesquite chicken, wood-fired beef ribs. Address not shown."
+  },
+  {
+   "name": "Tacos Huicho",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican (al pastor)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "PHOENIX mag 'Midtown taqueria'; address not shown."
+  },
+  {
+   "name": "Press Coffee Roasters (Central)",
+   "category": "coffee",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "1616 N Central Ave #102",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Arizona mini-chain roaster; just north of McDowell (zone's south edge)."
+  },
+  {
+   "name": "Berdena's at the Fred",
+   "category": "coffee",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Atly",
+     "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Twin Peaks-themed; dog-friendly patio."
+  },
+  {
+   "name": "Case Study Coffee Lounge",
+   "category": "coffee",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Atly",
+     "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Espresso/cappuccino; cozy interior, scenic patio."
+  },
+  {
+   "name": "Window Coffee Bar",
+   "category": "coffee",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Atly",
+     "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee-date-spots"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Prize wheel spin at checkout."
+  },
+  {
+   "name": "5th Avenue Cafe",
+   "category": "coffee",
+   "also": [
+    "food"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "breakfast cafe",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Atly",
+     "url": "https://www.atly.com/united-states/arizona/phoenix/midtown/best-coffee"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Atly's 'Midtown' bounds are loose — confirm location inside box.",
+   "notes": "Lines on weekends; arrive before 9am."
+  },
+  {
+   "name": "The Wild Thaiger",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Thai",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Midtown Neighborhood Association",
+     "url": "https://www.idealist.org/en/nonprofit/13c29618f63f4db49e5b53963464961f-midtown-neighborhood-association-phoenix"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "MNA held a 2024 community meeting here; address not shown."
+  },
+  {
+   "name": "Curaleaf – Midtown",
+   "category": "dispensary",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Leafly",
+     "url": "https://leafly.com/dispensary-info/midtown-roots-d5f2"
+    }
+   ],
+   "chain": true,
+   "chain_note": "National MSO; ~2,900 reviews averaging 4.6, 14 stations — the high-volume Midtown option.",
+   "borderline_note": "",
+   "notes": ""
+  },
+  {
+   "name": "Story Cannabis – Midtown Phoenix",
+   "category": "dispensary",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Leafly",
+     "url": "https://www.leafly.com/dispensary-info/story-midtown-phoenix/reviews"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Leafly 4.7; staff praised. Story operates multiple AZ stores — chain status unconfirmed."
+  },
+  {
+   "name": "Phoenix Art Museum",
+   "category": "art",
+   "also": [
+    "community"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Search snippet named it the departure point for free First Friday shuttles; no direct museum listing was retrieved.",
+   "notes": "Central Ave & McDowell."
+  },
+  {
+   "name": "Tacos Chiwas",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "1028 E Indian School Rd",
+   "website": "",
+   "cuisine": "Mexican (Chihuahuan tacos)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The Infatuation Phoenix",
+     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "East of 7th St on Indian School — outside the box edge.",
+   "notes": "Lengua, tripe; local mini-chain (original location)."
+  },
+  {
+   "name": "The Torch Theatre",
+   "category": "comedy",
+   "also": [
+    "workshop"
+   ],
+   "zone": "Midtown Phoenix",
+   "address": "4721 N Central Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "North of Indian School Rd — outside Midtown box.",
+   "notes": "Arizona's first long-form improv theater; classes in six levels; $10 shows."
+  },
+  {
+   "name": "Lux Central",
+   "category": "coffee",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "4400 N Central Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "North of Indian School — just outside box.",
+   "notes": "People-watching institution; almost always a line."
+  },
+  {
+   "name": "The Coronado",
+   "category": "food",
+   "also": [],
+   "zone": "Midtown Phoenix",
+   "address": "",
+   "website": "",
+   "cuisine": "Plant-based",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/10/31/where-to-eat-in-central-downtown-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Coronado neighbourhood, east of 7th St.",
+   "notes": ""
+  },
+  {
+   "name": "The Duce",
+   "category": "nightlife",
+   "also": [
+    "food",
+    "fitness",
+    "sports"
+   ],
+   "zone": "Warehouse District",
+   "address": "525 S Central Ave",
+   "website": "",
+   "cuisine": "American (weekend brunch)",
+   "genres": [
+    "bar",
+    "DJ/events"
+   ],
+   "best_nights": "Weekend brunch 11am–3pm",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
+    },
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/the-warehouse-district/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Prohibition-era produce warehouse: bar, boxing ring, ping-pong, shuffleboard, foosball, clothing store, dance classes. Strong film/TV location."
+  },
+  {
+   "name": "Last Exit Live",
+   "category": "music",
+   "also": [],
+   "zone": "Warehouse District",
+   "address": "717 S Central Ave",
+   "website": "https://lastexitlive.com",
+   "cuisine": "",
+   "genres": [
+    "indie",
+    "local",
+    "rock"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+    },
+    {
+     "curator": "Songkick Phoenix",
+     "url": "https://www.songkick.com/venues/2156054-last-exit-live"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "250-cap, mostly 21+; 2026 bookings through Nov (Jerry's Middle Finger Nov 13)."
+  },
+  {
+   "name": "The Pressroom",
+   "category": "music",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Warehouse District",
+   "address": "441 W Madison St",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "hip hop",
+    "indie",
+    "EDM/festival"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/stories/post/phoenix-live-music-venues/"
+    },
+    {
+     "curator": "Songkick Phoenix",
+     "url": "https://developer.songkick.com/venues/1021161-pressroom"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Former printing operation (ex-Madison Event Center), ~14,000 sq ft brick-and-beam; multi-act festivals and specialty nights."
+  },
+  {
+   "name": "The Larry",
+   "category": "food",
+   "also": [
+    "nightlife",
+    "happyhour"
+   ],
+   "zone": "Warehouse District",
+   "address": "515 E Grant St",
+   "website": "",
+   "cuisine": "Comfort food / Korean fried chicken",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
+    },
+    {
+     "curator": "Toast (ordering page)",
+     "url": "https://www.toasttab.com/local/order/the-larry-515-e-grant-st-100/r-2cc9b61a-3626-49c8-8a6b-d1631718a286"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Current status unverified (sister Kaizen closed 2024).",
+   "notes": "1920s Lawrence Building warehouse."
+  },
+  {
+   "name": "Otra Pizzeria",
+   "category": "food",
+   "also": [],
+   "zone": "Warehouse District",
+   "address": "421 S Third St",
+   "website": "",
+   "cuisine": "Pizza (Neapolitan & Roman-style)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
+    },
+    {
+     "curator": "What Now Phoenix",
+     "url": "https://whatnow.com/?p=384821"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-bar-and-pizzeria-coming-to-warehouse-district-40653374/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Chef Cesar Velasco; historic 1928 Gerardo's Building (ex-Chinatown market). PHOENIX mag Oct 2026 roundup lists a new pizzeria at this address."
+  },
+  {
+   "name": "Better Days",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Warehouse District",
+   "address": "421 S Third St (upstairs)",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "neighborhood bar",
+    "music"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "What Now Phoenix",
+     "url": "https://whatnow.com/?p=384821"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-bar-and-pizzeria-coming-to-warehouse-district-40653374/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Opening confirmed only indirectly via the Oct 2026 pizzeria listing.",
+   "notes": "From The Churchill's Kell Duncan; pool table, darts; late-night Roman slices ~10pm–midnight."
+  },
+  {
+   "name": "Bentley Projects / Bentley Gallery & Warehouse215",
+   "category": "art",
+   "also": [
+    "community"
+   ],
+   "zone": "Warehouse District",
+   "address": "215 E Grant St",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
+    },
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/location/warehouse-215-bentley-projects-8289221"
+    },
+    {
+     "curator": "Downtown Phoenix Inc. (cited only; mined by other agent)",
+     "url": "https://dtphx.org/go/warehouse-215"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "1918 commercial laundry; gallery since 2004 that put the district on the art map; Warehouse215 event space."
+  },
+  {
+   "name": "ASU Step Gallery (Grant Street Studios)",
+   "category": "art",
+   "also": [],
+   "zone": "Warehouse District",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times (cited only; mined by other agent)",
+     "url": "https://www.phoenixnewtimes.com/arts-culture/adapt-gallery-bentley-phoenix-warehouse-district-9701848/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Moved to Grant Street Studios in 2014 per older source; current status unverified.",
+   "notes": ""
+  },
+  {
+   "name": "ZeeZ Grill",
+   "category": "food",
+   "also": [],
+   "zone": "Warehouse District",
+   "address": "209 S Second Ave",
+   "website": "",
+   "cuisine": "Mediterranean / breakfast (omelets, chicken shawarma)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": ""
+  },
+  {
+   "name": "Little Rituals",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Warehouse District",
+   "address": "132 S Central Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "craft cocktails"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/"
+    },
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Just south of Jefferson — technically Warehouse box but reads as downtown core.",
+   "notes": "Theatrical cocktails inside the Courtyard by Marriott; PHOENIX mag 2026 'Classics'."
+  },
+  {
+   "name": "PHX Beer Co.",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Warehouse District",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "brewery"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "PHOENIX magazine",
+     "url": "https://www.phoenixmag.com/?p=88976"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Source (2019) calls it a renovated warehouse on Washington St — may sit north of Jefferson; status unverified.",
+   "notes": ""
+  },
+  {
+   "name": "Tee Pee Tap Room",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Warehouse District",
+   "address": "602 E Lincoln St",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "taproom"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Yellow Pages (directory, not a curator)",
+     "url": "https://www.yellowpages.com/warehouse-district-phoenix-az/restaurants"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Only a directory listing seen; needs curator confirmation.",
+   "notes": ""
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Bar Smith",
+   "zone": "Downtown Phoenix",
+   "why": "Closed early 2026 (with Monarch Theatre) per PNT Feb 26–Mar 4 2026 issue; East Coast Traveller cites landlord/lease issues. Was the downtown house/techno hub (Scarlet Lounge, Techno Snobs).",
+   "url": "https://voice-media-group.dcatalog.com/v/PNT-02262026?page=22"
+  },
+  {
+   "name": "Monarch Theatre",
+   "zone": "Downtown Phoenix",
+   "why": "Closed early 2026 (122 E Washington St); Discotech listings are stale.",
+   "url": "https://voice-media-group.dcatalog.com/v/PNT-02262026?page=22"
+  },
+  {
+   "name": "Kaizen PHX",
+   "zone": "Warehouse District",
+   "why": "Closed May/June 2024 at 515 E Grant St.",
+   "url": "https://mouthbysouthwest.com/2024/06/04/sushi-eatery-kaizen-closes-in-downtown-phoenix"
+  }
+ ],
+ "blocked_sources": [
+  {
+   "url": "https://www.theinfatuation.com/phoenix/guides/phoenix-best-restaurants",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.theinfatuation.com (host outside session network allowlist)"
+  },
+  {
+   "url": "https://www.aol.com/news/best-downtown-phoenix-restaurants-classic-120125701.html",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.aol.com"
+  },
+  {
+   "url": "https://www.phoenixmag.com/tag/city-guide/page/2/",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.phoenixmag.com"
+  },
+  {
+   "url": "https://www.azcentral.com",
+   "error": "WebSearch allowed_domains: API Error 400 'domains not accessible to our user agent: azcentral.com'"
+  },
+  {
+   "url": "mouthbysouthwest.com / whatnow.com / bizjournals.com / kjzz.org targeted searches",
+   "error": "WebSearch budget exhausted (200 calls per turn shared across agents) — Phoenix Business Journal, Reddit r/phoenix, Instagram/TikTok accounts, Phoenix Center for the Arts, Heard Museum, Phoenix Theatre Company, record shops not researched"
+  },
+  {
+   "url": "reddit.com/r/phoenix",
+   "error": "No r/phoenix threads returned by search before budget ran out"
+  }
+ ]
+}

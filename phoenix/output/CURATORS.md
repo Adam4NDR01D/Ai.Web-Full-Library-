@@ -1,6 +1,6 @@
 # Phoenix curators — per zone
 
-Built 2026-11-28 from Claude research. 78 curators. This is the scrape list (`data/curators.json`): `mine-curators.js` on GroundControl fetches every `html` / `rss` / `calendar-html` source; `instagram-manual` and `newsletter` entries are follow-by-hand.
+Built 2026-11-28 from Claude research. 90 curators. This is the scrape list (`data/curators.json`): `mine-curators.js` on GroundControl fetches every `html` / `rss` / `calendar-html` source; `instagram-manual` and `newsletter` entries are follow-by-hand.
 
 ## Downtown Phoenix (38)
 
@@ -180,4 +180,42 @@ Built 2026-11-28 from Claude research. 78 curators. This is the scrape list (`da
 | **Ticketmaster Blog venue guides** | other | https://blog.ticketmaster.com | Before and after State Farm Stadium / Desert Diamond Arena (distances, nearby bars) | html | [1](https://blog.ticketmaster.com/things-to-do-near-state-farm-stadium/) · [2](https://blog.ticketmaster.com/venue-faq-desert-diamond-arena-glendale-az/) |
 | **Visit Phoenix: Arizona Cardinals Game Day Guide** | other | https://visitphoenix.com/events/sports-events/arizona-cardinals-schedule/arizona-cardinals-game-day-guide/ | Game-day eat and drink picks (First Watch, Bar Louie, Yard House, Flanker) and tailgating rules | html | [1](https://visitphoenix.com/events/sports-events/arizona-cardinals-schedule/arizona-cardinals-game-day-guide/) |
 | **Westgate Entertainment District (official site)** | bid | https://westgateaz.com | Tenant directory (~40 dining tenants), dining and happy-hour specials, events (Lunch + Listen, Artisan Alley, Touchdown Tailgate), fountain  | calendar-html | [1](https://westgateaz.com/food-fun/dining-directory/) · [2](https://westgateaz.com/dine/happy-hour-specials) · [3](https://westgateaz.com/venue/waterdance-plaza/) · [4](https://westgateaz.com/tenant/thirsty-lion/) |
+
+## Uptown / Melrose (3)
+
+| curator | type | handle / site | covers | ingest | source links |
+|---|---|---|---|---|---|
+| **City of Phoenix — Eat Local map: Roosevelt Row / Grand Ave / Melrose** | other | phoenix.gov | City's local-restaurant map for the three districts | html | [1](https://www.phoenix.gov/administration/departments/oep/oep-programs/food/eat-local-restaurant-maps/roosevelt-row-grand-avenue-melrose.html) |
+| **Phoenix New Times — Melrose District dining guide** | publication | phoenixnewtimes.com | All-day Melrose Curve dining guide (Lauren Cusimano), coffee to sports bars; date not shown | html | [1](https://www.phoenixnewtimes.com/food-drink/melrose-district-phoenix-restaurants-and-bars-11315362/) · [2](https://www.phoenixnewtimes.com/slideshow/visual-aid-best-restaurants-in-the-melrose-district-11315302) |
+| **Visit Phoenix — Melrose District** | publication | visitphoenix.com | 7th Ave Indian School–Camelback: antiques, dining, LGBTQ+ bars (Boycott) | html | [1](https://www.visitphoenix.com/greater-phoenix/phoenix/phoenix-neighborhoods/phoenixs-melrose-district/) · [2](https://www.visitphoenix.com/lgbtq/melrose-district) |
+
+## Grand Ave / Roosevelt (4)
+
+| curator | type | handle / site | covers | ingest | source links |
+|---|---|---|---|---|---|
+| **City of Phoenix — Eat Local map: Roosevelt Row / Grand Ave / Melrose** | other | phoenix.gov | City's local-restaurant map for the three districts | html | [1](https://www.phoenix.gov/administration/departments/oep/oep-programs/food/eat-local-restaurant-maps/roosevelt-row-grand-avenue-melrose.html) |
+| **Downtown Phoenix Inc. — Grand Avenue** | bid | dtphx.org | Grand Avenue neighbourhood directory | html | [1](https://dtphx.org/neighborhood/grand-avenue) |
+| **PHOENIX magazine — Grand Avenue mural guide** | publication | phoenixmag.com | Grand Ave murals (vista/photo ops) | html | [1](https://www.phoenixmag.com/?p=99648) |
+| **Visit Phoenix — Historic Grand Avenue** | publication | visitphoenix.com | Grand Ave bars (Bikini Lounge, Grand Avenue Brewing, Gracie's Tax Bar), galleries | html | [1](https://www.visitphoenix.com/greater-phoenix/phoenix/downtown-phoenix/grand-avenue/) · [2](https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/) |
+
+## Arcadia / Biltmore (2)
+
+| curator | type | handle / site | covers | ingest | source links |
+|---|---|---|---|---|---|
+| **Phoenix New Times — 5 Best Restaurants in Arcadia** | publication | phoenixnewtimes.com | Arcadia restaurant picks (incl. Nook Kitchen); date not shown | html | [1](https://www.phoenixnewtimes.com/restaurants/5-best-restaurants-in-arcadia-right-now-7286337) · [2](https://www.phoenixnewtimes.com/?p=40503109) |
+| **Visit Phoenix — Arcadia neighborhood guide** | publication | visitphoenix.com | Postino Arcadia, Century Grand, The Vig, Vecina, Chelsea's Kitchen | html | [1](https://www.visitphoenix.com/stories/post/guide-to-phoenix-arcadia-neighborhood) |
+
+## Downtown Mesa (1)
+
+| curator | type | handle / site | covers | ingest | source links |
+|---|---|---|---|---|---|
+| **Phoenix New Times — Downtown Mesa guides** | publication | phoenixnewtimes.com | All-day dining, best restaurants, new openings on Main St | html | [1](https://www.phoenixnewtimes.com/food-drink/dining-guide-all-day-downtown-mesa-11242114/) · [2](https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-mesa-arizona-20552281/) · [3](https://www.phoenixnewtimes.com/food-drink/these-new-restaurants-and-bars-are-opening-in-downtown-mesa-16466576/) |
+
+## Downtown Chandler (3)
+
+| curator | type | handle / site | covers | ingest | source links |
+|---|---|---|---|---|---|
+| **City of Chandler — Downtown new developments** | other | chandleraz.gov | Official list of new/opening downtown bars and restaurants | html | [1](https://chandleraz.gov/explore/downtown-chandler/new-developments) |
+| **Phoenix New Times — Downtown Chandler guides** | publication | phoenixnewtimes.com | Downtown Chandler dining guide + best bars | html | [1](https://www.phoenixnewtimes.com/restaurants/dining-guide-best-restaurants-and-bars-in-downtown-chandler-11321837) · [2](https://www.phoenixnewtimes.com/food-drink/best-bars-in-chandler-arizona-19649695/) |
+| **Visit Chandler** | publication | visitchandler.com | Downtown restaurant directory (4 dozen+ locally-owned) + nightlife guide | html | [1](https://www.visitchandler.com/restaurants/downtown/) · [2](https://www.visitchandler.com/blog/post/chandler-az-nightlife/) |
 

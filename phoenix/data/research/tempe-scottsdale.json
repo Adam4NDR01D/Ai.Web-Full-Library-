@@ -1,0 +1,2955 @@
+{
+ "agent": "tempe-scottsdale",
+ "generated": "2026-11-27",
+ "curators": [
+  {
+   "name": "Downtown Tempe Authority (downtowntempe.com)",
+   "type": "bid",
+   "zones": [
+    "Downtown Tempe (ASU)"
+   ],
+   "handle_or_url": "https://www.downtowntempe.com",
+   "source_links": [
+    "https://www.downtowntempe.com/explore/culture-and-entertainment",
+    "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music",
+    "https://downtowntempe.com/go/rodeo-ranch",
+    "https://www.downtowntempe.com/do/skiitour-at-shady-park-tempe"
+   ],
+   "coverage": "Official district directory (/go/ venue pages tagged Nightlife, Live Music, Sports Bars, Dining), event pages (/do/), Tempe After Dark guides, Meet Me on Mill.",
+   "ingest": "calendar-html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Also mirrored at citylight.downtowntempe.com. WebFetch blocked (ENOTFOUND) in this session - structure inferred from search results."
+  },
+  {
+   "name": "Tempe Tourism",
+   "type": "publication",
+   "zones": [
+    "Downtown Tempe (ASU)"
+   ],
+   "handle_or_url": "https://www.tempetourism.com/blog/",
+   "source_links": [
+    "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/",
+    "https://tempetourism.com/blog/fun-tempe-bars/",
+    "https://tempetourism.com/things-to-do/live-music",
+    "https://www.tempetourism.com/events/category/live-music-concerts"
+   ],
+   "coverage": "Blog roundups (bars, patios, sports bars, breweries, performing arts, hikes) plus live-music event calendar.",
+   "ingest": "rss",
+   "paywall": false,
+   "active": "yes",
+   "notes": "WordPress (?p= IDs) so /blog/feed likely exists - unverified. Some older posts carry COVID-era notes."
+  },
+  {
+   "name": "The State Press (ASU)",
+   "type": "publication",
+   "zones": [
+    "Downtown Tempe (ASU)"
+   ],
+   "handle_or_url": "https://www.statepress.com",
+   "source_links": [
+    "https://www.statepress.com/article/2014/04/yucca-tap-room",
+    "https://statepress.com/article/2015/09/guide-to-phoenix-and-tempe-local-music-venues-crescent-marquee-rebel-lounge-nile-theater-yucca-tap-room",
+    "https://www.statepress.com/article/2018/04/spmagazine-best-of-asu-2018"
+   ],
+   "coverage": "Student paper: venue guides, Best of ASU (coffee, brunch, bars), music scene, comedy.",
+   "ingest": "rss",
+   "paywall": false,
+   "active": "unclear",
+   "notes": "Only 2013-2018 articles surfaced; no current food/music writer bylines found - check recent SP Magazine issues."
+  },
+  {
+   "name": "Arizona Republic / azcentral",
+   "type": "publication",
+   "zones": [
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://www.azcentral.com",
+   "source_links": [
+    "https://www.aol.com/news/went-every-single-bar-mill-130021199.html",
+    "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html"
+   ],
+   "coverage": "'We went to every single bar on Mill Avenue' guide; 'Where to eat in Old Town Scottsdale' guide; Old Town 'tasteful era' policy coverage.",
+   "ingest": "html",
+   "paywall": true,
+   "active": "yes",
+   "notes": "Seen only via Yahoo/AOL syndication; writer bylines not visible in snippets. news.yahoo.com fetch blocked."
+  },
+  {
+   "name": "Phoenix New Times (cite-only; mined by another agent)",
+   "type": "publication",
+   "zones": [
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://www.phoenixnewtimes.com",
+   "source_links": [
+    "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096",
+    "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/",
+    "https://www.phoenixnewtimes.com/music/heres-when-tempes-darkstar-theater-is-closing-40638361/"
+   ],
+   "coverage": "Closure reporting (Shady Park, Darkstar, Low Key), Tempe dining guides, Scottsdale bar lists, jazz field guide.",
+   "ingest": "rss",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Used only for confirmation/closures; Top 50 / Best of Phoenix 2026 not re-mined."
+  },
+  {
+   "name": "Experience Scottsdale",
+   "type": "publication",
+   "zones": [
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://www.experiencescottsdale.com/stories/",
+   "source_links": [
+    "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+    "https://www.experiencescottsdale.com/stories/post/lets-go-divey/",
+    "https://www.experiencescottsdale.com/stories/post/top-country-bars-in-scottsdale/amp",
+    "https://www.experiencescottsdale.com/stories/post/scottsdales-coffee-culture",
+    "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+   ],
+   "coverage": "CVB stories: Old Town nightlife, dive bars, country bars, cocktails, coffee, woman-owned and locally owned restaurants, ArtWalk; listings and events.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Tourism board - skew toward touristy picks, but the dive-bar and locally-owned pieces are useful. Fetch blocked (ENOTFOUND)."
+  },
+  {
+   "name": "Scottsdale Arts",
+   "type": "venue-calendar",
+   "zones": [
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://scottsdalearts.org",
+   "source_links": [
+    "https://scottsdalearts.org/explore-scottsdale-arts/smoca/",
+    "https://scottsdalearts.org/our-story/news-press/posts/2026-nr-christina-brungardt/"
+   ],
+   "coverage": "SMoCA, Scottsdale Center for the Performing Arts, Civic Center LIVE, Canal Convergence, Scottsdale Public Art; news releases.",
+   "ingest": "calendar-html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "2026 press releases live."
+  },
+  {
+   "name": "Scottsdale Gallery Association / Scottsdale ArtWalk",
+   "type": "bid",
+   "zones": [
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "Thursday ArtWalk, Main St & Marshall Way",
+   "source_links": [
+    "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/",
+    "https://visitarizona.com/events/scottsdale-gallery-association-celebrates-50-year-anniversary-on-april-3"
+   ],
+   "coverage": "Weekly Thursday 7-9 pm ArtWalk and Gold Palette themed ArtWalks across 30+ galleries.",
+   "ingest": "calendar-html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Own site URL not seen in results."
+  },
+  {
+   "name": "Axios Scottsdale",
+   "type": "newsletter",
+   "zones": [
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://www.axios.com/newsletters/axios-scottsdale",
+   "source_links": [
+    "https://www.axios.com/newsletters/axios-scottsdale",
+    "https://www.axios.com/local/scottsdale/food-and-drink",
+    "https://www.axios.com/local/scottsdale/2026/08/19/old-town-scottsdale-best-taco-deal",
+    "https://www.axios.com/local/scottsdale/2026/11/17/scottsdale-artwalk-funding-old-town-galleries"
+   ],
+   "coverage": "Daily Scottsdale newsletter: Old Town safety/policy, food reviews (e.g., Old Town $3 tacos), ArtWalk funding.",
+   "ingest": "newsletter",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Strong 2026 activity."
+  },
+  {
+   "name": "Phoenix Magazine",
+   "type": "publication",
+   "zones": [
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://www.phoenixmag.com",
+   "source_links": [
+    "https://www.phoenixmag.com/?p=148280",
+    "https://www.phoenixmag.com/?p=155411",
+    "https://www.phoenixmag.com/?p=146306"
+   ],
+   "coverage": "Monthly Restaurant Openings & Closings (2025-2026), Best of the Valley 2025, Scottsdale 'Where should I eat?' lists.",
+   "ingest": "rss",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Openings/closings column is the best closure feed for Old Town."
+  },
+  {
+   "name": "The Infatuation (Phoenix/Scottsdale)",
+   "type": "publication",
+   "zones": [
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://theinfatuation.com/scottsdale/guides",
+   "source_links": [
+    "https://theinfatuation.com/scottsdale/guides/best-restaurants-scottsdale",
+    "https://www.theinfatuation.com/phoenix/neighborhoods/old-town-scottsdale"
+   ],
+   "coverage": "Best restaurants in Scottsdale guide (Citizen Public House, Los Olivos, AZ88 in Old Town); Old Town neighborhood page.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Fetch blocked (ENOTFOUND); full list not read."
+  },
+  {
+   "name": "Relentless Beats",
+   "type": "venue-calendar",
+   "zones": [
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://relentlessbeats.com",
+   "source_links": [
+    "https://relentlessbeats.com/events/jason-ross-sunbar-090526/"
+   ],
+   "coverage": "Electronic promoter booking Sunbar (and formerly Shady Park/Darkstar).",
+   "ingest": "calendar-html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Best feed for house/techno nights in Tempe."
+  },
+  {
+   "name": "Discotech",
+   "type": "other",
+   "zones": [
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://app.discotech.me/phoenix-scottsdale",
+   "source_links": [
+    "https://app.discotech.me/articles/best-nightclubs-in-old-town-scottsdale--phoenix-scottsdale",
+    "https://app.discotech.me/articles/best-edm-nightclubs-in-old-town-scottsdale--phoenix-scottsdale"
+   ],
+   "coverage": "Old Town club listings, guest lists, EDM club rankings.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "yes",
+   "notes": "Club-industry/booking app - commercial, use for genre/nights only."
+  },
+  {
+   "name": "Scottsdale Nights",
+   "type": "other",
+   "zones": [
+    "Old Town Scottsdale",
+    "Downtown Tempe (ASU)"
+   ],
+   "handle_or_url": "https://scottsdalenights.com",
+   "source_links": [
+    "https://scottsdalenights.com/almost-famous",
+    "https://scottsdalenights.com/riothouse",
+    "https://scottsdalenights.com/tempe-improv"
+   ],
+   "coverage": "Venue pages for Old Town clubs plus some Tempe venues.",
+   "ingest": "html",
+   "paywall": false,
+   "active": "unclear",
+   "notes": ""
+  },
+  {
+   "name": "AZ Foodie (Diana Brandt)",
+   "type": "instagram",
+   "zones": [
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "@azfoodie",
+   "source_links": [
+    "https://netinfluencer.com/top-food-influencers-in-phoenix/",
+    "https://www.statepress.com/article/2016/03/az-foodie-restautant-recommendation-tempe-phoenix-affordable"
+   ],
+   "coverage": "Valley-wide food recs incl. Tempe and Scottsdale; TikTok @azfoodie; podcast.",
+   "ingest": "instagram-manual",
+   "paywall": false,
+   "active": "unclear",
+   "notes": "Follower counts from older listings. No Old Town-nightlife-specific or Tempe-bar-specific IG/TikTok account surfaced."
+  },
+  {
+   "name": "Mouth by Southwest (MXSW)",
+   "type": "writer",
+   "zones": [
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://mouthbysouthwest.com",
+   "source_links": [
+    "https://mouthbysouthwest.com/2025/12/29/top-10-new-restaurants-of-2025-in-the-phoenix-metro-area/"
+   ],
+   "coverage": "Valley restaurant openings blog; annual top new restaurants.",
+   "ingest": "rss",
+   "paywall": false,
+   "active": "yes",
+   "notes": "WordPress-style dated URLs."
+  },
+  {
+   "name": "KJZZ (incl. Robrt Pela on The Show)",
+   "type": "publication",
+   "zones": [
+    "Downtown Tempe (ASU)"
+   ],
+   "handle_or_url": "https://kjzz.org",
+   "source_links": [
+    "https://kjzz.org/the-show/2026-09-18/fans-want-tempe-valley-art-theater-reopened-robrt-pela-says-it-might-even-thrive",
+    "https://kjzz.org/content/1713977/tempes-shady-park-music-venue-mirabella-asu-battle-over-noise-complaints"
+   ],
+   "coverage": "Public radio culture coverage: Valley Art Theatre campaign, Shady Park noise fight.",
+   "ingest": "rss",
+   "paywall": false,
+   "active": "yes",
+   "notes": ""
+  },
+  {
+   "name": "Edible Phoenix",
+   "type": "publication",
+   "zones": [
+    "Downtown Tempe (ASU)",
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://ediblephoenix.ediblecommunities.com",
+   "source_links": [
+    "https://ediblephoenix.ediblecommunities.com/guide/old-town-scottsdale-farmers-market",
+    "https://ediblephoenix.ediblecommunities.com/guide/cartel-coffee"
+   ],
+   "coverage": "Local food guide entries (markets, roasters).",
+   "ingest": "html",
+   "paywall": false,
+   "active": "unclear",
+   "notes": ""
+  },
+  {
+   "name": "Scottsdale Progress (Times Media)",
+   "type": "publication",
+   "zones": [
+    "Old Town Scottsdale"
+   ],
+   "handle_or_url": "https://issuu.com/timespub",
+   "source_links": [
+    "https://issuu.com/timespub/docs/sp_091122/s/16803239"
+   ],
+   "coverage": "Community weekly; 2022 Old Town restaurant feature (Collins Bros. Chophouse, Grindhouse Espresso).",
+   "ingest": "html",
+   "paywall": false,
+   "active": "unclear",
+   "notes": "No 2026 food column surfaced."
+  }
+ ],
+ "candidates": [
+  {
+   "name": "Yucca Tap Room",
+   "category": "music",
+   "also": [
+    "nightlife",
+    "openmic"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "29 W. Southern Ave., Tempe, AZ 85282",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "punk",
+    "metal",
+    "indie",
+    "rock"
+   ],
+   "best_nights": "Monday open mic (Tempe Tourism); free local/touring shows most nights",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/"
+    },
+    {
+     "curator": "The State Press",
+     "url": "https://www.statepress.com/article/2014/04/yucca-tap-room"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2024/nightlife/best-place-to-see-a-punk-show-20218135"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "29 W. Southern Ave. is south of Apache Blvd, outside the zone box; included as the essential Tempe music room.",
+   "notes": "Live music since the early 1970s; New Times Best Place to See a Punk Show 2022-2025; Electric Bat Arcade next door; many shows free/21+."
+  },
+  {
+   "name": "Marquee Theatre",
+   "category": "music",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "730 N. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "rock",
+    "hip hop",
+    "indie"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/tempe-nightlife-is-full-of-music-and-laughs/"
+    },
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/explore/culture-and-entertainment"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40409035"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Standing-room ~1,000-cap touring venue, 150+ acts/yr. Some Tempe Tourism listing pages show other addresses (layout mismatch) - 730 N. Mill per most sources."
+  },
+  {
+   "name": "Sunbar Tempe",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "house",
+    "techno",
+    "EDM",
+    "live bands"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/music/sunbar-music-venue-bar-opening-downtown-tempe-11354238/"
+    },
+    {
+     "curator": "Relentless Beats",
+     "url": "https://relentlessbeats.com/events/jason-ross-sunbar-090526/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Outdoor bar/eatery with hidden indoor music room; DJ bookings via Relentless Beats into fall 2026 (Jason Ross 9/5/2026, techno night 10/23/2026). Same owner (Scott Price) as the now-closed Shady Park and Darkstar - status after Oct 2026 unconfirmed; address not seen."
+  },
+  {
+   "name": "Rodeo Ranch",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "501 S Mill Ave, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ",
+    "country-themed party"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://downtowntempe.com/go/rodeo-ranch"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "21+ Mill Ave party bar with mechanical bull and bottle service - student/bro crowd, not a local-cherished pick.",
+   "notes": "Live DJs, light show, dancing."
+  },
+  {
+   "name": "Varsity Tavern",
+   "category": "sports",
+   "also": [
+    "nightlife",
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://downtowntempe.com/go/varsity-tavern"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Sports bar by day, party/nightclub crowd at night - ASU game-day utility pick rather than a gem.",
+   "notes": "Lounge + nightclub + open-air space over Mill Ave; happy hour."
+  },
+  {
+   "name": "Mill Cue Club",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "607 S. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Pool hall open 25+ years; signature Long Island iced tea / giant blue cocktails. Mill Ave survivor."
+  },
+  {
+   "name": "Zuma",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ",
+    "dance"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Mill Ave dance club with live DJ at night - student club scene; address not seen.",
+   "notes": ""
+  },
+  {
+   "name": "The Handlebar",
+   "category": "nightlife",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "680 S Mill Ave, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+    },
+    {
+     "curator": "Airbnb local tips",
+     "url": "https://www.airbnb.com/things-to-do/places/45cf7b66-8cdb-4f8d-bd14-f77a0554d6e7"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Bicycle-themed craft-beer bar; lower-key option on Mill."
+  },
+  {
+   "name": "Snakes & Lattes Tempe",
+   "category": "community",
+   "also": [
+    "coffee",
+    "nightlife"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+    }
+   ],
+   "chain": true,
+   "chain_note": "Multi-location board-game cafe brand; earns a spot as Mill Ave's only big board-game library with coffee + booze - a non-club night option.",
+   "borderline_note": "",
+   "notes": "Address not seen."
+  },
+  {
+   "name": "Pedal Haus Brewery",
+   "category": "happyhour",
+   "also": [
+    "nightlife",
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "730 S Mill Ave, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "acoustic",
+    "singer-songwriter"
+   ],
+   "best_nights": "Thursday 6-8 PM Stephen Ashbrook (DTA listing)",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+    },
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://downtowntempe.com/do/stephen-ashbrook-live-on-mill"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Called Mill Avenue's only brewery in the Republic bar crawl (may be dated)."
+  },
+  {
+   "name": "Casey Moore's Oyster House",
+   "category": "nightlife",
+   "also": [
+    "food",
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "850 S. Ash Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "seafood / oysters (pub)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/location/casey-moores-oyster-house-6482675"
+    },
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/restaurants-in-tempe-with-great-patios/"
+    },
+    {
+     "curator": "Phoenix Magazine",
+     "url": "https://www.phoenixmag.com/?p=148280"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "c.1910 house with huge patio, multiple Best Patio/Best Bar awards; dogs until 5pm; locals' escape from Mill crowds; rumoured haunted. Phoenix Mag 2025 Best of the Valley 'old school' nod to 'Casey's' bungalow bar."
+  },
+  {
+   "name": "House of Tricks",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "114 E. 7th St., Tempe, AZ 85281",
+   "website": "",
+   "cuisine": "Contemporary American",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "OpenTable",
+     "url": "https://www.opentable.com/r/house-of-tricks-tempe"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/house-of-tricks-in-tempe-happy-hour-report-card-7798439"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "One Airbnb (HK) listing marks it permanently closed; OpenTable and others show it operating - status needs verification.",
+   "notes": "Patio bar between a 1920s cottage and a 1903 adobe house; 2 blocks from Veterans Way light rail."
+  },
+  {
+   "name": "Cartel Coffee Lab (University Dr original)",
+   "category": "coffee",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "225 W University Dr #101, Tempe, AZ 85281",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "The State Press",
+     "url": "https://statepress.com/article/2014/04/cartel-coffee-lab"
+    },
+    {
+     "curator": "Brian's Coffee Spot",
+     "url": "https://www.brian-coffee-spot.com/2017/01/16/cartel-coffee-lab-tempe"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Original roastery/cafe (opened ~2007-08). Arizona roaster with several AZ locations (local multi-unit) - chain false. State Press 2018 Best of ASU best coffee."
+  },
+  {
+   "name": "Cornish Pasty Co. (Mill Ave)",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "425 S Mill Avenue, Suite 111, Tempe, AZ 85281",
+   "website": "",
+   "cuisine": "Cornish / British pasties (pub)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/cornish-pasty-co-is-now-open-on-mill-avenue-in-tempe-8147243"
+    },
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/go/cornishpastycomillave"
+    },
+    {
+     "curator": "Mouth by Southwest",
+     "url": "https://mouthbysouthwest.com/2016/03/15/now-open-cornish-pasty-co-in-downtown-tempe"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Founded 2005 by Dean Thomas in Tempe (original at 960 W University Dr - just west of zone). Local AZ group with several locations."
+  },
+  {
+   "name": "Four Peaks Brewing - 8th Street Pub",
+   "category": "happyhour",
+   "also": [
+    "nightlife",
+    "food"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "1340 E. 8th Street, Tempe, AZ",
+   "website": "https://fourpeaks.com/8th-street-pub",
+   "cuisine": "brewpub / American",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/brews-in-tempe/"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40410061"
+    },
+    {
+     "curator": "Four Peaks",
+     "url": "https://fourpeaks.com/8th-street-pub"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "1340 E. 8th St is ~1/2 mile east of ASU, slightly beyond Rural Rd edge.",
+   "notes": "Original 1996 brewery in historic Borden creamery (National Register). AB InBev-owned since 2015; Saturday brewery tours."
+  },
+  {
+   "name": "Taste of Tops",
+   "category": "nightlife",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "403 W University Dr, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Cozy wine bar with deep craft-beer list (New Times); address from Foursquare listing in search results."
+  },
+  {
+   "name": "C.A.S.A.",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "Italian (organic/local) per New Times; DTA tags 'C.A.S.A Cantina'",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    },
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/explore/culture-and-entertainment"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Sources conflict on concept (New Times: Italian 20+ years; DTA: 'C.A.S.A Cantina'). Same owner as Sunbar/Shady Park. Address not seen."
+  },
+  {
+   "name": "Daily Jam",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "breakfast / waffles",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Waffle spot on South Mill Ave; address not seen."
+  },
+  {
+   "name": "Desert Roots Kitchen",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "414 S. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "eclectic / global (New Times: 'reads like a global grocery list')",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Exact cuisine label not confirmed in snippet."
+  },
+  {
+   "name": "Zipps Sports Grill (Mill Ave)",
+   "category": "sports",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "690 S. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "American sports grill",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Weekday happy hour; local AZ sports-bar group (multiple Valley locations)."
+  },
+  {
+   "name": "Filthy Animal",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "740 S. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "creative American (jungle-themed)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix Magazine",
+     "url": "https://www.phoenixmag.com/?p=148280"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Phoenix Magazine 2025 Best of the Valley - 'finally a grown-up reason to head to Mill Avenue'; free valet."
+  },
+  {
+   "name": "Sexy Burger",
+   "category": "food",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "burgers (Wagyu)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Mouth by Southwest",
+     "url": "https://mouthbysouthwest.com/2025/12/29/top-10-new-restaurants-of-2025-in-the-phoenix-metro-area/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "New 2025 Mill Ave concept with a cheeky theme - novelty; status/quality still settling.",
+   "notes": "MXSW top 10 new restaurants of 2025."
+  },
+  {
+   "name": "Idle Hands / Devil's Hideaway",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "401 S Mill Ave, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40587287"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Search snippet called it one of the newest bars on Mill; naming between the two concepts is unclear in the snippet."
+  },
+  {
+   "name": "414 Pub & Pizza",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "pizza / pub",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/explore/culture-and-entertainment"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Tagged under DTA culture & entertainment; address not seen."
+  },
+  {
+   "name": "Mill's Modern Social",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://tempetourism.com/blog/fun-tempe-bars/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Games/billiards social bar listed by the tourism board; more group-outing than gem.",
+   "notes": "Tempe Tourism also lists Social Hall for games; addresses not seen."
+  },
+  {
+   "name": "Culinary Dropout (Tempe)",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "American gastropub",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://tempetourism.com/blog/fun-tempe-bars/"
+    }
+   ],
+   "chain": true,
+   "chain_note": "Fox Restaurant Concepts multi-location brand; kept only as the large patio/games anchor of the Farmer Arts area per Tempe Tourism.",
+   "borderline_note": "Chain; include only if map needs a big-group patio option.",
+   "notes": "Address not seen."
+  },
+  {
+   "name": "Time Out Lounge",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "3129 S Mill Ave, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40410587"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Far south of the zone box (south of Southern Ave).",
+   "notes": "New Times: mix of students and locals, far enough from Mill to avoid the club types."
+  },
+  {
+   "name": "Long Wong's at the Firehouse",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "1639 E Apache Blvd, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "local bands"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Foursquare (via search)",
+     "url": "https://lv.foursquare.com/michaelw4846893/list/mustvisit-bars-in-tempe"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "East of Rural Rd on Apache - outside zone; cited only by a Foursquare user list.",
+   "notes": "Name carries the legendary Tempe Long Wong's legacy; live-music programming not confirmed in sources seen."
+  },
+  {
+   "name": "Electric Bat Arcade",
+   "category": "nightlife",
+   "also": [
+    "immersive"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/sponsored/yucca-tap-room-affordable-thing-to-do-tempe-40671691/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Next door to Yucca Tap Room (Southern Ave) - outside zone; mentioned in a sponsored New Times piece.",
+   "notes": "Arcade bar paired with Yucca shows."
+  },
+  {
+   "name": "Record High",
+   "category": "music",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "vinyl / audiophile records"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://phoenixnewtimes.com/music/record-stores-in-metro-phoenix-12-best-spots-for-vinyl-collectors-11263390"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "On University Dr west of SR 143 (industrial area) - at or beyond the Priest Dr west edge; current status not confirmed.",
+   "notes": "Only Tempe vinyl shop surfaced after Eastside Records closures."
+  },
+  {
+   "name": "Tempe Improv",
+   "category": "comedy",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "930 E. University Drive, Tempe, AZ 85281",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/?p=79499"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/location/tempe-improv-comedy-theatre-6474011"
+    },
+    {
+     "curator": "The State Press",
+     "url": "https://www.statepress.com/article/2007/04/tempe-improv-adds-second-stage-to-venue"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Near University & Rural - eastern edge of zone.",
+   "notes": "Since 1984; touring stand-up; shows listed through Dec 2026."
+  },
+  {
+   "name": "Tempe Center for the Arts",
+   "category": "theater",
+   "also": [
+    "art",
+    "vista"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "700 W. Rio Salado Parkway, Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/go/tempe-center-for-the-arts"
+    },
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/performing-arts-in-tempe/"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/location/tempe-center-for-the-arts-6475753"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "600-seat + 200-seat theaters, free Gallery at TCA, sculpture garden and lakeside amphitheater on Tempe Town Lake's south bank."
+  },
+  {
+   "name": "ASU Gammage",
+   "category": "theater",
+   "also": [
+    "vista"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "ASU News",
+     "url": "https://news.asu.edu/20240917-sun-devil-community-asu-gammage-marks-60-years-dazzling-audiences"
+    },
+    {
+     "curator": "Broadway League",
+     "url": "https://broadway.org/theatres/asu-gammage-tempe"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Frank Lloyd Wright-designed 3,000-seat hall (1964); Broadway Across America - Arizona home; National Register 1985; interior refresh 2025. Address not seen in sources."
+  },
+  {
+   "name": "Mullett Arena",
+   "category": "sports",
+   "also": [],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "411 S. Packard Drive, Tempe, AZ 85281",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Sun Devil Athletics",
+     "url": "https://thesundevils.com/facilities-venues/mullett-arena"
+    },
+    {
+     "curator": "Stadium Journey",
+     "url": "https://www.stadiumjourney.com/stadiums/mullett-arena-arizona-state-sun-devils"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "~5,000-seat ASU hockey arena (former Coyotes home); cashless; Mill Ave is the pre/post-game hub."
+  },
+  {
+   "name": "Hayden Butte (\"A\" Mountain)",
+   "category": "vista",
+   "also": [
+    "fitness"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/take-a-hike-tempe/"
+    },
+    {
+     "curator": "Sepia Denim blog",
+     "url": "https://sepia-denim-maeb.squarespace.com/blog/2025/5/4/quick-sunset-escape-hiking-hayden-butte-in-tempe-arizona"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Short steep hike; sunset views over Tempe Town Lake, ASU, downtown; trailhead behind Tempe Mission Palms; light rail access."
+  },
+  {
+   "name": "Hayden Flour Mill",
+   "category": "vista",
+   "also": [
+    "music"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "119 S. Mill Ave., Tempe, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "live music sessions"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Downtown Tempe Authority",
+     "url": "https://www.downtowntempe.com/things-to-do/arts-and-entertainment/live-music"
+    },
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/events/mill-music-sessions/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Historic mill hosting Mill Music Sessions; base of A Mountain."
+  },
+  {
+   "name": "Tempe Town Lake",
+   "category": "vista",
+   "also": [
+    "fitness",
+    "community"
+   ],
+   "zone": "Downtown Tempe (ASU)",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "City of Tempe",
+     "url": "https://www.tempe.gov/government/community-services/tempe-town-lake/public-projects-at-town-lake"
+    },
+    {
+     "curator": "Tempe Tourism",
+     "url": "https://www.tempetourism.com/blog/take-a-hike-tempe/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Lake/park anchor of the zone's north edge; views from A Mountain and TCA."
+  },
+  {
+   "name": "Rusty Spur Saloon",
+   "category": "music",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "7245 E. Main St., Scottsdale, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "country",
+    "honky-tonk"
+   ],
+   "best_nights": "Live country seven nights; Friday nights rowdiest (Experience Scottsdale)",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/listing/rusty-spur-saloon/21880/"
+    },
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Opened 1951 in the former Farmers Bank of Scottsdale (vault holds the liquor); registered historic landmark. Touristy but genuinely beloved."
+  },
+  {
+   "name": "Coach House",
+   "category": "nightlife",
+   "also": [
+    "vista",
+    "happyhour"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "dive"
+   ],
+   "best_nights": "Mid-Nov to New Year's for the holiday lights",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://experiencescottsdale.com/stories/post/cheers-for-the-coach-house"
+    },
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/"
+    },
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Opened 1959, same family; opens 6 a.m. daily; 'often at the top of locals' lists'; generous cheap pours. Address not seen."
+  },
+  {
+   "name": "Pattie's First Avenue Lounge",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "dive"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40410226"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Narrow brick entrance, since 1992, dollar-bill walls. Address not seen."
+  },
+  {
+   "name": "Giligin's",
+   "category": "nightlife",
+   "also": [
+    "food"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "bar food (burgers, French dip)",
+   "genres": [
+    "dive"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Dive with real food. Address not seen."
+  },
+  {
+   "name": "TT Roadhouse",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "dive"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/lets-go-divey/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Experience Scottsdale says it sits away from the busy centre - may be outside the Old Town box; address not seen.",
+   "notes": "'You'll never accidentally stumble onto this place.'"
+  },
+  {
+   "name": "Mother Tucker's Tavern",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "retro rock & roll"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+    },
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/media/news-releases/post/whats-new-in-scottsdale-ariz-winter-26/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Newer Entertainment District bar - dive-styled but in the club corridor.",
+   "notes": "Vintage vibe, dive-bar playfulness."
+  },
+  {
+   "name": "Old Town Tavern",
+   "category": "music",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "rock",
+    "classic rock"
+   ],
+   "best_nights": "Saturdays (New Times); reviews say live music nightly",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40545173"
+    },
+    {
+     "curator": "Foursquare Schmooze list",
+     "url": "https://lv.foursquare.com/jeanineb8388316/list/schmoozes-best-of-old-town"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Reviewer: 'best place for live music in town.' Sources older; address not seen."
+  },
+  {
+   "name": "Kazimierz Wine & Whiskey Bar",
+   "category": "music",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "7137 E. Stetson Drive, Scottsdale, AZ",
+   "website": "kazbar.net (as listed; unverified)",
+   "cuisine": "",
+   "genres": [
+    "jazz",
+    "Latin"
+   ],
+   "best_nights": "Live music nightly after 9 p.m. (2018 report)",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/music/a-field-guide-to-the-valleys-jazz-clubs-11395551"
+    },
+    {
+     "curator": "KTAR",
+     "url": "https://ktar.com/arizona-news/scottsdales-kazimierz-bar-closed-last-fall-after-15-years-reopens-thursday"
+    },
+    {
+     "curator": "Jazz Near You",
+     "url": "https://www.jazznearyou.com/usa/venue/kazimierz-world-wine-bar"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Newest confirmation of programming is 2018-2019 - current status needs checking.",
+   "notes": "Hidden 'Kaz Bar' behind an unmarked door; original World Wine Bar closed Oct 2018 and reopened under Tommy Plato. New Times Best Wine Bar 2013/2018."
+  },
+  {
+   "name": "The Madam",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "jazz"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "DiningOut",
+     "url": "https://diningout.com/phoenix/best-speakeasies-phoenix/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Described as an Old Town speakeasy but OpenTable files it under Central Scottsdale - location uncertain.",
+   "notes": "Vintage speakeasy, live jazz."
+  },
+  {
+   "name": "Malee's Thai Bistro",
+   "category": "food",
+   "also": [
+    "music"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "7131 E. Main Street, Scottsdale, AZ",
+   "website": "",
+   "cuisine": "Thai",
+   "genres": [
+    "jazz"
+   ],
+   "best_nights": "Monday evening jazz (older New Times listing)",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40501122"
+    },
+    {
+     "curator": "OpenTable",
+     "url": "https://www.opentable.com/r/malees-thai-bistro-on-main-scottsdale?lang=fr"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40592834"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "A 2025 OpenTable review notes an ownership change and no alcohol service at that time.",
+   "notes": "Old Town since 1987, Arts District location."
+  },
+  {
+   "name": "Hi-Fi Kitchen & Cocktails",
+   "category": "nightlife",
+   "also": [
+    "music"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "hifibars.com (as listed)",
+   "cuisine": "",
+   "genres": [
+    "live bands",
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+    },
+    {
+     "curator": "Scottsdale Nights",
+     "url": "https://scottsdalenights.com/hifi"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Entertainment District bottle-service club - touristy club scene, but books real live shows.",
+   "notes": "Music-centric; phone 480.970.5000 listed."
+  },
+  {
+   "name": "Almost Famous",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "house",
+    "EDM"
+   ],
+   "best_nights": "Fri-Sat 10:15 PM-2 AM",
+   "cited_by": [
+    {
+     "curator": "Scottsdale Nights",
+     "url": "https://scottsdalenights.com/almost-famous"
+    },
+    {
+     "curator": "Discotech",
+     "url": "https://app.discotech.me/articles/best-nightclubs-in-old-town-scottsdale--phoenix-scottsdale"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Old Town club; the house-music pick among the clubs but still club-district.",
+   "notes": "Strobes/lasers; 'go-to for house fans in Old Town'."
+  },
+  {
+   "name": "Riot House",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "EDM",
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Scottsdale Nights",
+     "url": "https://scottsdalenights.com/riothouse"
+    },
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/the-vip-nightclub-experience"
+    },
+    {
+     "curator": "Riot House",
+     "url": "https://riothouse.com/upcoming-events/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "South Beach-themed Entertainment District club - touristy bro-club.",
+   "notes": ""
+  },
+  {
+   "name": "CAKE Nightclub",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "EDM",
+    "hip hop"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Discotech",
+     "url": "https://app.discotech.me/articles/best-edm-nightclubs-in-old-town-scottsdale--phoenix-scottsdale"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Entertainment District club - touristy.",
+   "notes": "Blends EDM with hip-hop."
+  },
+  {
+   "name": "Maya Day + Nightclub",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "EDM",
+    "pool party"
+   ],
+   "best_nights": "Weekend day parties from noon (Float Fridays / Soaked Saturdays)",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/the-vip-nightclub-experience"
+    },
+    {
+     "curator": "Discotech",
+     "url": "https://app.discotech.me/phoenix-scottsdale/maya-dayclub"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Vegas-style pool dayclub - bachelorette/tourist magnet.",
+   "notes": ""
+  },
+  {
+   "name": "Cottontail Lounge",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/the-vip-nightclub-experience"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "VIP bottle-service lounge - touristy.",
+   "notes": ""
+  },
+  {
+   "name": "Bottled Blonde",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Entertainment District bro-bar/club; chain status not verified in sources.",
+   "notes": ""
+  },
+  {
+   "name": "El Hefe",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Entertainment District party bar - touristy.",
+   "notes": ""
+  },
+  {
+   "name": "The Hot Chick",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Entertainment District party bar - touristy.",
+   "notes": ""
+  },
+  {
+   "name": "Wasted Grain",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "DJ"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "One of Old Town's largest indoor/outdoor party bars - bro scene.",
+   "notes": ""
+  },
+  {
+   "name": "Dierks Bentley's Whiskey Row",
+   "category": "music",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "country"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/top-country-bars-in-scottsdale/amp"
+    },
+    {
+     "curator": "Whiskey Row",
+     "url": "https://dierkswhiskeyrow.com/scottsdale-az"
+    }
+   ],
+   "chain": true,
+   "chain_note": "Multi-city country bar brand; kept as one of only a few Old Town live-country stages.",
+   "borderline_note": "Celebrity-branded chain in the club corridor - touristy.",
+   "notes": ""
+  },
+  {
+   "name": "Cowboy Whiskey Saloon",
+   "category": "music",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "country"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/music/now-open-cowboy-whiskey-saloon-in-scottsdale-6622308/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Only an older 'now open' report seen - current status unverified.",
+   "notes": ""
+  },
+  {
+   "name": "Not My First Rodeo",
+   "category": "music",
+   "also": [
+    "food",
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "Southern",
+   "genres": [
+    "country"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/restaurants/new-scottsdale-country-bar-not-my-first-rodeo-opens-in-old-town-20803894"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Themed newer country bar - check it holds up.",
+   "notes": "Live country music + craft cocktails."
+  },
+  {
+   "name": "The Grapevine",
+   "category": "openmic",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [
+    "karaoke"
+   ],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Foursquare Schmooze list",
+     "url": "https://lv.foursquare.com/jeanineb8388316/list/schmoozes-best-of-old-town"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Cited only via a Foursquare user list.",
+   "notes": "Karaoke bar."
+  },
+  {
+   "name": "AZ/88",
+   "category": "nightlife",
+   "also": [
+    "food",
+    "happyhour"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "American",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/az-88-6496388"
+    },
+    {
+     "curator": "The Infatuation",
+     "url": "https://theinfatuation.com/scottsdale/guides/best-restaurants-scottsdale"
+    },
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-best-cocktails/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Classic martini/espresso martini; tucked in the Scottsdale Mall/Civic Center area. Infatuation Scottsdale guide."
+  },
+  {
+   "name": "Citizen Public House",
+   "category": "food",
+   "also": [
+    "nightlife",
+    "happyhour"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "New American gastropub",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/listing/citizen-public-house/44673/amp/"
+    },
+    {
+     "curator": "The Infatuation",
+     "url": "https://theinfatuation.com/scottsdale/guides/best-restaurants-scottsdale"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Since 2011; Original Chopped Salad; Prohibition-style cocktails; top happy hour per New Times. Address not seen."
+  },
+  {
+   "name": "FnB",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "7125 E. 5th Ave. Suite 31, Scottsdale, AZ 85251",
+   "website": "https://www.fnbrestaurant.com",
+   "cuisine": "seasonal Arizona / vegetable-forward American with Arizona wine",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-woman-owned-restaurants/"
+    },
+    {
+     "curator": "FnB",
+     "url": "https://www.fnbrestaurant.com/about"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/food-drink/the-scottsdale-restaurant-bringing-arizona-food-and-wine-to-the-world-9244340/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Charleen Badman (2019 James Beard Best Chef Southwest) & Pavle Milic; Craftsman Court. Industry favourite."
+  },
+  {
+   "name": "Beginner's Luck",
+   "category": "food",
+   "also": [
+    "coffee"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "7240 E. Main St., Scottsdale, AZ",
+   "website": "",
+   "cuisine": "all-day American / brunch",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html"
+    },
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/locally-owned-restaurants/"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/food-drink/citizen-public-house-chef-to-open-scottsdale-restaurant-at-piccolo-virtu-18127137/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Chef Bernie Kantak (Citizen Public House) in the former Piccolo Virtu space; strong latte program."
+  },
+  {
+   "name": "Cafe Monarch",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "fine dining (New American)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Romantic open patio; repeat OpenTable most-romantic list. Address not seen."
+  },
+  {
+   "name": "Los Olivos Mexican Patio",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "7328 E. 2nd St., Scottsdale, AZ",
+   "website": "",
+   "cuisine": "Sonoran Mexican",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/location/los-olivos-mexican-patio-6482393"
+    },
+    {
+     "curator": "The Infatuation",
+     "url": "https://theinfatuation.com/scottsdale/guides/best-restaurants-scottsdale"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Corral family since 1946 (building 1928); New Times 'culinary landmark', Best Margarita 2005."
+  },
+  {
+   "name": "The Mission",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "3815 North Brown Avenue, Scottsdale, AZ 85251",
+   "website": "",
+   "cuisine": "modern Latin / Mexican",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "OpenTable",
+     "url": "https://opentable.com/r/the-mission-old-town-scottsdale"
+    },
+    {
+     "curator": "Afar",
+     "url": "https://www.afar.com/places/the-mission-scottsdale?p=33"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40527122"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Tableside guacamole; dark, stylish room."
+  },
+  {
+   "name": "Barrio Queen",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/?p=40527122"
+    },
+    {
+     "curator": "OpenTable",
+     "url": "https://www.opentable.com/features/best-restaurants-with-handcrafted-cocktails-old-town-scottsdale-az"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Local multi-unit AZ group; tableside guac head-to-head with The Mission. Address not seen."
+  },
+  {
+   "name": "Cien Agaves Tacos & Tequila",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican (tacos & tequila)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "OpenTable",
+     "url": "https://www.opentable.com/features/best-restaurants-with-handcrafted-cocktails-old-town-scottsdale-az"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Margaritas/espresso martinis. Address not seen."
+  },
+  {
+   "name": "The Beverly",
+   "category": "nightlife",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Marissa Hill blog",
+     "url": "https://marissa-hill.squarespace.com/blog/best-cocktail-bars-old-town-scottsdale"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Great late-night menu, rare in Scottsdale."
+  },
+  {
+   "name": "Zinqué",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "French",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "OpenTable",
+     "url": "https://www.opentable.com/features/best-restaurants-with-handcrafted-cocktails-old-town-scottsdale-az"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Parisian-style cafe brand; touristy-chic; chain status not confirmed in sources seen.",
+   "notes": ""
+  },
+  {
+   "name": "Rift (Canopy Scottsdale Old Town rooftop)",
+   "category": "vista",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Rooftop bar open to the public with rotating food trucks/events."
+  },
+  {
+   "name": "Cielito",
+   "category": "vista",
+   "also": [
+    "food",
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix Magazine",
+     "url": "https://www.phoenixmag.com/?p=155411"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "New hotel rooftop (AC Scottsdale Old Town) - unproven.",
+   "notes": ""
+  },
+  {
+   "name": "Ponderosa House",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "old-school American/Southwestern with a front cantina (exact cuisine not stated in snippets)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/food-drink/new-scottsdale-restaurant-is-the-locals-spot-old-town-needed-40684129/"
+    },
+    {
+     "curator": "Phoenix Magazine",
+     "url": "https://www.phoenixmag.com/?p=155411"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Opened May 2026 in the former Frank & Lupe's space at Marshall Way & Indian School; from the Karsen's Grill owner; New Times: 'the locals spot Old Town needed'."
+  },
+  {
+   "name": "Pistoleros Parrilla / Pisto Lounge",
+   "category": "food",
+   "also": [
+    "nightlife"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "Mexican steakhouse",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix Magazine",
+     "url": "https://www.phoenixmag.com/?p=155411"
+    },
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/media/news-releases/post/whats-new-in-scottsdale-ariz-winter-26/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Chef Marco Garcia & Luis Ortiz; lower-level Pisto Lounge nightlife space."
+  },
+  {
+   "name": "Shiso",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "Japanese (sushi, noodles)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix Magazine",
+     "url": "https://www.phoenixmag.com/?p=155411"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "New in the former Drunk Munk space - unproven.",
+   "notes": ""
+  },
+  {
+   "name": "Bourbon & Bones Chophouse",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "steakhouse",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Infatuation-area search / OpenTable",
+     "url": "https://opentable.com/features/best-casual-restaurants-old-town-scottsdale-az"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Citation weak: described in a search summary whose exact source page among the OpenTable/Old Town results is uncertain - re-verify.",
+   "notes": "Chef-driven Old Town steakhouse."
+  },
+  {
+   "name": "Pizzeria Virtu",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "Neapolitan pizza",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Search snippet (Infatuation query)",
+     "url": "https://www.opentable.com/features/best-restaurants-for-people-watching-old-town-scottsdale-az?lang=es"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Citation weak (search-summary attribution uncertain). Gio Osso's concepts have moved (Beginner's Luck now occupies the old Piccolo Virtu space; Osso's fine dining is in the Bespoke Inn) - verify current address/status.",
+   "notes": ""
+  },
+  {
+   "name": "Pink Pony",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "3831 N. Scottsdale Rd., Scottsdale, AZ",
+   "website": "",
+   "cuisine": "steakhouse / New American",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/location/pink-pony-6476785"
+    },
+    {
+     "curator": "Wanderlog",
+     "url": "https://wanderlog.com/place/details/1239422"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Multiple closures/reopenings (2016 closure, later reopening under Mark Shugrue) - current status unverified.",
+   "notes": "Historic spring-training-era steakhouse on Scottsdale's Historic Register (2004)."
+  },
+  {
+   "name": "Sugar Bowl",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "ice cream / dessert parlor",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Visit Phoenix",
+     "url": "https://www.visitphoenix.com/things-to-do/old-town-scottsdale/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Classic but tourist-heavy.",
+   "notes": "Old Town rite of passage since 1958."
+  },
+  {
+   "name": "Daily Dose Old Town",
+   "category": "food",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "American brunch / bar & grill",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-woman-owned-restaurants/"
+    },
+    {
+     "curator": "Foursquare Schmooze list",
+     "url": "https://lv.foursquare.com/jeanineb8388316/list/schmoozes-best-of-old-town"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Woman-owned."
+  },
+  {
+   "name": "The Herb Box (Old Town)",
+   "category": "food",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "American (cuisine label not stated in snippet)",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-woman-owned-restaurants/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Woman-owned; local AZ group."
+  },
+  {
+   "name": "Berdena's",
+   "category": "coffee",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Arizona Republic / azcentral",
+     "url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html"
+    },
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-coffee-culture"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Lavender lattes, scones; relaxed but chic. Address not seen."
+  },
+  {
+   "name": "Sip Coffee & Beer House",
+   "category": "coffee",
+   "also": [
+    "happyhour"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Abroad with Ash",
+     "url": "https://www.abroadwithash.com/5-best-coffee-shops-in-scottsdale/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Coffee + beer/cocktails; local AZ multi-unit."
+  },
+  {
+   "name": "Cartel Coffee Lab (Old Town)",
+   "category": "coffee",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/stories/post/scottsdales-coffee-culture"
+    },
+    {
+     "curator": "Abroad with Ash",
+     "url": "https://www.abroadwithash.com/5-best-coffee-shops-in-scottsdale/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Local AZ roaster; Old Town address not seen."
+  },
+  {
+   "name": "Yellow Spruce Roasters",
+   "category": "coffee",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Abroad with Ash",
+     "url": "https://www.abroadwithash.com/5-best-coffee-shops-in-scottsdale/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Near Civic Center; coffee, tea, pastries."
+  },
+  {
+   "name": "Scottsdale Museum of Contemporary Art (SMoCA)",
+   "category": "art",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "7374 E. Second St., Scottsdale, AZ 85251",
+   "website": "https://smoca.org",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "Thursdays open until 7 p.m.",
+   "cited_by": [
+    {
+     "curator": "Scottsdale Arts",
+     "url": "https://scottsdalearts.org/explore-scottsdale-arts/smoca/"
+    },
+    {
+     "curator": "Scottsdale Arts",
+     "url": "https://scottsdalearts.org/our-story/news-press/posts/2026-nr-mark-plus-making/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Only nationally accredited contemporary art museum in AZ; 'Mark + Making' through Jan 31 2027; 'Desert Perspectives' through Sep 2027."
+  },
+  {
+   "name": "Scottsdale Center for the Performing Arts",
+   "category": "theater",
+   "also": [
+    "music",
+    "film"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Scottsdale Arts",
+     "url": "https://scottsdalearts.org/our-story/news-press/posts/2026-nr-christina-brungardt/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Scottsdale Arts flagship at Civic Center; also runs Civic Center LIVE. Address not seen."
+  },
+  {
+   "name": "Scottsdale Arts District / Thursday ArtWalk",
+   "category": "art",
+   "also": [
+    "community"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "Main St (Scottsdale Rd to Goldwater Blvd) and Marshall Way to 5th Ave",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "Thursdays 7-9 p.m., free",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+    },
+    {
+     "curator": "Axios Scottsdale",
+     "url": "https://www.axios.com/local/scottsdale/2026/11/17/scottsdale-artwalk-funding-old-town-galleries"
+    },
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://experiencescottsdale.com/stories/post/how-to-artwalk"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Scottsdale Gallery Association; 30+ galleries; Main St skews Western/fine art, Marshall Way contemporary."
+  },
+  {
+   "name": "Art One Gallery",
+   "category": "art",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "4130 N. Marshall Way, Scottsdale, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "ArtWalk gallery (from search-result gallery list)."
+  },
+  {
+   "name": "Wilde Meyer Gallery",
+   "category": "art",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "4142 N. Marshall Way, Scottsdale, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "ArtWalk gallery."
+  },
+  {
+   "name": "Altamira Fine Art",
+   "category": "art",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "7038 E. Main St., Scottsdale, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Western/fine art, Main Street."
+  },
+  {
+   "name": "King Galleries Scottsdale",
+   "category": "art",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "7077 E. Main, #20, Scottsdale, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Main Street gallery."
+  },
+  {
+   "name": "Legacy Gallery",
+   "category": "art",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "NW corner of Main Street and Scottsdale Road, Scottsdale, AZ",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Western art."
+  },
+  {
+   "name": "Western Spirit: Scottsdale's Museum of the West",
+   "category": "art",
+   "also": [],
+   "zone": "Old Town Scottsdale",
+   "address": "3830 N. Marshall Way, Scottsdale, AZ",
+   "website": "https://westernspirit.org",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "Extended Thursdays to 8 p.m. (Nov-Apr)",
+   "cited_by": [
+    {
+     "curator": "Experience Scottsdale",
+     "url": "https://www.experiencescottsdale.com/listing/western-spirit%3A-scottsdales-museum-of-the-west/48363/"
+    },
+    {
+     "curator": "Western Spirit",
+     "url": "https://westernspirit.org/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "",
+   "notes": "Former Loloma Transit Station site; opened 2015."
+  },
+  {
+   "name": "Old Town Scottsdale Farmers Market",
+   "category": "market",
+   "also": [
+    "community"
+   ],
+   "zone": "Old Town Scottsdale",
+   "address": "3806 N. Brown Ave (historic); moving to City Hall surface lot, 75th St & Bennie Gonzales Way",
+   "website": "",
+   "cuisine": "",
+   "genres": [],
+   "best_nights": "Saturday mornings (Oct-spring season)",
+   "cited_by": [
+    {
+     "curator": "City of Scottsdale",
+     "url": "https://www.scottsdaleaz.gov/news/details/scottsdale-farmers-market-finds-new-home-at-city-hall"
+    },
+    {
+     "curator": "Edible Phoenix",
+     "url": "https://ediblephoenix.ediblecommunities.com/guide/old-town-scottsdale-farmers-market"
+    },
+    {
+     "curator": "Phoenix New Times",
+     "url": "https://www.phoenixnewtimes.com/location/old-town-scottsdale-farmers-market-7710282/"
+    }
+   ],
+   "chain": false,
+   "chain_note": "",
+   "borderline_note": "Location in flux - city approved move to City Hall lot; confirm current site.",
+   "notes": "100+ local growers/producers; SNAP/DUFB."
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Shady Park",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Closed (quietly, after nearly a decade) per New Times.",
+   "url": "https://www.phoenixnewtimes.com/music/tempes-shady-park-has-closed-heres-a-look-back-at-its-edm-legacy-22537649/"
+  },
+  {
+   "name": "Darkstar Theater",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Owner declined lease renewal; New Times reports closing Jan. 31 (2026 by context). A DTA listing shows a Mar 2026 event - verify, but treat as closed.",
+   "url": "https://www.phoenixnewtimes.com/music/heres-when-tempes-darkstar-theater-is-closing-40638361/"
+  },
+  {
+   "name": "Low Key Piano Bar",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Closed Aug 2026 after 12 years on Mill.",
+   "url": "https://www.azfamily.com/2026/08/08/its-big-hit-me-tempe-musician-facing-music-low-key-piano-bar-closes/?outputType=amp"
+  },
+  {
+   "name": "Harkins Valley Art Theatre",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Closed since 2020 pandemic shutdown; Harkins lists it 'temporarily closed'; reopening petition active (2026). Facade could be a vista later.",
+   "url": "https://www.phoenixnewtimes.com/arts-culture/will-tempe-valley-art-theater-reopen-phoenix-film-fan-launches-petition-40631566/"
+  },
+  {
+   "name": "Eastside Records / Ghost of Eastside Records",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Original closed 2010; later Tempe incarnation closed (owner retired).",
+   "url": "https://www.phoenixnewtimes.com/music/saying-farewell-to-ghost-of-eastside-records-in-tempe-40677162/"
+  },
+  {
+   "name": "Fat Tuesday (Mill Ave)",
+   "zone": "Downtown Tempe (ASU)",
+   "why": "Multi-location daiquiri chain, not standout.",
+   "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
+  },
+  {
+   "name": "Counter Intuitive",
+   "zone": "Old Town Scottsdale",
+   "why": "Closed per local cocktail blog.",
+   "url": "https://marissa-hill.squarespace.com/blog/best-cocktail-bars-old-town-scottsdale"
+  },
+  {
+   "name": "Pig & Pickle",
+   "zone": "Old Town Scottsdale",
+   "why": "Closed per same blog.",
+   "url": "https://marissa-hill.squarespace.com/blog/best-cocktail-bars-old-town-scottsdale"
+  },
+  {
+   "name": "Second Story Liquor Bar (4166 N Scottsdale Rd)",
+   "zone": "Old Town Scottsdale",
+   "why": "OpenTable says permanently closed; team reportedly relocated nearby (new address not found).",
+   "url": "https://www.opentable.com/rest_profile.aspx?rid=185560"
+  },
+  {
+   "name": "Mon Cheri",
+   "zone": "Old Town Scottsdale",
+   "why": "Closed (owner legal/financial issues) per Phoenix Magazine.",
+   "url": "https://www.phoenixmag.com/?p=152366"
+  },
+  {
+   "name": "Frank & Lupe's Old Mexico",
+   "zone": "Old Town Scottsdale",
+   "why": "Closed after 30 years; space now Ponderosa House.",
+   "url": "https://www.phoenixnewtimes.com/food-drink/new-scottsdale-restaurant-is-the-locals-spot-old-town-needed-40684129/"
+  },
+  {
+   "name": "Sushi Roku",
+   "zone": "Old Town Scottsdale",
+   "why": "Closed 2023.",
+   "url": "https://www.aol.com/articles/steakhouse-debuting-waterfront-old-town-180110818.html"
+  }
+ ],
+ "blocked_sources": [
+  {
+   "url": "https://theinfatuation.com/scottsdale/guides/best-restaurants-scottsdale",
+   "error": "WebFetch: getaddrinfo ENOTFOUND theinfatuation.com (host not in session network allowlist)"
+  },
+  {
+   "url": "https://news.yahoo.com/went-every-single-bar-mill-130021199.html",
+   "error": "WebFetch: getaddrinfo ENOTFOUND news.yahoo.com"
+  },
+  {
+   "url": "https://www.experiencescottsdale.com/stories/post/old-town-nightlife-hot-spots/amp/",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.experiencescottsdale.com"
+  },
+  {
+   "url": "https://www.downtowntempe.com",
+   "error": "WebFetch: getaddrinfo ENOTFOUND www.downtowntempe.com"
+  },
+  {
+   "url": "(WebSearch)",
+   "error": "Shared per-turn WebSearch budget (200) exhausted mid-run; not searched: Scottsdale comedy, Old Town dispensaries, Scottsdale Stadium, Soleri Bridge/Waterfront, Reddit r/Tempe & r/scottsdale threads, Scottsdale Independent, Tempe dispensary/massage/fitness/film."
+  }
+ ]
+}

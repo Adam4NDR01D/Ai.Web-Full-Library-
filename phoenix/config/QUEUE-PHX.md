@@ -17,4 +17,4 @@ Status values: `todo` → `proposed` (GroundControl drafted rows) → `approved`
 | Downtown Mesa | `downtown-mesa` | todo | — | 0 | 0 |
 | Downtown Chandler | `downtown-chandler` | todo | — | 0 | 0 |
 
-_Zones 7–11 added 2026-11-28 (Adam). They have no candidates yet: they need a curator-discovery pass first; the runner skips them until then._
+_Zones 7–11 added 2026-11-28 (Adam). Curators seeded (local-first: 12 guide pages, `data/research/zones-7-11.json`); `mine-curators.js` turns them into candidates on GroundControl, then `curate-zone.js --all` drafts them after zones 1–6._
