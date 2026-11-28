@@ -49,7 +49,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900098,
@@ -106,11 +106,10 @@
     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.421886,
+  "lng": -111.942711,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900099,
@@ -167,13 +166,12 @@
     "url": "https://www.statepress.com/article/2007/04/tempe-improv-adds-second-stage-to-venue"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.422097,
+  "lng": -111.925789,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Near University & Rural - eastern edge of zone.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900100,
@@ -231,7 +229,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-location board-game cafe brand; earns a spot as Mill Ave's only big board-game library with coffee + booze - a non-club night option.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900101,
@@ -285,11 +283,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.421862,
+  "lng": -111.950979,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900102,
@@ -343,11 +340,10 @@
     "url": "https://www.phoenixnewtimes.com/location/caffe-boa-6482604/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.426592,
+  "lng": -111.940071,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900103,
@@ -409,11 +405,10 @@
     "url": "https://mouthbysouthwest.com/2016/03/15/now-open-cornish-pasty-co-in-downtown-tempe"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.426187,
+  "lng": -111.939931,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900104,
@@ -472,7 +467,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Fox Restaurant Concepts multi-location brand; kept only as the large patio/games anchor of the Farmer Arts area per Tempe Tourism. | borderline: Chain; include only if map needs a big-group patio option.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900105,
@@ -526,7 +521,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900106,
@@ -576,11 +571,10 @@
     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.426366,
+  "lng": -111.940069,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900107,
@@ -637,11 +631,10 @@
     "url": "https://www.phoenixmag.com/?p=148280"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.422684,
+  "lng": -111.940068,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900108,
@@ -699,13 +692,12 @@
     "url": "https://www.phoenixnewtimes.com/restaurants/house-of-tricks-in-tempe-happy-hour-report-card-7798439"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.423264,
+  "lng": -111.937901,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: One Airbnb (HK) listing marks it permanently closed; OpenTable and others show it operating - status needs verification.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900109,
@@ -761,7 +753,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: New 2025 Mill Ave concept with a cheeky theme - novelty; status/quality still settling.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900110,
@@ -811,11 +803,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.421855,
+  "lng": -111.947354,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900111,
@@ -878,13 +869,12 @@
     "url": "https://fourpeaks.com/8th-street-pub"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.419444,
+  "lng": -111.917372,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: 1340 E. 8th St is ~1/2 mile east of ASU, slightly beyond Rural Rd edge.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Downtown Tempe (ASU) box | borderline: 1340 E. 8th St is ~1/2 mile east of ASU, slightly beyond Rural Rd edge.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900112,
@@ -947,11 +937,10 @@
     "url": "https://downtowntempe.com/do/stephen-ashbrook-live-on-mill"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.422801,
+  "lng": -111.94007,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900113,
@@ -1015,12 +1004,11 @@
     "url": "https://www.phoenixnewtimes.com/?p=40409035"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.436958,
+  "lng": -111.943311,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900114,
@@ -1079,7 +1067,7 @@
   "needs_review": true,
   "review_note": "borderline: On University Dr west of SR 143 (industrial area) - at or beyond the Priest Dr west edge; current status not confirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900115,
@@ -1151,14 +1139,13 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2024/nightlife/best-place-to-see-a-punk-show-20218135"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.392818,
+  "lng": -111.940121,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: 29 W. Southern Ave. is south of Apache Blvd, outside the zone box; included as the essential Tempe music room.",
+  "review_note": "outside Downtown Tempe (ASU) box | borderline: 29 W. Southern Ave. is south of Apache Blvd, outside the zone box; included as the essential Tempe music room.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900116,
@@ -1216,7 +1203,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900117,
@@ -1287,7 +1274,7 @@
   "needs_review": true,
   "review_note": "borderline: Older NT guide; current status not confirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900118,
@@ -1349,12 +1336,11 @@
     "url": "https://www.phoenixmag.com/?p=148280"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.421197,
+  "lng": -111.942444,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900119,
@@ -1418,7 +1404,7 @@
   "needs_review": true,
   "review_note": "borderline: Older NT guide; current status not confirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900120,
@@ -1476,7 +1462,7 @@
   "needs_review": true,
   "review_note": "borderline: Next door to Yucca Tap Room (Southern Ave) - outside zone; mentioned in a sponsored New Times piece.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900121,
@@ -1531,12 +1517,11 @@
     "url": "https://www.airbnb.com/things-to-do/places/45cf7b66-8cdb-4f8d-bd14-f77a0554d6e7"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.42346,
+  "lng": -111.940078,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900122,
@@ -1584,12 +1569,11 @@
     "url": "https://www.phoenixnewtimes.com/?p=40587287"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.426386,
+  "lng": -111.939932,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900123,
@@ -1644,14 +1628,13 @@
     "url": "https://lv.foursquare.com/michaelw4846893/list/mustvisit-bars-in-tempe"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.414716,
+  "lng": -111.911654,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: East of Rural Rd on Apache - outside zone; cited only by a Foursquare user list.",
+  "review_note": "outside Downtown Tempe (ASU) box | borderline: East of Rural Rd on Apache - outside zone; cited only by a Foursquare user list.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900124,
@@ -1711,14 +1694,13 @@
     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.424242,
+  "lng": -111.939923,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Older NT guide; current status not confirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900125,
@@ -1773,7 +1755,7 @@
   "needs_review": true,
   "review_note": "borderline: Games/billiards social bar listed by the tourism board; more group-outing than gem.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900126,
@@ -1830,14 +1812,13 @@
     "url": "https://downtowntempe.com/go/rodeo-ranch"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.425457,
+  "lng": -111.939931,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: 21+ Mill Ave party bar with mechanical bull and bottle service - student/bro crowd, not a local-cherished pick.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900127,
@@ -1911,7 +1892,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900128,
@@ -1962,12 +1943,11 @@
     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.421852,
+  "lng": -111.945847,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900129,
@@ -2015,14 +1995,13 @@
     "url": "https://www.phoenixnewtimes.com/?p=40410587"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.396017,
+  "lng": -111.939559,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Far south of the zone box (south of Southern Ave).",
+  "review_note": "outside Downtown Tempe (ASU) box | borderline: Far south of the zone box (south of Southern Ave).",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900130,
@@ -2083,7 +2062,7 @@
   "needs_review": true,
   "review_note": "borderline: Mill Ave dance club with live DJ at night - student club scene; address not seen.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900131,
@@ -2140,7 +2119,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900132,
@@ -2202,7 +2181,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Sports bar by day, party/nightclub crowd at night - ASU game-day utility pick rather than a gem.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900133,
@@ -2255,11 +2234,10 @@
     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.423352,
+  "lng": -111.940078,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900134,
@@ -2322,7 +2300,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900135,
@@ -2382,11 +2360,10 @@
     "url": "https://www.phoenixnewtimes.com/location/tempe-center-for-the-arts-6475753"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.430898,
+  "lng": -111.949874,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900136,
@@ -2445,7 +2422,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900137,
@@ -2508,7 +2485,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900138,
@@ -2562,7 +2539,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: NT's write-up was mixed/ironic (nearly $2M sign); a photo-op landmark rather than a cherished spot.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900139,
@@ -2622,6 +2599,6 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  }
 ]

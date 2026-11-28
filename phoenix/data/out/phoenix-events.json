@@ -49,11 +49,10 @@
     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458634,
+  "lng": -112.068435,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900002,
@@ -101,11 +100,10 @@
     "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458624,
+  "lng": -112.067246,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900003,
@@ -160,11 +158,10 @@
     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458637,
+  "lng": -112.068569,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900004,
@@ -216,11 +213,10 @@
     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458741,
+  "lng": -112.07041,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900005,
@@ -268,11 +264,10 @@
     "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458736,
+  "lng": -112.06607,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900006,
@@ -324,7 +319,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900007,
@@ -376,7 +371,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900008,
@@ -424,13 +419,12 @@
     "url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458945,
+  "lng": -112.074437,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Snippet did not name the cafe explicitly against the address; confirm.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900009,
@@ -491,7 +485,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900010,
@@ -543,7 +537,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900011,
@@ -595,7 +589,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900012,
@@ -651,7 +645,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900013,
@@ -703,7 +697,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900014,
@@ -758,11 +752,10 @@
     "url": "https://www.phoenixnewtimes.com/arts-culture/5-great-comedy-clubs-in-phoenix-18830344/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.447203,
+  "lng": -112.074449,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900015,
@@ -816,7 +809,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-location AZ/regional brand; 4.7 on Leafly. | borderline: A Leafly user review says the store is 'going away soon' — unconfirmed.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900016,
@@ -870,7 +863,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: National MSO; the dispensary category is chain-dominated — nearest rec store to Roosevelt Row. | borderline: At Roosevelt & 7th St — eastern zone edge. Mixed reviews.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900017,
@@ -924,7 +917,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900018,
@@ -979,13 +972,12 @@
     "url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/bacanora-11579618"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.456978,
+  "lng": -112.089309,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Grand Ave corridor, just west of 7th Ave edge of Downtown.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Downtown Phoenix box — sits in Grand Ave / Roosevelt; move? | borderline: Grand Ave corridor, just west of 7th Ave edge of Downtown.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900019,
@@ -1042,11 +1034,10 @@
     "url": "https://www.theinfatuation.com/phoenix/reviews"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.455616,
+  "lng": -112.07238,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900020,
@@ -1104,11 +1095,10 @@
     "url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.45875,
+  "lng": -112.072134,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900021,
@@ -1166,7 +1156,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900022,
@@ -1220,7 +1210,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900023,
@@ -1278,7 +1268,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900024,
@@ -1348,7 +1338,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900025,
@@ -1401,11 +1391,10 @@
     "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.450301,
+  "lng": -112.073953,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900026,
@@ -1462,7 +1451,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900027,
@@ -1510,11 +1499,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458741,
+  "lng": -112.077677,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900028,
@@ -1568,7 +1556,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900029,
@@ -1619,13 +1607,12 @@
     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.459124,
+  "lng": -112.0726,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Name inferred from the website domain (phxhero.com) given in the Oct 2026 roundup snippet — confirm exact name.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900030,
@@ -1691,11 +1678,10 @@
     "url": "https://www.phoenixmag.com/2024/03/07/dining-review-huarachis-taqueria-in-phoenix"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.457299,
+  "lng": -112.073891,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900031,
@@ -1765,11 +1751,10 @@
     "url": "https://phoenixnewtimes.com/restaurants/new-downtown-phoenix-restaurant-latha-serves-flavors-from-africa-and-the-diaspora-16036792"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.449437,
+  "lng": -112.065891,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900032,
@@ -1836,11 +1821,10 @@
     "url": "https://www.phoenixnewtimes.com/location/lom-wong-13641611/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.460065,
+  "lng": -112.070862,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900033,
@@ -1894,7 +1878,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900034,
@@ -1951,13 +1935,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/new-latin-cafe-opens-on-grand-avenue-in-phoenix-meet-malegria-22166091/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.454491,
+  "lng": -112.086298,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Grand Ave & Fillmore, just west of 7th Ave edge.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Downtown Phoenix box — sits in Grand Ave / Roosevelt; move? | borderline: Grand Ave & Fillmore, just west of 7th Ave edge.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900035,
@@ -2014,11 +1997,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/matildas-opens-downtown-what-to-order-at-new-phoenix-cafe-40656334/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.457195,
+  "lng": -112.081467,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900036,
@@ -2072,7 +2054,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900037,
@@ -2126,7 +2108,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900038,
@@ -2180,7 +2162,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Named in Visit Phoenix Roosevelt Row list without description — cuisine unknown; confirm.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900039,
@@ -2233,11 +2215,10 @@
     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.449257,
+  "lng": -112.073746,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900040,
@@ -2294,7 +2275,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900041,
@@ -2356,7 +2337,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900042,
@@ -2406,11 +2387,10 @@
     "url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.45566,
+  "lng": -112.07247,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900043,
@@ -2466,7 +2446,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Cuisine inferred from BOV award (Best Shrimp Fries) and name; confirm concept.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900044,
@@ -2520,11 +2500,10 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.460006,
+  "lng": -112.075858,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900045,
@@ -2578,7 +2557,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900046,
@@ -2640,11 +2619,10 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.459039,
+  "lng": -112.071181,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900047,
@@ -2698,11 +2676,10 @@
     "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458735,
+  "lng": -112.065981,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900048,
@@ -2763,11 +2740,10 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-downtown-lunch-40698079/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458624,
+  "lng": -112.067404,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900049,
@@ -2817,11 +2793,10 @@
     "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458624,
+  "lng": -112.067291,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900050,
@@ -2884,7 +2859,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Technically Garfield, just east of the 7th St edge.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900051,
@@ -2941,11 +2916,10 @@
     "url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.448307,
+  "lng": -112.07387,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900052,
@@ -2999,7 +2973,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900053,
@@ -3051,7 +3025,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900054,
@@ -3114,7 +3088,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900055,
@@ -3171,7 +3145,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900056,
@@ -3247,7 +3221,7 @@
   "needs_review": true,
   "review_note": "chain: Multi-location live-music pub brand (a Tempe bar of the same name is referenced); earns a spot as one of CityScape's few nightly live-music rooms with 60+ taps. | borderline: Touristy CityScape location; chain.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900057,
@@ -3334,12 +3308,11 @@
     "url": "https://www.phoenixnewtimes.com/music/downtown-phoenix-concert-venue-crescent-ballroom-turns-15-40695055/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.451598,
+  "lng": -112.076486,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900058,
@@ -3407,12 +3380,11 @@
     "url": "https://feverup.com/en/phoenix/venue/the-lost-leaf"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.457817,
+  "lng": -112.067544,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900059,
@@ -3486,12 +3458,11 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458754,
+  "lng": -112.072343,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900060,
@@ -3582,12 +3553,11 @@
     "url": "https://www.phoenixnewtimes.com/music/local-bands-downtown-phoenix-venues-comerica-van-buren-10395600/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.449656,
+  "lng": -112.073883,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900061,
@@ -3662,12 +3632,11 @@
     "url": "https://www.phoenixnewtimes.com/music/best-music-venues-phoenix-arizona-20573412/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.451357,
+  "lng": -112.079028,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900062,
@@ -3734,7 +3703,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900063,
@@ -3796,7 +3765,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900064,
@@ -3858,7 +3827,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900065,
@@ -3924,12 +3893,11 @@
     "url": "https://imbibemagazine.com/where-to-drink-in-phoenix/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.447092,
+  "lng": -112.073854,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900066,
@@ -3990,12 +3958,11 @@
     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.447208,
+  "lng": -112.07372,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900067,
@@ -4065,14 +4032,13 @@
     "url": "https://www.phoenixnewtimes.com/music/a-field-guide-to-the-valleys-latin-dance-clubs-11376063"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.455645,
+  "lng": -112.073893,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Status in late 2026 not independently confirmed; Salsa Vida lists 2026 Saturday dates.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900068,
@@ -4135,7 +4101,7 @@
   "needs_review": true,
   "review_note": "borderline: Older NT guide; current status not confirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900069,
@@ -4199,7 +4165,7 @@
   "needs_review": true,
   "review_note": "borderline: Only 2022 source; status unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900070,
@@ -4257,12 +4223,11 @@
     "url": "https://www.phoenixnewtimes.com/opinion/phoenix-new-times-best-bars-party-invitation-40709236/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.452985,
+  "lng": -112.069902,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900071,
@@ -4328,7 +4293,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900072,
@@ -4387,7 +4352,7 @@
   "needs_review": true,
   "review_note": "chain: Multi-city mezcal/agave bar brand; included because it anchors the Roosevelt Row bar crawl per Visit Phoenix and PNT Top 100. | borderline: Chain; touristy-leaning.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900073,
@@ -4448,14 +4413,13 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/best-bar-theme-nights-40701798/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.456168,
+  "lng": -112.082516,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: On the 7th Ave west edge of the Downtown box.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900074,
@@ -4521,7 +4485,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900075,
@@ -4586,7 +4550,7 @@
   "needs_review": true,
   "review_note": "borderline: Reported to occupy the former SideBar space; exact address not shown in sources seen — confirm it sits inside the Downtown box (7th Ave edge).",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900076,
@@ -4658,14 +4622,13 @@
     "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.446784,
+  "lng": -112.073858,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: also cited for Warehouse District — zone settled by the geocode box check",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900077,
@@ -4726,7 +4689,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900078,
@@ -4778,14 +4741,13 @@
     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.447208,
+  "lng": -112.07372,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Only 2022 source seen; status unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900079,
@@ -4844,14 +4806,13 @@
     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.448194,
+  "lng": -112.073731,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Source is 2022; confirm still operating at CityScape.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900080,
@@ -4913,7 +4874,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900081,
@@ -4978,12 +4939,11 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.456785,
+  "lng": -112.071194,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900082,
@@ -5044,7 +5004,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900083,
@@ -5116,7 +5076,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900084,
@@ -5188,7 +5148,7 @@
   "needs_review": true,
   "review_note": "borderline: PNT reported it opening on Roosevelt Row; the 'opens' headline seen may refer to it — confirm status.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900085,
@@ -5243,7 +5203,7 @@
   "needs_review": true,
   "review_note": "borderline: Named in Visit Phoenix list only; status/type unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900086,
@@ -5304,7 +5264,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900087,
@@ -5373,7 +5333,7 @@
   "needs_review": true,
   "review_note": "borderline: Newest source is 2017; current status and address unverified — local model must confirm.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900088,
@@ -5435,7 +5395,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900089,
@@ -5498,7 +5458,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900090,
@@ -5555,7 +5515,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Only the Visit Phoenix Suns Game Day Guide page title was seen; venue facts not extracted.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900091,
@@ -5609,7 +5569,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Address not seen; believed near the McDowell Rd edge (Downtown/Midtown boundary) — verify.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900092,
@@ -5664,7 +5624,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900093,
@@ -5723,7 +5683,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900094,
@@ -5778,7 +5738,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900095,
@@ -5835,7 +5795,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Attribution came via a PNT guide referenced in the mural search; confirm placement.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900096,
@@ -5890,7 +5850,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900097,
@@ -5942,7 +5902,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900098,
@@ -5999,11 +5959,10 @@
     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.421886,
+  "lng": -111.942711,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900099,
@@ -6060,13 +6019,12 @@
     "url": "https://www.statepress.com/article/2007/04/tempe-improv-adds-second-stage-to-venue"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.422097,
+  "lng": -111.925789,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Near University & Rural - eastern edge of zone.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900100,
@@ -6124,7 +6082,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-location board-game cafe brand; earns a spot as Mill Ave's only big board-game library with coffee + booze - a non-club night option.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900101,
@@ -6178,11 +6136,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.421862,
+  "lng": -111.950979,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900102,
@@ -6236,11 +6193,10 @@
     "url": "https://www.phoenixnewtimes.com/location/caffe-boa-6482604/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.426592,
+  "lng": -111.940071,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900103,
@@ -6302,11 +6258,10 @@
     "url": "https://mouthbysouthwest.com/2016/03/15/now-open-cornish-pasty-co-in-downtown-tempe"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.426187,
+  "lng": -111.939931,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900104,
@@ -6365,7 +6320,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Fox Restaurant Concepts multi-location brand; kept only as the large patio/games anchor of the Farmer Arts area per Tempe Tourism. | borderline: Chain; include only if map needs a big-group patio option.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900105,
@@ -6419,7 +6374,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900106,
@@ -6469,11 +6424,10 @@
     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.426366,
+  "lng": -111.940069,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900107,
@@ -6530,11 +6484,10 @@
     "url": "https://www.phoenixmag.com/?p=148280"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.422684,
+  "lng": -111.940068,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900108,
@@ -6592,13 +6545,12 @@
     "url": "https://www.phoenixnewtimes.com/restaurants/house-of-tricks-in-tempe-happy-hour-report-card-7798439"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.423264,
+  "lng": -111.937901,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: One Airbnb (HK) listing marks it permanently closed; OpenTable and others show it operating - status needs verification.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900109,
@@ -6654,7 +6606,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: New 2025 Mill Ave concept with a cheeky theme - novelty; status/quality still settling.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900110,
@@ -6704,11 +6656,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-tempe-arizona-11402625/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.421855,
+  "lng": -111.947354,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900111,
@@ -6771,13 +6722,12 @@
     "url": "https://fourpeaks.com/8th-street-pub"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.419444,
+  "lng": -111.917372,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: 1340 E. 8th St is ~1/2 mile east of ASU, slightly beyond Rural Rd edge.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Downtown Tempe (ASU) box | borderline: 1340 E. 8th St is ~1/2 mile east of ASU, slightly beyond Rural Rd edge.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900112,
@@ -6840,11 +6790,10 @@
     "url": "https://downtowntempe.com/do/stephen-ashbrook-live-on-mill"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.422801,
+  "lng": -111.94007,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900113,
@@ -6908,12 +6857,11 @@
     "url": "https://www.phoenixnewtimes.com/?p=40409035"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.436958,
+  "lng": -111.943311,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900114,
@@ -6972,7 +6920,7 @@
   "needs_review": true,
   "review_note": "borderline: On University Dr west of SR 143 (industrial area) - at or beyond the Priest Dr west edge; current status not confirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900115,
@@ -7044,14 +6992,13 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2024/nightlife/best-place-to-see-a-punk-show-20218135"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.392818,
+  "lng": -111.940121,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: 29 W. Southern Ave. is south of Apache Blvd, outside the zone box; included as the essential Tempe music room.",
+  "review_note": "outside Downtown Tempe (ASU) box | borderline: 29 W. Southern Ave. is south of Apache Blvd, outside the zone box; included as the essential Tempe music room.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900116,
@@ -7109,7 +7056,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900117,
@@ -7180,7 +7127,7 @@
   "needs_review": true,
   "review_note": "borderline: Older NT guide; current status not confirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900118,
@@ -7242,12 +7189,11 @@
     "url": "https://www.phoenixmag.com/?p=148280"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.421197,
+  "lng": -111.942444,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900119,
@@ -7311,7 +7257,7 @@
   "needs_review": true,
   "review_note": "borderline: Older NT guide; current status not confirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900120,
@@ -7369,7 +7315,7 @@
   "needs_review": true,
   "review_note": "borderline: Next door to Yucca Tap Room (Southern Ave) - outside zone; mentioned in a sponsored New Times piece.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900121,
@@ -7424,12 +7370,11 @@
     "url": "https://www.airbnb.com/things-to-do/places/45cf7b66-8cdb-4f8d-bd14-f77a0554d6e7"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.42346,
+  "lng": -111.940078,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900122,
@@ -7477,12 +7422,11 @@
     "url": "https://www.phoenixnewtimes.com/?p=40587287"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.426386,
+  "lng": -111.939932,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900123,
@@ -7537,14 +7481,13 @@
     "url": "https://lv.foursquare.com/michaelw4846893/list/mustvisit-bars-in-tempe"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.414716,
+  "lng": -111.911654,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: East of Rural Rd on Apache - outside zone; cited only by a Foursquare user list.",
+  "review_note": "outside Downtown Tempe (ASU) box | borderline: East of Rural Rd on Apache - outside zone; cited only by a Foursquare user list.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900124,
@@ -7604,14 +7547,13 @@
     "url": "https://www.aol.com/news/went-every-single-bar-mill-130021199.html"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.424242,
+  "lng": -111.939923,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Older NT guide; current status not confirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900125,
@@ -7666,7 +7608,7 @@
   "needs_review": true,
   "review_note": "borderline: Games/billiards social bar listed by the tourism board; more group-outing than gem.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900126,
@@ -7723,14 +7665,13 @@
     "url": "https://downtowntempe.com/go/rodeo-ranch"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.425457,
+  "lng": -111.939931,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: 21+ Mill Ave party bar with mechanical bull and bottle service - student/bro crowd, not a local-cherished pick.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900127,
@@ -7804,7 +7745,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900128,
@@ -7855,12 +7796,11 @@
     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.421852,
+  "lng": -111.945847,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900129,
@@ -7908,14 +7848,13 @@
     "url": "https://www.phoenixnewtimes.com/?p=40410587"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.396017,
+  "lng": -111.939559,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Far south of the zone box (south of Southern Ave).",
+  "review_note": "outside Downtown Tempe (ASU) box | borderline: Far south of the zone box (south of Southern Ave).",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900130,
@@ -7976,7 +7915,7 @@
   "needs_review": true,
   "review_note": "borderline: Mill Ave dance club with live DJ at night - student club scene; address not seen.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900131,
@@ -8033,7 +7972,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900132,
@@ -8095,7 +8034,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Sports bar by day, party/nightclub crowd at night - ASU game-day utility pick rather than a gem.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900133,
@@ -8148,11 +8087,10 @@
     "url": "https://www.phoenixnewtimes.com/restaurants/best-restaurants-in-downtown-tempe-an-all-day-guide-11267096"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.423352,
+  "lng": -111.940078,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900134,
@@ -8215,7 +8153,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900135,
@@ -8275,11 +8213,10 @@
     "url": "https://www.phoenixnewtimes.com/location/tempe-center-for-the-arts-6475753"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.430898,
+  "lng": -111.949874,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900136,
@@ -8338,7 +8275,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900137,
@@ -8401,7 +8338,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900138,
@@ -8455,7 +8392,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: NT's write-up was mixed/ironic (nearly $2M sign); a photo-op landmark rather than a cherished spot.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900139,
@@ -8515,7 +8452,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900140,
@@ -8571,7 +8508,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Catlin Court in Downtown Glendale, outside the zone box. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900141,
@@ -8627,7 +8564,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: The post lists it at Westgate, but I saw no address and no current status. The same post lists Gordon Biersch, which has since closed, so the post may be stale. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900142,
@@ -8683,7 +8620,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Utah-based multi-state fast-casual chain. Included as a quick, cheap pre-game bite. Standout status is weak. | borderline: Weak standout case. Drop it if the chain bar is strict. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900143,
@@ -8748,7 +8685,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: National breakfast chain, included only for its game-day role: guides cite it as the pre-tailgate breakfast stop. | borderline: Generic chain, kept for its game-day function. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900144,
@@ -8810,13 +8747,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/dining-guide-best-restaurants-in-old-towne-glendale-11268625/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.538501,
+  "lng": -112.182714,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Historic Downtown Glendale, about 6 mi east of the stadium and outside the zone box. Experience Glendale suggests Downtown Glendale as a relaxed pre-kickoff stop. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Glendale / Westgate (game day) box | borderline: Historic Downtown Glendale, about 6 mi east of the stadium and outside the zone box. Experience Glendale suggests Downtown Glendale as a relaxed pre-kickoff stop. | Glendale Q&A pass",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900145,
@@ -8867,13 +8803,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533718,
+  "lng": -112.262092,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-state crawfish chain. Standout as the zone's only seafood-boil option, and named in New Times' Westgate and walking-distance guides. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900146,
@@ -8937,7 +8872,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Regional multi-location Japanese chain. Included because New Times names it in its Westgate guide. Standout status is borderline. | borderline: I did not verify whether Kabuki has more than 5 locations or any outside Arizona. Set chain to false if it is AZ-only. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900147,
@@ -8991,13 +8926,12 @@
     "url": "https://www.phoenixmag.com/?p=122630"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.538511,
+  "lng": -112.183802,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Historic Downtown Glendale, outside the zone box. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Glendale / Westgate (game day) box | borderline: Historic Downtown Glendale, outside the zone box. | Glendale Q&A pass",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900148,
@@ -9053,7 +8987,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900149,
@@ -9109,7 +9043,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Only one non-critic source cites it, and its current status is unverified. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900150,
@@ -9164,13 +9098,12 @@
     "url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.534443,
+  "lng": -112.261354,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: The same suite (C103) is also listed for Opa Life Greek Cafe. One of them may have replaced the other. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900151,
@@ -9229,13 +9162,12 @@
     "url": "https://ktar.com/arizona-restaurant-news/mensho-ramen-westgate"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.534446,
+  "lng": -112.26116,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Tokyo-based ramen brand with international locations (third Valley store). Standout for serious ramen in a district dominated by bar-and-grill chains. | borderline: A MapQuest listing showed 'Closed' with a Nov 2025 review (unverified). Confirm status. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900152,
@@ -9293,13 +9225,12 @@
     "url": "https://whatnow.com/?p=169677"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.537304,
+  "lng": -112.261532,
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900153,
@@ -9350,13 +9281,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.534443,
+  "lng": -112.261354,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Its address conflicts with Manna Korean BBQ (same suite), so it may have closed or moved. Verify. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900154,
@@ -9418,13 +9348,12 @@
     "url": "https://westgateaz.com/?p=7378"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533718,
+  "lng": -112.262092,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Status conflict. Enprimeur Club, MapQuest and Restaurantji list it as closed, but a What Now article (Buckeye expansion, spring 2026) still names a Glendale location. Verify. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900155,
@@ -9478,7 +9407,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Catlin Court Historic District in Downtown Glendale, outside the zone box. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900156,
@@ -9542,7 +9471,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Las Vegas-based national chain, and its first Arizona location. Included as a spectacle and group-celebration spot, not for its food. | borderline: Touristy by design. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900157,
@@ -9603,13 +9532,12 @@
     "url": "https://westgateaz.com/food-fun/dining-directory/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533512,
+  "lng": -112.260475,
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900158,
@@ -9683,14 +9611,13 @@
     "url": "https://experienceglendaleaz.com/blog/post/the-ultimate-arizona-cardinals-game-day-weekend-sports-dining-entertainment-guide"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.530414,
+  "lng": -112.258228,
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900159,
@@ -9752,14 +9679,13 @@
     "url": "https://www.airbnb.com/things-to-do/places/360757"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.536689,
+  "lng": -112.344095,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: About 4 mi west of the stadium on Glendale Ave, outside the zone box. Only an event listing and a user review cite it, with no critic. | Glendale Q&A pass",
+  "review_note": "outside Glendale / Westgate (game day) box | borderline: About 4 mi west of the stadium on Glendale Ave, outside the zone box. Only an event listing and a user review cite it, with no critic. | Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900160,
@@ -9829,14 +9755,13 @@
     "url": "https://yourvalley.net/glendale-independent/stories/glendale-music-venue-fills-weekend-with-music,512095"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.6393,
+  "lng": -112.186402,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Well outside the zone: north Glendale at Bell Rd and 59th Ave, about 8+ mi from the stadium. Its status after the 2024 reopening is unverified. Include only if the map has a wider West Valley music layer. | Glendale Q&A pass",
+  "review_note": "outside Glendale / Westgate (game day) box | borderline: Well outside the zone: north Glendale at Bell Rd and 59th Ave, about 8+ mi from the stadium. Its status after the 2024 reopening is unverified. Include only if the map has a wider West Valley music layer. | Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900161,
@@ -9909,7 +9834,7 @@
   "needs_review": true,
   "review_note": "chain: Borderline-standout chain. It is included because several game-day guides name it as the late-night spot and the fallback when Yard House is full on game day. | borderline: A generic chain. Keep it only if the map wants a late-night post-game option. | Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900162,
@@ -9976,14 +9901,13 @@
     "url": "https://westgateaz.com/tenant/carousel-arcade-bar"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533512,
+  "lng": -112.260475,
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900163,
@@ -10059,7 +9983,7 @@
   "needs_review": true,
   "review_note": "borderline: At Northern Ave and 91st Ave, slightly east of the 101 and about 1–2 mi south of Westgate. The event schedule comes from sponsored content. | Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900164,
@@ -10121,14 +10045,13 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533512,
+  "lng": -112.260475,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: OpenTable reviews are mixed (about 3.4–3.7). A Tripleseat page gives a different address (9375 W Entertainment Blvd). | Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900165,
@@ -10185,13 +10108,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/best-phoenix-bars-and-restaurants-to-watch-world-cup-40673148/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533512,
+  "lng": -112.260475,
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900166,
@@ -10259,7 +10181,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-state chain, and its first Arizona location. Standout as a pickleball emporium: 11 courts, indoor and outdoor games, and bars next to the stadium. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900167,
@@ -10314,13 +10236,12 @@
     "url": "https://www.crookedpint.com/?p=22023"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.522991,
+  "lng": -112.27232,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-state chain inside the Holiday Inn by the 101. Not clearly standout. It is a pre/post-game option west of the freeway. | borderline: Cited only by its own marketing ('Best Sports Bar & Burger Restaurant in Glendale') plus listings. Weak curator signal. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900168,
@@ -10389,7 +10310,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: It was slated to soft open Oct 5, 2026 in the former Flanker space. I could not confirm that it actually opened. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900169,
@@ -10456,7 +10377,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900170,
@@ -10520,13 +10441,12 @@
     "url": "https://westgateaz.com/tenant/thirsty-lion/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533512,
+  "lng": -112.260475,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-state gastropub chain. This is its largest Arizona location: two stories, about 12,650 sq ft for up to 515 guests, plus a covered rooftop bar of about 3,983 sq ft for 200, close to the stadium. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900171,
@@ -10583,13 +10503,12 @@
     "url": "https://www.abc15.com/entertainment/events/first-look-topgolf-preparing-to-open-in-glendale"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.522981,
+  "lng": -112.27232,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: National chain, included as the Loop 101 corridor's main group-activity venue, across the freeway from the stadium (ABC15). | borderline: Just west of Loop 101 (101 and Bethany Home Rd). Inside the corridor, but outside Westgate proper. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900172,
@@ -10656,13 +10575,12 @@
     "url": "https://visitglendale.com/blog/post/top-restaurants-in-the-west-valley-near-spring-training-ballparks/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.534343,
+  "lng": -112.260509,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Standout chain: 100+ beers on tap (MapQuest company copy; another listing says 130 tap handles). Every game-day guide names it, and it won New Times Best Sports Bar, West Valley (2010). | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900173,
@@ -10729,7 +10647,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Touristy, but it is the district's photo-op centerpiece. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900174,
@@ -10790,7 +10708,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Search snippet named it the departure point for free First Friday shuttles; no direct museum listing was retrieved.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900175,
@@ -10849,7 +10767,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Atly's 'Midtown' bounds are loose — confirm location inside box.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900176,
@@ -10901,7 +10819,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900177,
@@ -10953,7 +10871,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900178,
@@ -11001,13 +10919,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.50016,
+  "lng": -112.07384,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: North of Indian School — just outside box.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: North of Indian School — just outside box.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900179,
@@ -11055,11 +10972,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.46593,
+  "lng": -112.07385,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "needs_review": true,
+  "review_note": "outside Midtown Phoenix box — sits in Downtown Phoenix; move?",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900180,
@@ -11111,7 +11029,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900181,
@@ -11162,13 +11080,12 @@
     "url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.505868,
+  "lng": -112.073687,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: North of Indian School Rd — outside Midtown box.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: North of Indian School Rd — outside Midtown box.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900182,
@@ -11222,7 +11139,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: National MSO; ~2,900 reviews averaging 4.6, 14 stations — the high-volume Midtown option.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900183,
@@ -11274,7 +11191,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900184,
@@ -11324,13 +11241,12 @@
     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.480198,
+  "lng": -112.074387,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: 2023 source; status unverified.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900185,
@@ -11386,7 +11302,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Coronado neighbourhood, east of 7th St.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900186,
@@ -11443,11 +11359,10 @@
     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.484116,
+  "lng": -112.073846,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900187,
@@ -11514,11 +11429,10 @@
     "url": "https://www.arizonafoothillsmagazine.com/taste/?p=30328"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.476976,
+  "lng": -112.073705,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900188,
@@ -11568,11 +11482,10 @@
     "url": "https://www.axios.com/local/phoenix/2025/04/01/hopes-brunch-house-restaurant-phoenix"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.475525,
+  "lng": -112.07384,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900189,
@@ -11622,13 +11535,12 @@
     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.47957,
+  "lng": -112.073707,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: 2023 source; status unverified.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900190,
@@ -11689,7 +11601,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900191,
@@ -11743,7 +11655,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900192,
@@ -11793,13 +11705,12 @@
     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.494793,
+  "lng": -112.059549,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: East of 7th St on Indian School — outside the box edge.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: East of 7th St on Indian School — outside the box edge.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900193,
@@ -11853,7 +11764,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900194,
@@ -11903,11 +11814,10 @@
     "url": "https://www.axios.com/local/phoenix/2024/03/12/vayals-indian-kitchen-review"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.480285,
+  "lng": -112.080866,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900195,
@@ -11961,7 +11871,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900196,
@@ -12018,14 +11928,13 @@
     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.48409,
+  "lng": -112.073846,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: 2023 source; status unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900197,
@@ -12090,12 +11999,11 @@
     "url": "https://www.phoenixnewtimes.com/location/kobalt-6480764"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.48409,
+  "lng": -112.073846,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900198,
@@ -12143,11 +12051,10 @@
     "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.493157,
+  "lng": -111.929593,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900199,
@@ -12195,11 +12102,10 @@
     "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.495629,
+  "lng": -111.928996,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900200,
@@ -12247,11 +12153,10 @@
     "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.493053,
+  "lng": -111.928806,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900201,
@@ -12303,7 +12208,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900202,
@@ -12363,11 +12268,10 @@
     "url": "https://experiencescottsdale.com/stories/post/how-to-artwalk"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.48968,
+  "lng": -111.928283,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900203,
@@ -12422,11 +12326,10 @@
     "url": "https://scottsdalearts.org/our-story/news-press/posts/2026-nr-mark-plus-making/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.49138,
+  "lng": -111.923188,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900204,
@@ -12480,11 +12383,10 @@
     "url": "https://westernspirit.org/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.492497,
+  "lng": -111.928343,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900205,
@@ -12532,11 +12434,10 @@
     "url": "https://www.experiencescottsdale.com/event/scottsdale-artwalk/362957/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.495899,
+  "lng": -111.928991,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900206,
@@ -12592,7 +12493,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900207,
@@ -12648,7 +12549,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900208,
@@ -12703,7 +12604,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900209,
@@ -12755,7 +12656,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900210,
@@ -12813,7 +12714,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900211,
@@ -12874,11 +12775,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/citizen-public-house-chef-to-open-scottsdale-restaurant-at-piccolo-virtu-18127137/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.493186,
+  "lng": -111.925451,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900212,
@@ -12934,7 +12834,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Citation weak: described in a search summary whose exact source page among the OpenTable/Old Town results is uncertain - re-verify.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900213,
@@ -12988,11 +12888,10 @@
     "url": "https://www.yahoo.com/lifestyle/where-eat-old-town-scottsdale-120059150.html"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.493919,
+  "lng": -111.931669,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900214,
@@ -13049,7 +12948,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900215,
@@ -13115,11 +13014,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.498198,
+  "lng": -111.927987,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900216,
@@ -13180,7 +13078,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900217,
@@ -13236,7 +13134,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Brand-new (Nov 2026) glam steakhouse; may skew touristy — no review yet.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900218,
@@ -13288,11 +13186,10 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2025/food-and-drink/best-restaurant-22738263/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.499375,
+  "lng": -111.927424,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900219,
@@ -13359,11 +13256,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/the-scottsdale-restaurant-bringing-arizona-food-and-wine-to-the-world-9244340/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.49821,
+  "lng": -111.927563,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900220,
@@ -13417,7 +13313,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900221,
@@ -13468,11 +13364,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.497866,
+  "lng": -111.925892,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900222,
@@ -13529,11 +13424,10 @@
     "url": "https://theinfatuation.com/scottsdale/guides/best-restaurants-scottsdale"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.49139,
+  "lng": -111.924037,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900223,
@@ -13599,13 +13493,12 @@
     "url": "https://www.phoenixnewtimes.com/?p=40592834"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.493068,
+  "lng": -111.927589,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: A 2025 OpenTable review notes an ownership change and no alcohol service at that time.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900224,
@@ -13664,11 +13557,10 @@
     "url": "https://www.phoenixnewtimes.com/?p=40527122"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.491838,
+  "lng": -111.92448,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900225,
@@ -13722,13 +13614,12 @@
     "url": "https://wanderlog.com/place/details/1239422"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.491902,
+  "lng": -111.926039,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Multiple closures/reopenings (2016 closure, later reopening under Mark Shugrue) - current status unverified.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900226,
@@ -13789,7 +13680,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900227,
@@ -13847,11 +13738,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/best-restaurants-in-scottsdale-11394057/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.493134,
+  "lng": -111.931395,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900228,
@@ -13907,7 +13797,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Citation weak (search-summary attribution uncertain). Gio Osso's concepts have moved (Beginner's Luck now occupies the old Piccolo Virtu space; Osso's fine dining is in the Bespoke Inn) - verify current address/status.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900229,
@@ -13972,7 +13862,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900230,
@@ -14028,7 +13918,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: New in the former Drunk Munk space - unproven.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900231,
@@ -14084,7 +13974,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Classic but tourist-heavy.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900232,
@@ -14143,7 +14033,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Parisian-style cafe brand; touristy-chic; chain status not confirmed in sources seen.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900233,
@@ -14209,7 +14099,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Location in flux - city approved move to City Hall lot; confirm current site.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900234,
@@ -14271,7 +14161,7 @@
   "needs_review": true,
   "review_note": "borderline: Only an older 'now open' report seen - current status unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900235,
@@ -14337,7 +14227,7 @@
   "needs_review": true,
   "review_note": "chain: Multi-city country bar brand; kept as one of only a few Old Town live-country stages. | borderline: Celebrity-branded chain in the club corridor - touristy.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900236,
@@ -14404,14 +14294,13 @@
     "url": "https://www.jazznearyou.com/usa/venue/kazimierz-world-wine-bar"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.499375,
+  "lng": -111.927424,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Newest confirmation of programming is 2018-2019 - current status needs checking.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900237,
@@ -14476,7 +14365,7 @@
   "needs_review": true,
   "review_note": "borderline: Themed newer country bar - check it holds up.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900238,
@@ -14543,7 +14432,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900239,
@@ -14609,12 +14498,11 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/the-10-best-bars-in-scottsdale-arizona-20150365/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.493071,
+  "lng": -111.925395,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900240,
@@ -14680,7 +14568,7 @@
   "needs_review": true,
   "review_note": "borderline: Old Town club; the house-music pick among the clubs but still club-district.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900241,
@@ -14747,7 +14635,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900242,
@@ -14800,7 +14688,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900243,
@@ -14859,7 +14747,7 @@
   "needs_review": true,
   "review_note": "borderline: Entertainment District bro-bar/club; chain status not verified in sources.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900244,
@@ -14926,7 +14814,7 @@
   "needs_review": true,
   "review_note": "borderline: Older NT guide; status unconfirmed; Entertainment District club may skew touristy.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900245,
@@ -14996,7 +14884,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900246,
@@ -15055,7 +14943,7 @@
   "needs_review": true,
   "review_note": "borderline: VIP bottle-service lounge - touristy.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900247,
@@ -15122,7 +15010,7 @@
   "needs_review": true,
   "review_note": "borderline: Older NT guide; status unconfirmed; Saddlebag Trail party bar, touristy lean.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900248,
@@ -15184,7 +15072,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900249,
@@ -15244,7 +15132,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900250,
@@ -15313,7 +15201,7 @@
   "needs_review": true,
   "review_note": "borderline: Entertainment District bottle-service club - touristy club scene, but books real live shows.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900251,
@@ -15368,7 +15256,7 @@
   "needs_review": true,
   "review_note": "borderline: Entertainment District party bar - touristy.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900252,
@@ -15430,7 +15318,7 @@
   "needs_review": true,
   "review_note": "borderline: Described as an Old Town speakeasy but OpenTable files it under Central Scottsdale - location uncertain.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900253,
@@ -15496,7 +15384,7 @@
   "needs_review": true,
   "review_note": "borderline: Vegas-style pool dayclub - bachelorette/tourist magnet.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900254,
@@ -15559,7 +15447,7 @@
   "needs_review": true,
   "review_note": "borderline: Newer Entertainment District bar - dive-styled but in the club corridor.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900255,
@@ -15620,7 +15508,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900256,
@@ -15679,7 +15567,7 @@
   "needs_review": true,
   "review_note": "borderline: Older NT guide; status unconfirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900257,
@@ -15748,7 +15636,7 @@
   "needs_review": true,
   "review_note": "borderline: South Beach-themed Entertainment District club - touristy bro-club.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900258,
@@ -15807,7 +15695,7 @@
   "needs_review": true,
   "review_note": "borderline: Experience Scottsdale says it sits away from the busy centre - may be outside the Old Town box; address not seen.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900259,
@@ -15866,7 +15754,7 @@
   "needs_review": true,
   "review_note": "borderline: One of Old Town's largest indoor/outdoor party bars - bro scene.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900260,
@@ -15927,7 +15815,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Cited only via a Foursquare user list.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900261,
@@ -15983,7 +15871,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900262,
@@ -16043,7 +15931,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: New hotel rooftop (AC Scottsdale Old Town) - unproven.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900263,
@@ -16098,7 +15986,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900264,
@@ -16152,7 +16040,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Moved to Grant Street Studios in 2014 per older source; current status unverified.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900265,
@@ -16211,11 +16099,10 @@
     "url": "https://dtphx.org/go/warehouse-215"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.441077,
+  "lng": -112.070971,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900266,
@@ -16273,13 +16160,12 @@
     "url": "https://www.toasttab.com/local/order/the-larry-515-e-grant-st-100/r-2cc9b61a-3626-49c8-8a6b-d1631718a286"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.440868,
+  "lng": -112.067241,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Current status unverified (sister Kaizen closed 2024).",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900267,
@@ -16337,11 +16223,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-bar-and-pizzeria-coming-to-warehouse-district-40653374/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.443974,
+  "lng": -112.069857,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900268,
@@ -16391,11 +16276,10 @@
     "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.445362,
+  "lng": -112.076308,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900269,
@@ -16456,12 +16340,11 @@
     "url": "https://www.songkick.com/venues/2156054-last-exit-live"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.440762,
+  "lng": -112.073707,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900270,
@@ -16524,12 +16407,11 @@
     "url": "https://developer.songkick.com/venues/1021161-pressroom"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.446001,
+  "lng": -112.079435,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900271,
@@ -16587,14 +16469,13 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-bar-and-pizzeria-coming-to-warehouse-district-40653374/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.443974,
+  "lng": -112.069857,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Opening confirmed only indirectly via the Oct 2026 pizzeria listing.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900272,
@@ -16660,12 +16541,11 @@
     "url": "https://www.visitphoenix.com/stories/post/the-warehouse-district/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.442929,
+  "lng": -112.07372,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900273,
@@ -16724,7 +16604,7 @@
   "needs_review": true,
   "review_note": "borderline: Source (2019) calls it a renovated warehouse on Washington St — may sit north of Jefferson; status unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900274,
@@ -16776,13 +16656,12 @@
     "url": "https://www.yellowpages.com/warehouse-district-phoenix-az/restaurants"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.442231,
+  "lng": -112.066118,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Only a directory listing seen; needs curator confirmation.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  }
 ]

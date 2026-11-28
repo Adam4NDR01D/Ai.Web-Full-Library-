@@ -58,7 +58,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Search snippet named it the departure point for free First Friday shuttles; no direct museum listing was retrieved.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900175,
@@ -117,7 +117,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Atly's 'Midtown' bounds are loose — confirm location inside box.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900176,
@@ -169,7 +169,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900177,
@@ -221,7 +221,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900178,
@@ -269,13 +269,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.50016,
+  "lng": -112.07384,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: North of Indian School — just outside box.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: North of Indian School — just outside box.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900179,
@@ -323,11 +322,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/best-coffee-shops-in-phoenix-19761165/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.46593,
+  "lng": -112.07385,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "needs_review": true,
+  "review_note": "outside Midtown Phoenix box — sits in Downtown Phoenix; move?",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900180,
@@ -379,7 +379,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900181,
@@ -430,13 +430,12 @@
     "url": "https://www.phoenixnewtimes.com/arts-culture/the-torch-theatre-opens-in-central-phoenix-6558094/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.505868,
+  "lng": -112.073687,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: North of Indian School Rd — outside Midtown box.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: North of Indian School Rd — outside Midtown box.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900182,
@@ -490,7 +489,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: National MSO; ~2,900 reviews averaging 4.6, 14 stations — the high-volume Midtown option.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900183,
@@ -542,7 +541,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900184,
@@ -592,13 +591,12 @@
     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.480198,
+  "lng": -112.074387,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: 2023 source; status unverified.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900185,
@@ -654,7 +652,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Coronado neighbourhood, east of 7th St.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900186,
@@ -711,11 +709,10 @@
     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.484116,
+  "lng": -112.073846,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900187,
@@ -782,11 +779,10 @@
     "url": "https://www.arizonafoothillsmagazine.com/taste/?p=30328"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.476976,
+  "lng": -112.073705,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900188,
@@ -836,11 +832,10 @@
     "url": "https://www.axios.com/local/phoenix/2025/04/01/hopes-brunch-house-restaurant-phoenix"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.475525,
+  "lng": -112.07384,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900189,
@@ -890,13 +885,12 @@
     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.47957,
+  "lng": -112.073707,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: 2023 source; status unverified.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900190,
@@ -957,7 +951,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900191,
@@ -1011,7 +1005,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900192,
@@ -1061,13 +1055,12 @@
     "url": "https://www.theinfatuation.com/phoenix/neighborhoods/midtown"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.494793,
+  "lng": -112.059549,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: East of 7th St on Indian School — outside the box edge.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Midtown Phoenix box — sits in Uptown / Melrose; move? | borderline: East of 7th St on Indian School — outside the box edge.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900193,
@@ -1121,7 +1114,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900194,
@@ -1171,11 +1164,10 @@
     "url": "https://www.axios.com/local/phoenix/2024/03/12/vayals-indian-kitchen-review"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.480285,
+  "lng": -112.080866,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900195,
@@ -1229,7 +1221,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900196,
@@ -1286,14 +1278,13 @@
     "url": "https://www.phoenixmag.com/2023/09/12/3-new-dining-destinations-at-park-central-in-midtown/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.48409,
+  "lng": -112.073846,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: 2023 source; status unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900197,
@@ -1358,11 +1349,10 @@
     "url": "https://www.phoenixnewtimes.com/location/kobalt-6480764"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.48409,
+  "lng": -112.073846,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  }
 ]

@@ -1,4 +1,4 @@
-# hyperlo.ca / PHX — Phoenix metro hyperlocal curation
+# hyperlo.ca/PHX/curation — Phoenix metro hyperlocal curation
 
 The DWNTWN.LA curation template, pointed at the Phoenix metro. **The taste is unchanged.** The runner passes
 Drive `Project Status/curation/TASTE.md` (CURATED VENUES PROMPT v3) to the model verbatim, then a short
@@ -18,6 +18,7 @@ cd phoenix
 # review proposals/<zone>-<date>.md, put an x in "approve" for the rows you want, then per file:
 node tools/approve-zone.js proposals/downtown-phoenix-<date>.md
 python3 tools/to-dwntwn.py           # approved seed → data/out/<zone>.json (DWNTWN.LA format, Census-geocoded)
+python3 tools/publish-phx.py         # rows with coordinates → ../data/events.json (the /PHX map reads this)
 ```
 
 Needs: Ollama running with `qwen3:30b-a3b` (fallback `qwen2.5:14b`), Node 18+, Python 3. TASTE.md is
@@ -59,12 +60,17 @@ candidates as unverified DWNTWN.LA rows (`status: auto`, `hours_vary`, `holiday_
 - Every factual field must quote the fetched page verbatim or it is dropped (TASTE.md hard rules 1–2,
   enforced in code).
 
-## Where this should live
+## Where this lives
 
-This folder sits on the session branch of `Ai.Web-Full-Library-`, the only branch this run could push to.
-Its natural home is `hyperlo.ca/PHX/` (next to `/SF` and the `la-metro` `/LA`). Copy it across, or ask
-Claude to port it. The frontend (`PHX/index.html` from `engine/build-view.js`) is a separate step once the
-rows are approved.
+`hyperlo.ca/PHX/` is the map, built from the dwntwn.la engine:
+`node <dwntwn-la>/engine/build-view.js <dwntwn-la>/index.html PHX/view.json PHX`, with `scope: phx`.
+`PHX/curation/` is this pipeline. The map is unlisted (`noindex` + `robots.txt`). The first copy of this
+work is on the `Ai.Web-Full-Library-` session branch. This folder is now the one to edit.
+
+**Preview map (2026-11-28):** `PHX/data/events.json` holds the 123 candidates that already geocode, as
+**unverified** rows (`status: auto`). The other 151 have no street address yet; they stay in
+`data/out/` with `needs_geocode` until GroundControl quotes an address from each venue's own page. Re-run
+`to-dwntwn.py` and then `publish-phx.py` after each approval round.
 
 ## Status — 2026-11-27 (first pass, Claude research)
 

@@ -51,7 +51,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Moved to Grant Street Studios in 2014 per older source; current status unverified.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900265,
@@ -110,11 +110,10 @@
     "url": "https://dtphx.org/go/warehouse-215"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.441077,
+  "lng": -112.070971,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900266,
@@ -172,13 +171,12 @@
     "url": "https://www.toasttab.com/local/order/the-larry-515-e-grant-st-100/r-2cc9b61a-3626-49c8-8a6b-d1631718a286"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.440868,
+  "lng": -112.067241,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Current status unverified (sister Kaizen closed 2024).",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900267,
@@ -236,11 +234,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-bar-and-pizzeria-coming-to-warehouse-district-40653374/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.443974,
+  "lng": -112.069857,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900268,
@@ -290,11 +287,10 @@
     "url": "https://www.phoenixmag.com/2023/05/01/day-trip-warehouse-district/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.445362,
+  "lng": -112.076308,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900269,
@@ -355,12 +351,11 @@
     "url": "https://www.songkick.com/venues/2156054-last-exit-live"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.440762,
+  "lng": -112.073707,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900270,
@@ -423,12 +418,11 @@
     "url": "https://developer.songkick.com/venues/1021161-pressroom"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.446001,
+  "lng": -112.079435,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900271,
@@ -486,14 +480,13 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/new-phoenix-bar-and-pizzeria-coming-to-warehouse-district-40653374/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.443974,
+  "lng": -112.069857,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Opening confirmed only indirectly via the Oct 2026 pizzeria listing.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900272,
@@ -559,12 +552,11 @@
     "url": "https://www.visitphoenix.com/stories/post/the-warehouse-district/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.442929,
+  "lng": -112.07372,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900273,
@@ -623,7 +615,7 @@
   "needs_review": true,
   "review_note": "borderline: Source (2019) calls it a renovated warehouse on Washington St — may sit north of Jefferson; status unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900274,
@@ -675,13 +667,12 @@
     "url": "https://www.yellowpages.com/warehouse-district-phoenix-az/restaurants"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.442231,
+  "lng": -112.066118,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Only a directory listing seen; needs curator confirmation.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  }
 ]

@@ -53,7 +53,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Catlin Court in Downtown Glendale, outside the zone box. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900141,
@@ -109,7 +109,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: The post lists it at Westgate, but I saw no address and no current status. The same post lists Gordon Biersch, which has since closed, so the post may be stale. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900142,
@@ -165,7 +165,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Utah-based multi-state fast-casual chain. Included as a quick, cheap pre-game bite. Standout status is weak. | borderline: Weak standout case. Drop it if the chain bar is strict. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900143,
@@ -230,7 +230,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: National breakfast chain, included only for its game-day role: guides cite it as the pre-tailgate breakfast stop. | borderline: Generic chain, kept for its game-day function. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900144,
@@ -292,13 +292,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/dining-guide-best-restaurants-in-old-towne-glendale-11268625/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.538501,
+  "lng": -112.182714,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Historic Downtown Glendale, about 6 mi east of the stadium and outside the zone box. Experience Glendale suggests Downtown Glendale as a relaxed pre-kickoff stop. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Glendale / Westgate (game day) box | borderline: Historic Downtown Glendale, about 6 mi east of the stadium and outside the zone box. Experience Glendale suggests Downtown Glendale as a relaxed pre-kickoff stop. | Glendale Q&A pass",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900145,
@@ -349,13 +348,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533718,
+  "lng": -112.262092,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-state crawfish chain. Standout as the zone's only seafood-boil option, and named in New Times' Westgate and walking-distance guides. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900146,
@@ -419,7 +417,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Regional multi-location Japanese chain. Included because New Times names it in its Westgate guide. Standout status is borderline. | borderline: I did not verify whether Kabuki has more than 5 locations or any outside Arizona. Set chain to false if it is AZ-only. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900147,
@@ -473,13 +471,12 @@
     "url": "https://www.phoenixmag.com/?p=122630"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.538511,
+  "lng": -112.183802,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Historic Downtown Glendale, outside the zone box. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Glendale / Westgate (game day) box | borderline: Historic Downtown Glendale, outside the zone box. | Glendale Q&A pass",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900148,
@@ -535,7 +532,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900149,
@@ -591,7 +588,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Only one non-critic source cites it, and its current status is unverified. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900150,
@@ -646,13 +643,12 @@
     "url": "https://news.yahoo.com/headed-arizona-cardinals-game-heres-183519639.html"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.534443,
+  "lng": -112.261354,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: The same suite (C103) is also listed for Opa Life Greek Cafe. One of them may have replaced the other. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900151,
@@ -711,13 +707,12 @@
     "url": "https://ktar.com/arizona-restaurant-news/mensho-ramen-westgate"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.534446,
+  "lng": -112.26116,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Tokyo-based ramen brand with international locations (third Valley store). Standout for serious ramen in a district dominated by bar-and-grill chains. | borderline: A MapQuest listing showed 'Closed' with a Nov 2025 review (unverified). Confirm status. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900152,
@@ -775,13 +770,12 @@
     "url": "https://whatnow.com/?p=169677"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.537304,
+  "lng": -112.261532,
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900153,
@@ -832,13 +826,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.534443,
+  "lng": -112.261354,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Its address conflicts with Manna Korean BBQ (same suite), so it may have closed or moved. Verify. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900154,
@@ -900,13 +893,12 @@
     "url": "https://westgateaz.com/?p=7378"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533718,
+  "lng": -112.262092,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Status conflict. Enprimeur Club, MapQuest and Restaurantji list it as closed, but a What Now article (Buckeye expansion, spring 2026) still names a Glendale location. Verify. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900155,
@@ -960,7 +952,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Catlin Court Historic District in Downtown Glendale, outside the zone box. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900156,
@@ -1024,7 +1016,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Las Vegas-based national chain, and its first Arizona location. Included as a spectacle and group-celebration spot, not for its food. | borderline: Touristy by design. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900157,
@@ -1085,13 +1077,12 @@
     "url": "https://westgateaz.com/food-fun/dining-directory/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533512,
+  "lng": -112.260475,
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900158,
@@ -1165,14 +1156,13 @@
     "url": "https://experienceglendaleaz.com/blog/post/the-ultimate-arizona-cardinals-game-day-weekend-sports-dining-entertainment-guide"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.530414,
+  "lng": -112.258228,
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900159,
@@ -1234,14 +1224,13 @@
     "url": "https://www.airbnb.com/things-to-do/places/360757"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.536689,
+  "lng": -112.344095,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: About 4 mi west of the stadium on Glendale Ave, outside the zone box. Only an event listing and a user review cite it, with no critic. | Glendale Q&A pass",
+  "review_note": "outside Glendale / Westgate (game day) box | borderline: About 4 mi west of the stadium on Glendale Ave, outside the zone box. Only an event listing and a user review cite it, with no critic. | Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900160,
@@ -1311,14 +1300,13 @@
     "url": "https://yourvalley.net/glendale-independent/stories/glendale-music-venue-fills-weekend-with-music,512095"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.6393,
+  "lng": -112.186402,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Well outside the zone: north Glendale at Bell Rd and 59th Ave, about 8+ mi from the stadium. Its status after the 2024 reopening is unverified. Include only if the map has a wider West Valley music layer. | Glendale Q&A pass",
+  "review_note": "outside Glendale / Westgate (game day) box | borderline: Well outside the zone: north Glendale at Bell Rd and 59th Ave, about 8+ mi from the stadium. Its status after the 2024 reopening is unverified. Include only if the map has a wider West Valley music layer. | Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900161,
@@ -1391,7 +1379,7 @@
   "needs_review": true,
   "review_note": "chain: Borderline-standout chain. It is included because several game-day guides name it as the late-night spot and the fallback when Yard House is full on game day. | borderline: A generic chain. Keep it only if the map wants a late-night post-game option. | Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900162,
@@ -1458,14 +1446,13 @@
     "url": "https://westgateaz.com/tenant/carousel-arcade-bar"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533512,
+  "lng": -112.260475,
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900163,
@@ -1541,7 +1528,7 @@
   "needs_review": true,
   "review_note": "borderline: At Northern Ave and 91st Ave, slightly east of the 101 and about 1–2 mi south of Westgate. The event schedule comes from sponsored content. | Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900164,
@@ -1603,14 +1590,13 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/restaurants-and-bars-at-westgate-entertainment-district-in-glendale-11557436/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533512,
+  "lng": -112.260475,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: OpenTable reviews are mixed (about 3.4–3.7). A Tripleseat page gives a different address (9375 W Entertainment Blvd). | Glendale Q&A pass",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900165,
@@ -1667,13 +1653,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/best-phoenix-bars-and-restaurants-to-watch-world-cup-40673148/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533512,
+  "lng": -112.260475,
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900166,
@@ -1741,7 +1726,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-state chain, and its first Arizona location. Standout as a pickleball emporium: 11 courts, indoor and outdoor games, and bars next to the stadium. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900167,
@@ -1796,13 +1781,12 @@
     "url": "https://www.crookedpint.com/?p=22023"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.522991,
+  "lng": -112.27232,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-state chain inside the Holiday Inn by the 101. Not clearly standout. It is a pre/post-game option west of the freeway. | borderline: Cited only by its own marketing ('Best Sports Bar & Burger Restaurant in Glendale') plus listings. Weak curator signal. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900168,
@@ -1871,7 +1855,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: It was slated to soft open Oct 5, 2026 in the former Flanker space. I could not confirm that it actually opened. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900169,
@@ -1938,7 +1922,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900170,
@@ -2002,13 +1986,12 @@
     "url": "https://westgateaz.com/tenant/thirsty-lion/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.533512,
+  "lng": -112.260475,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-state gastropub chain. This is its largest Arizona location: two stories, about 12,650 sq ft for up to 515 guests, plus a covered rooftop bar of about 3,983 sq ft for 200, close to the stadium. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900171,
@@ -2065,13 +2048,12 @@
     "url": "https://www.abc15.com/entertainment/events/first-look-topgolf-preparing-to-open-in-glendale"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.522981,
+  "lng": -112.27232,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: National chain, included as the Loop 101 corridor's main group-activity venue, across the freeway from the stadium (ABC15). | borderline: Just west of Loop 101 (101 and Bethany Home Rd). Inside the corridor, but outside Westgate proper. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900172,
@@ -2138,13 +2120,12 @@
     "url": "https://visitglendale.com/blog/post/top-restaurants-in-the-west-valley-near-spring-training-ballparks/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.534343,
+  "lng": -112.260509,
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Standout chain: 100+ beers on tap (MapQuest company copy; another listing says 130 tap handles). Every game-day guide names it, and it won New Times Best Sports Bar, West Valley (2010). | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900173,
@@ -2211,6 +2192,6 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Touristy, but it is the district's photo-op centerpiece. | Glendale Q&A pass",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  }
 ]

@@ -1,0 +1,977 @@
+{
+ "419 E Roosevelt St": null,
+ "515 E Roosevelt St": null,
+ "407 E Roosevelt St": null,
+ "214 E Roosevelt St": null,
+ "610 E Roosevelt St": null,
+ "1020 N First Ave": null,
+ "50 W Jefferson St": [
+  33.39402001483,
+  -84.770193412638,
+  "50 JEFFERSON ST EXD, NEWNAN, GA, 30263"
+ ],
+ "1301 Grand Ave., #1, Phoenix, AZ 85007": [
+  33.45697760725,
+  -112.08930910902,
+  "1301 GRAND AVE, PHOENIX, AZ, 85007"
+ ],
+ "108 E Pierce St": null,
+ "128 E Roosevelt St": [
+  41.327942780626,
+  -72.866684693629,
+  "128 ROOSEVELT ST EXD, NEW HAVEN, CT, 06513"
+ ],
+ "7 W Monroe St": null,
+ "1001 N. Third Ave., #1, Phoenix": [
+  33.458741048585,
+  -112.077677001275,
+  "1001 N 3RD AVE, PHOENIX, AZ, 85003"
+ ],
+ "1030 N First St": null,
+ "814 N Central Ave": null,
+ "628 E Adams St": [
+  40.709067697995,
+  -80.272213095047,
+  "628 ADAMS ST EXD, ROCHESTER, PA, 15074"
+ ],
+ "218 E. Portland St., Phoenix, AZ 85004": [
+  33.460064595794,
+  -112.070862053539,
+  "218 E PORTLAND ST, PHOENIX, AZ, 85004"
+ ],
+ "1031 Grand Ave., Phoenix": [
+  33.454491396829,
+  -112.086298047345,
+  "1031 GRAND AVE, PHOENIX, AZ, 85007"
+ ],
+ "822 N. Sixth Ave., Phoenix": [
+  33.457194958846,
+  -112.081467361131,
+  "822 N 6TH AVE, PHOENIX, AZ, 85003"
+ ],
+ "1 E Adams St": [
+  44.087916070039,
+  -70.232506496528,
+  "1 ADAMS ST EXD, AUBURN, ME, 04210"
+ ],
+ "705 N First St": null,
+ "100 W. Portland St., Phoenix": [
+  33.46000578692,
+  -112.075858350713,
+  "100 W PORTLAND ST, PHOENIX, AZ, 85003"
+ ],
+ "1025 N. Second St., Phoenix": [
+  33.459039088173,
+  -112.071181247504,
+  "1025 N 2ND ST, PHOENIX, AZ, 85004"
+ ],
+ "620 E Roosevelt St": null,
+ "501 E Roosevelt St": null,
+ "511 E Roosevelt St": null,
+ "2 N Central Ave": null,
+ "308 N Second Ave": null,
+ "914 N 5th St": null,
+ "110 E Roosevelt St": [
+  41.328321183568,
+  -72.866621181892,
+  "110 ROOSEVELT ST EXD, NEW HAVEN, CT, 06513"
+ ],
+ "130 N Central Ave": [
+  32.937008505812,
+  -82.810943800097,
+  "130 W NORTH CENTRAL AVE, TENNILLE, GA, 31089"
+ ],
+ "401 W. Van Buren St., Phoenix, AZ 85003": [
+  33.451356807613,
+  -112.079027802449,
+  "401 W VAN BUREN ST, PHOENIX, AZ, 85003"
+ ],
+ "1 W Jefferson St": [
+  34.122032006316,
+  -83.567983741606,
+  "1 E W CON, JEFFERSON, GA, 30549"
+ ],
+ "2 E Jefferson St": [
+  33.394070198321,
+  -84.768743524089,
+  "2 JEFFERSON ST EXD, NEWNAN, GA, 30263"
+ ],
+ "702 N Central Ave": null,
+ "455 N. Third St., #1005, Phoenix": [
+  33.452984698885,
+  -112.06990156806,
+  "455 N 3RD ST, PHOENIX, AZ, 85004"
+ ],
+ "711 N. 7th Ave., Phoenix, AZ 85007": [
+  33.456168244279,
+  -112.08251589209,
+  "711 N 7TH AVE, PHOENIX, AZ, 85007"
+ ],
+ "132 S. Central Ave., 4th Floor, Phoenix, AZ 85004": [
+  33.446784027911,
+  -112.073858442358,
+  "132 S CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "1 E Washington St": [
+  39.820666525933,
+  -97.056068364467,
+  "1 E ST, WASHINGTON, KS, 66968"
+ ],
+ "815 N. Second St., Phoenix": [
+  33.456785448637,
+  -112.071193929642,
+  "815 N 2ND ST, PHOENIX, AZ, 85004"
+ ],
+ "225 W University Dr #101, Tempe, AZ 85281": [
+  33.421886016317,
+  -111.94271138535,
+  "225 W UNIVERSITY DR, TEMPE, AZ, 85281"
+ ],
+ "930 E. University Drive, Tempe, AZ 85281": [
+  33.422097040773,
+  -111.925788534315,
+  "930 E UNIVERSITY DR, TEMPE, AZ, 85288"
+ ],
+ "849 W. University Dr., Tempe": [
+  33.421862212389,
+  -111.95097897231,
+  "849 W UNIVERSITY DR, TEMPE, AZ, 85281"
+ ],
+ "398 S. Mill Ave., Tempe": [
+  33.426591559542,
+  -111.940070576083,
+  "398 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "425 S Mill Avenue, Suite 111, Tempe, AZ 85281": [
+  33.426186523164,
+  -111.939930814284,
+  "425 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "414 S. Mill Ave., Tempe, AZ": [
+  33.426366477612,
+  -111.94006918267,
+  "414 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "740 S. Mill Ave., Tempe, AZ": [
+  33.422683844668,
+  -111.940067737356,
+  "740 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "114 E. 7th St., Tempe, AZ 85281": [
+  33.423264334175,
+  -111.937901018953,
+  "114 E 7TH ST, TEMPE, AZ, 85281"
+ ],
+ "601 W. University Dr., Tempe": [
+  33.421854601495,
+  -111.947354338214,
+  "601 W UNIVERSITY DR, TEMPE, AZ, 85281"
+ ],
+ "1340 E. 8th Street, Tempe, AZ": [
+  33.419443648935,
+  -111.917372198875,
+  "1340 E 8TH ST, TEMPE, AZ, 85281"
+ ],
+ "730 S Mill Ave, Tempe, AZ": [
+  33.422801135525,
+  -111.940069502874,
+  "730 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "730 N. Mill Ave., Tempe, AZ": [
+  33.436958242299,
+  -111.943310735921,
+  "730 N MILL AVE, TEMPE, AZ, 85288"
+ ],
+ "29 W. Southern Ave., Tempe, AZ 85282": [
+  33.392818426747,
+  -111.940120582057,
+  "29 W SOUTHERN AVE, TEMPE, AZ, 85282"
+ ],
+ "850 S. Ash Ave., Tempe, AZ": [
+  33.421196998607,
+  -111.942444431263,
+  "850 S ASH AVE, TEMPE, AZ, 85281"
+ ],
+ "680 S Mill Ave, Tempe, AZ": [
+  33.423459855257,
+  -111.940078081692,
+  "680 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "401 S Mill Ave, Tempe, AZ": [
+  33.426385984554,
+  -111.939931994417,
+  "401 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "1639 E Apache Blvd, Tempe, AZ": [
+  33.414716081552,
+  -111.911654411963,
+  "1639 E APACHE BLVD, TEMPE, AZ, 85281"
+ ],
+ "607 S. Mill Ave., Tempe, AZ": [
+  33.424242289134,
+  -111.939922719807,
+  "607 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "501 S Mill Ave, Tempe, AZ": [
+  33.425456940379,
+  -111.939931032209,
+  "501 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "403 W University Dr, Tempe, AZ": [
+  33.421851937203,
+  -111.945846820174,
+  "403 W UNIVERSITY DR, TEMPE, AZ, 85281"
+ ],
+ "3129 S Mill Ave, Tempe, AZ": [
+  33.396017434846,
+  -111.939558895469,
+  "3129 S MILL AVE, TEMPE, AZ, 85282"
+ ],
+ "411 S. Packard Drive, Tempe, AZ 85281": null,
+ "690 S. Mill Ave., Tempe, AZ": [
+  33.423352288714,
+  -111.940077583323,
+  "690 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "700 W. Rio Salado Parkway, Tempe, AZ": [
+  33.430897648627,
+  -111.949873949382,
+  "700 W RIO SALADO PKWY, TEMPE, AZ, 85281"
+ ],
+ "119 S. Mill Ave., Tempe, AZ": null,
+ "5739 W Glendale Ave, Glendale, AZ 85301": [
+  33.538500959467,
+  -112.182714175134,
+  "5739 W GLENDALE AVE, GLENDALE, AZ, 85301"
+ ],
+ "6751 N Sunset Blvd, Suite E101, Glendale, AZ 85305": [
+  33.53371814911,
+  -112.262091895445,
+  "6751 N SUNSET BLVD, GLENDALE, AZ, 85305"
+ ],
+ "5803 W Glendale Ave, Glendale, AZ": [
+  33.538510526981,
+  -112.183802477171,
+  "5803 W GLENDALE AVE, GLENDALE, AZ, 85301"
+ ],
+ "9404 W Westgate Blvd, Unit C103, Glendale, AZ 85305": [
+  33.534442545038,
+  -112.261353976572,
+  "9404 W WESTGATE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "9380 W Westgate Blvd, Suite D101, Glendale, AZ 85305": [
+  33.534446114864,
+  -112.261159726977,
+  "9380 W WESTGATE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "9405 W Glendale Ave, Suite 120, Glendale, AZ": [
+  33.537303635638,
+  -112.261531631415,
+  "9405 W GLENDALE AVE, GLENDALE, AZ, 85305"
+ ],
+ "9404 W Westgate Blvd, Suite C103, Glendale, AZ 85305": [
+  33.534442545038,
+  -112.261353976572,
+  "9404 W WESTGATE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "6751 N Sunset Blvd, Glendale, AZ 85305": [
+  33.53371814911,
+  -112.262091895445,
+  "6751 N SUNSET BLVD, GLENDALE, AZ, 85305"
+ ],
+ "9375 W Coyotes Blvd, Glendale, AZ 85305": null,
+ "6770 N Sunrise Blvd, G207, Glendale, AZ": [
+  33.533512123251,
+  -112.260474903677,
+  "6770 N SUNRISE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "9400 W Maryland Ave, Glendale, AZ 85305": [
+  33.53041435621,
+  -112.258227970267,
+  "9400 W MARYLAND AVE, GLENDALE, AZ, 85305"
+ ],
+ "13831 W Glendale Ave": null,
+ "17045 N 59th Ave, Glendale, AZ 85308": [
+  33.639299549633,
+  -112.186402307544,
+  "17045 N 59TH AVE, GLENDALE, AZ, 85308"
+ ],
+ "6770 N Sunrise Blvd, Suite G111, Glendale, AZ 85305": [
+  33.533512123251,
+  -112.260474903677,
+  "6770 N SUNRISE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "9431 W Northern Ave, Glendale, AZ": null,
+ "6770 N Sunrise Blvd, #109, Glendale, AZ 85305": [
+  33.533512123251,
+  -112.260474903677,
+  "6770 N SUNRISE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "6770 N. Sunrise Blvd., Glendale": [
+  33.533512123251,
+  -112.260474903677,
+  "6770 N SUNRISE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "9330 W Hanna Lane, Glendale, AZ": null,
+ "6151 N 99th Ave, Glendale, AZ 85305": [
+  33.522990964105,
+  -112.272319729642,
+  "6151 N 99TH AVE, GLENDALE, AZ, 85305"
+ ],
+ "9591 W Sportsman's Park North, Glendale, AZ 85305": null,
+ "6770 N Sunrise Blvd, Glendale, AZ 85305": [
+  33.533512123251,
+  -112.260474903677,
+  "6770 N SUNRISE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "6101 N 99th Ave, Glendale, AZ 85305": [
+  33.522980820077,
+  -112.272319669972,
+  "6101 N 99TH AVE, GLENDALE, AZ, 85305"
+ ],
+ "9401 W Westgate Blvd, Glendale, AZ 85305": [
+  33.53434345072,
+  -112.260509198168,
+  "9401 W WESTGATE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "4400 N Central Ave": null,
+ "1616 N Central Ave #102": null,
+ "4721 N Central Ave": null,
+ "49 W Thomas Rd": [
+  32.264004705779,
+  -85.263479269141,
+  "49 THOMAS RD HTS, HATCHECHUBBEE, AL, 36858"
+ ],
+ "3112 N Central Ave (Park Central)": null,
+ "2611 N Central Ave": null,
+ "2508 N Central Ave": null,
+ "2825 N Central Ave": null,
+ "1028 E Indian School Rd": null,
+ "507 W Thomas Rd": null,
+ "3110 N Central Ave (Park Central)": null,
+ "7038 E. Main St., Scottsdale, AZ": [
+  33.49315713936,
+  -111.929592799507,
+  "7038 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "4130 N. Marshall Way, Scottsdale, AZ": [
+  33.49562941811,
+  -111.928996255171,
+  "4130 N MARSHALL WAY, SCOTTSDALE, AZ, 85251"
+ ],
+ "7077 E. Main, #20, Scottsdale, AZ": [
+  33.493053459515,
+  -111.928805837804,
+  "7077 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "Main St (Scottsdale Rd to Goldwater Blvd) and Marshall Way to 5th Ave": [
+  33.489680004404,
+  -111.928282996711,
+  "N GOLDWATER BLVD & N MARSHALL WAY, SCOTTSDALE, AZ, 85251"
+ ],
+ "7374 E. Second St., Scottsdale, AZ 85251": [
+  33.491380329849,
+  -111.923188134835,
+  "7374 E 2ND ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "3830 N. Marshall Way, Scottsdale, AZ": [
+  33.492497056728,
+  -111.928342887706,
+  "3830 N MARSHALL WAY, SCOTTSDALE, AZ, 85251"
+ ],
+ "4142 N. Marshall Way, Scottsdale, AZ": [
+  33.495898658015,
+  -111.9289909243,
+  "4142 N MARSHALL WAY, SCOTTSDALE, AZ, 85251"
+ ],
+ "7240 E. Main St., Scottsdale, AZ": [
+  33.493186214007,
+  -111.925450940659,
+  "7240 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "6939 E. First Ave., Scottsdale": [
+  33.493918538902,
+  -111.931669194024,
+  "6939 E 1ST AVE, SCOTTSDALE, AZ, 85251"
+ ],
+ "7111 E. Fifth Ave., Scottsdale": [
+  33.49819768784,
+  -111.927986925353,
+  "7111 E 5TH AVE, SCOTTSDALE, AZ, 85251"
+ ],
+ "7137 E. Stetson Dr., Scottsdale": [
+  33.499375106341,
+  -111.927423748951,
+  "7137 E STETSON DR, SCOTTSDALE, AZ, 85251"
+ ],
+ "7125 E. Fifth Ave., #31, Scottsdale": [
+  33.498209630587,
+  -111.927563253824,
+  "7125 E 5TH AVE, SCOTTSDALE, AZ, 85251"
+ ],
+ "7217 E. Fourth Ave., Scottsdale": [
+  33.497865860742,
+  -111.92589181338,
+  "7217 E 4TH AVE, SCOTTSDALE, AZ, 85251"
+ ],
+ "7328 E. 2nd St., Scottsdale, AZ": [
+  33.491390333886,
+  -111.924036814835,
+  "7328 E 2ND ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "7131 E. Main Street, Scottsdale, AZ": [
+  33.493067581353,
+  -111.927588595649,
+  "7131 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "3815 North Brown Avenue, Scottsdale, AZ 85251": [
+  33.491837585759,
+  -111.924479769779,
+  "3815 N BROWN AVE, SCOTTSDALE, AZ, 85251"
+ ],
+ "3831 N. Scottsdale Rd., Scottsdale, AZ": [
+  33.491901524396,
+  -111.926038694715,
+  "3831 N SCOTTSDALE RD, SCOTTSDALE, AZ, 85251"
+ ],
+ "6952 E. Main St., Scottsdale": [
+  33.493133640419,
+  -111.931395442943,
+  "6952 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "3806 N. Brown Ave (historic); moving to City Hall surface lot, 75th St & Bennie Gonzales Way": null,
+ "7137 E. Stetson Drive, Scottsdale, AZ": [
+  33.499375106341,
+  -111.927423748951,
+  "7137 E STETSON DR, SCOTTSDALE, AZ, 85251"
+ ],
+ "7245 E. Main St., Scottsdale, AZ": [
+  33.493071000506,
+  -111.925394581692,
+  "7245 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "215 E Grant St": [
+  40.06505139414,
+  -79.760234253928,
+  "215 GRANT ST EXD, STAR JUNCTION, PA, 15482"
+ ],
+ "515 E Grant St": null,
+ "421 S Third St": null,
+ "209 S Second Ave": null,
+ "717 S Central Ave": null,
+ "441 W Madison St": null,
+ "421 S Third St (upstairs)": null,
+ "525 S Central Ave": null,
+ "602 E Lincoln St": [
+  38.893215664598,
+  -121.290348554403,
+  "602 E ST, LINCOLN, CA, 95648"
+ ],
+ "419 E Roosevelt St, Phoenix, AZ": [
+  33.458634130297,
+  -112.068435368925,
+  "419 E ROOSEVELT ST, PHOENIX, AZ, 85004"
+ ],
+ "515 E Roosevelt St, Phoenix, AZ": [
+  33.458623534859,
+  -112.067246171471,
+  "515 E ROOSEVELT ST, PHOENIX, AZ, 85004"
+ ],
+ "407 E Roosevelt St, Phoenix, AZ": [
+  33.458636898542,
+  -112.068569143827,
+  "407 E ROOSEVELT ST, PHOENIX, AZ, 85004"
+ ],
+ "214 E Roosevelt St, Phoenix, AZ": [
+  33.458741251293,
+  -112.070410255237,
+  "214 E ROOSEVELT ST, PHOENIX, AZ, 85004"
+ ],
+ "610 E Roosevelt St, Phoenix, AZ": [
+  33.458736137275,
+  -112.066069649861,
+  "610 E ROOSEVELT ST, PHOENIX, AZ, 85004"
+ ],
+ "1020 N First Ave, Phoenix, AZ": [
+  33.458945437078,
+  -112.074436894361,
+  "1020 N 1ST AVE, PHOENIX, AZ, 85003"
+ ],
+ "50 W Jefferson St, Phoenix, AZ": [
+  33.447203315669,
+  -112.074448754611,
+  "50 W JEFFERSON ST, PHOENIX, AZ, 85003"
+ ],
+ "1301 Grand Ave,, Phoenix, AZ 85007": [
+  33.45697760725,
+  -112.08930910902,
+  "1301 GRAND AVE, PHOENIX, AZ, 85007"
+ ],
+ "108 E Pierce St, Phoenix, AZ": [
+  33.455616322082,
+  -112.072379654196,
+  "108 E PIERCE ST, PHOENIX, AZ, 85004"
+ ],
+ "128 E Roosevelt St, Phoenix, AZ": [
+  33.458750255475,
+  -112.072133714857,
+  "128 E ROOSEVELT ST, PHOENIX, AZ, 85004"
+ ],
+ "7 W Monroe St, Phoenix, AZ": [
+  33.450300739383,
+  -112.073952598337,
+  "7 W MONROE ST, PHOENIX, AZ, 85003"
+ ],
+ "1001 N Third Ave,, Phoenix, AZ": [
+  33.458741048585,
+  -112.077677001275,
+  "1001 N 3RD AVE, PHOENIX, AZ, 85003"
+ ],
+ "1030 N First St, Phoenix, AZ": [
+  33.45912370768,
+  -112.072599968404,
+  "1030 N 1ST ST, PHOENIX, AZ, 85004"
+ ],
+ "814 N Central Ave, Phoenix, AZ": [
+  33.457298735689,
+  -112.073891141399,
+  "814 N CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "628 E Adams St, Phoenix, AZ": [
+  33.449437187028,
+  -112.065890709602,
+  "628 E ADAMS ST, PHOENIX, AZ, 85004"
+ ],
+ "218 E Portland St, Phoenix, AZ 85004": [
+  33.460064595794,
+  -112.070862053539,
+  "218 E PORTLAND ST, PHOENIX, AZ, 85004"
+ ],
+ "1031 Grand Ave, Phoenix, AZ": [
+  33.454491396829,
+  -112.086298047345,
+  "1031 GRAND AVE, PHOENIX, AZ, 85007"
+ ],
+ "822 N Sixth Ave, Phoenix, AZ": [
+  33.457194958846,
+  -112.081467361131,
+  "822 N 6TH AVE, PHOENIX, AZ, 85003"
+ ],
+ "1 E Adams St, Phoenix, AZ": [
+  33.449257176927,
+  -112.07374577642,
+  "1 E ADAMS ST, PHOENIX, AZ, 85004"
+ ],
+ "705 N First St, Phoenix, AZ": [
+  33.45566015936,
+  -112.072470471173,
+  "705 N 1ST ST, PHOENIX, AZ, 85004"
+ ],
+ "100 W Portland St, Phoenix, AZ": [
+  33.46000578692,
+  -112.075858350713,
+  "100 W PORTLAND ST, PHOENIX, AZ, 85003"
+ ],
+ "1025 N Second St, Phoenix, AZ": [
+  33.459039088173,
+  -112.071181247504,
+  "1025 N 2ND ST, PHOENIX, AZ, 85004"
+ ],
+ "620 E Roosevelt St, Phoenix, AZ": [
+  33.458735480029,
+  -112.065980605225,
+  "620 E ROOSEVELT ST, PHOENIX, AZ, 85004"
+ ],
+ "501 E Roosevelt St, Phoenix, AZ": [
+  33.458623662705,
+  -112.06740441357,
+  "501 E ROOSEVELT ST, PHOENIX, AZ, 85004"
+ ],
+ "511 E Roosevelt St, Phoenix, AZ": [
+  33.458623571387,
+  -112.067291383499,
+  "511 E ROOSEVELT ST, PHOENIX, AZ, 85004"
+ ],
+ "2 N Central Ave, Phoenix, AZ": [
+  33.448307106344,
+  -112.073870077103,
+  "2 N CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "308 N Second Ave, Phoenix, AZ": [
+  33.451597510285,
+  -112.076485572785,
+  "308 N 2ND AVE, PHOENIX, AZ, 85003"
+ ],
+ "914 N 5th St, Phoenix, AZ": [
+  33.457816938174,
+  -112.067544168561,
+  "914 N 5TH ST, PHOENIX, AZ, 85004"
+ ],
+ "110 E Roosevelt St, Phoenix, AZ": [
+  33.458753986862,
+  -112.072343383984,
+  "110 E ROOSEVELT ST, PHOENIX, AZ, 85004"
+ ],
+ "130 N Central Ave, Phoenix, AZ": [
+  33.449656198039,
+  -112.073883032801,
+  "130 N CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "401 W Van Buren St, Phoenix, AZ 85003": [
+  33.451356807613,
+  -112.079027802449,
+  "401 W VAN BUREN ST, PHOENIX, AZ, 85003"
+ ],
+ "1 W Jefferson St, Phoenix, AZ": [
+  33.447091649998,
+  -112.073854420005,
+  "1 W JEFFERSON ST, PHOENIX, AZ, 85003"
+ ],
+ "2 E Jefferson St, Phoenix, AZ": [
+  33.447208271267,
+  -112.073719561921,
+  "2 E JEFFERSON ST, PHOENIX, AZ, 85004"
+ ],
+ "702 N Central Ave, Phoenix, AZ": [
+  33.45564535902,
+  -112.073893312794,
+  "702 N CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "455 N Third St,, Phoenix, AZ": [
+  33.452984698885,
+  -112.06990156806,
+  "455 N 3RD ST, PHOENIX, AZ, 85004"
+ ],
+ "711 N 7th Ave, Phoenix, AZ 85007": [
+  33.456168244279,
+  -112.08251589209,
+  "711 N 7TH AVE, PHOENIX, AZ, 85007"
+ ],
+ "132 S Central Ave, 4th Floor, Phoenix, AZ 85004": [
+  33.446784027911,
+  -112.073858442358,
+  "132 S CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "1 E Washington St, Phoenix, AZ": [
+  33.448194080173,
+  -112.07373089645,
+  "1 E WASHINGTON ST, PHOENIX, AZ, 85004"
+ ],
+ "815 N Second St, Phoenix, AZ": [
+  33.456785448637,
+  -112.071193929642,
+  "815 N 2ND ST, PHOENIX, AZ, 85004"
+ ],
+ "225 W University Dr, Tempe, AZ 85281": [
+  33.421886016317,
+  -111.94271138535,
+  "225 W UNIVERSITY DR, TEMPE, AZ, 85281"
+ ],
+ "930 E University Drive, Tempe, AZ 85281": [
+  33.422097040773,
+  -111.925788534315,
+  "930 E UNIVERSITY DR, TEMPE, AZ, 85288"
+ ],
+ "849 W University Dr, Tempe, AZ": [
+  33.421862212389,
+  -111.95097897231,
+  "849 W UNIVERSITY DR, TEMPE, AZ, 85281"
+ ],
+ "398 S Mill Ave, Tempe, AZ": [
+  33.426591559542,
+  -111.940070576083,
+  "398 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "425 S Mill Avenue,, Tempe, AZ 85281": [
+  33.426186523164,
+  -111.939930814284,
+  "425 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "414 S Mill Ave, Tempe, AZ": [
+  33.426366477612,
+  -111.94006918267,
+  "414 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "740 S Mill Ave, Tempe, AZ": [
+  33.422683844668,
+  -111.940067737356,
+  "740 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "114 E 7th St, Tempe, AZ 85281": [
+  33.423264334175,
+  -111.937901018953,
+  "114 E 7TH ST, TEMPE, AZ, 85281"
+ ],
+ "601 W University Dr, Tempe, AZ": [
+  33.421854601495,
+  -111.947354338214,
+  "601 W UNIVERSITY DR, TEMPE, AZ, 85281"
+ ],
+ "1340 E 8th Street, Tempe, AZ": [
+  33.419443648935,
+  -111.917372198875,
+  "1340 E 8TH ST, TEMPE, AZ, 85281"
+ ],
+ "730 N Mill Ave, Tempe, AZ": [
+  33.436958242299,
+  -111.943310735921,
+  "730 N MILL AVE, TEMPE, AZ, 85288"
+ ],
+ "29 W Southern Ave, Tempe, AZ 85282": [
+  33.392818426747,
+  -111.940120582057,
+  "29 W SOUTHERN AVE, TEMPE, AZ, 85282"
+ ],
+ "850 S Ash Ave, Tempe, AZ": [
+  33.421196998607,
+  -111.942444431263,
+  "850 S ASH AVE, TEMPE, AZ, 85281"
+ ],
+ "607 S Mill Ave, Tempe, AZ": [
+  33.424242289134,
+  -111.939922719807,
+  "607 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "411 S Packard Drive, Tempe, AZ 85281": null,
+ "690 S Mill Ave, Tempe, AZ": [
+  33.423352288714,
+  -111.940077583323,
+  "690 S MILL AVE, TEMPE, AZ, 85281"
+ ],
+ "700 W Rio Salado Parkway, Tempe, AZ": [
+  33.430897648627,
+  -111.949873949382,
+  "700 W RIO SALADO PKWY, TEMPE, AZ, 85281"
+ ],
+ "119 S Mill Ave, Tempe, AZ": null,
+ "6751 N Sunset Blvd,, Glendale, AZ 85305": [
+  33.53371814911,
+  -112.262091895445,
+  "6751 N SUNSET BLVD, GLENDALE, AZ, 85305"
+ ],
+ "9404 W Westgate Blvd,, Glendale, AZ 85305": [
+  33.534442545038,
+  -112.261353976572,
+  "9404 W WESTGATE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "9380 W Westgate Blvd,, Glendale, AZ 85305": [
+  33.534446114864,
+  -112.261159726977,
+  "9380 W WESTGATE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "9405 W Glendale Ave,, Glendale, AZ": [
+  33.537303635638,
+  -112.261531631415,
+  "9405 W GLENDALE AVE, GLENDALE, AZ, 85305"
+ ],
+ "13831 W Glendale Ave, AZ": [
+  33.536689022688,
+  -112.344094612946,
+  "13831 W GLENDALE AVE, GLENDALE, AZ, 85307"
+ ],
+ "6770 N Sunrise Blvd,, Glendale, AZ 85305": [
+  33.533512123251,
+  -112.260474903677,
+  "6770 N SUNRISE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "6770 N Sunrise Blvd, Glendale, AZ": [
+  33.533512123251,
+  -112.260474903677,
+  "6770 N SUNRISE BLVD, GLENDALE, AZ, 85305"
+ ],
+ "4400 N Central Ave, Phoenix, AZ": [
+  33.50015979699,
+  -112.073839850362,
+  "4400 N CENTRAL AVE, PHOENIX, AZ, 85012"
+ ],
+ "1616 N Central Ave, Phoenix, AZ": [
+  33.46593020571,
+  -112.073850138303,
+  "1616 N CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "4721 N Central Ave, Phoenix, AZ": [
+  33.505867521771,
+  -112.07368669776,
+  "4721 N CENTRAL AVE, PHOENIX, AZ, 85012"
+ ],
+ "49 W Thomas Rd, Phoenix, AZ": [
+  33.480197602203,
+  -112.07438650028,
+  "49 W THOMAS RD, PHOENIX, AZ, 85013"
+ ],
+ "3112 N Central Ave (Park Central), Phoenix, AZ": [
+  33.484116041905,
+  -112.073846127079,
+  "3112 N CENTRAL AVE, PHOENIX, AZ, 85012"
+ ],
+ "2611 N Central Ave, Phoenix, AZ": [
+  33.476975824252,
+  -112.073704691484,
+  "2611 N CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "2508 N Central Ave, Phoenix, AZ": [
+  33.475525419857,
+  -112.073840262067,
+  "2508 N CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "2825 N Central Ave, Phoenix, AZ": [
+  33.479570151558,
+  -112.073706787337,
+  "2825 N CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "1028 E Indian School Rd, Phoenix, AZ": [
+  33.494793312179,
+  -112.059548833157,
+  "1028 E INDIAN SCHOOL RD, PHOENIX, AZ, 85014"
+ ],
+ "507 W Thomas Rd, Phoenix, AZ": [
+  33.480284971796,
+  -112.080866474886,
+  "507 W THOMAS RD, PHOENIX, AZ, 85013"
+ ],
+ "3110 N Central Ave (Park Central), Phoenix, AZ": [
+  33.484090401198,
+  -112.073846070646,
+  "3110 N CENTRAL AVE, PHOENIX, AZ, 85012"
+ ],
+ "7038 E Main St, Scottsdale, AZ": [
+  33.49315713936,
+  -111.929592799507,
+  "7038 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "4130 N Marshall Way, Scottsdale, AZ": [
+  33.49562941811,
+  -111.928996255171,
+  "4130 N MARSHALL WAY, SCOTTSDALE, AZ, 85251"
+ ],
+ "7077 E Main,, Scottsdale, AZ": [
+  33.493053459515,
+  -111.928805837804,
+  "7077 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "Main St (Scottsdale Rd to Goldwater Blvd) and Marshall Way to 5th Ave, AZ": [
+  33.489680004404,
+  -111.928282996711,
+  "N GOLDWATER BLVD & N MARSHALL WAY, SCOTTSDALE, AZ, 85251"
+ ],
+ "7374 E Second St, Scottsdale, AZ 85251": [
+  33.491380329849,
+  -111.923188134835,
+  "7374 E 2ND ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "3830 N Marshall Way, Scottsdale, AZ": [
+  33.492497056728,
+  -111.928342887706,
+  "3830 N MARSHALL WAY, SCOTTSDALE, AZ, 85251"
+ ],
+ "4142 N Marshall Way, Scottsdale, AZ": [
+  33.495898658015,
+  -111.9289909243,
+  "4142 N MARSHALL WAY, SCOTTSDALE, AZ, 85251"
+ ],
+ "7240 E Main St, Scottsdale, AZ": [
+  33.493186214007,
+  -111.925450940659,
+  "7240 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "6939 E First Ave, Scottsdale, AZ": [
+  33.493918538902,
+  -111.931669194024,
+  "6939 E 1ST AVE, SCOTTSDALE, AZ, 85251"
+ ],
+ "7111 E Fifth Ave, Scottsdale, AZ": [
+  33.49819768784,
+  -111.927986925353,
+  "7111 E 5TH AVE, SCOTTSDALE, AZ, 85251"
+ ],
+ "7137 E Stetson Dr, Scottsdale, AZ": [
+  33.499375106341,
+  -111.927423748951,
+  "7137 E STETSON DR, SCOTTSDALE, AZ, 85251"
+ ],
+ "7125 E Fifth Ave,, Scottsdale, AZ": [
+  33.498209630587,
+  -111.927563253824,
+  "7125 E 5TH AVE, SCOTTSDALE, AZ, 85251"
+ ],
+ "7217 E Fourth Ave, Scottsdale, AZ": [
+  33.497865860742,
+  -111.92589181338,
+  "7217 E 4TH AVE, SCOTTSDALE, AZ, 85251"
+ ],
+ "7328 E 2nd St, Scottsdale, AZ": [
+  33.491390333886,
+  -111.924036814835,
+  "7328 E 2ND ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "7131 E Main Street, Scottsdale, AZ": [
+  33.493067581353,
+  -111.927588595649,
+  "7131 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "3831 N Scottsdale Rd, Scottsdale, AZ": [
+  33.491901524396,
+  -111.926038694715,
+  "3831 N SCOTTSDALE RD, SCOTTSDALE, AZ, 85251"
+ ],
+ "6952 E Main St, Scottsdale, AZ": [
+  33.493133640419,
+  -111.931395442943,
+  "6952 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "7137 E Stetson Drive, Scottsdale, AZ": [
+  33.499375106341,
+  -111.927423748951,
+  "7137 E STETSON DR, SCOTTSDALE, AZ, 85251"
+ ],
+ "7245 E Main St, Scottsdale, AZ": [
+  33.493071000506,
+  -111.925394581692,
+  "7245 E MAIN ST, SCOTTSDALE, AZ, 85251"
+ ],
+ "215 E Grant St, Phoenix, AZ": [
+  33.441077073139,
+  -112.070971096868,
+  "215 E GRANT ST, PHOENIX, AZ, 85004"
+ ],
+ "515 E Grant St, Phoenix, AZ": [
+  33.440867706435,
+  -112.067241230856,
+  "515 E GRANT ST, PHOENIX, AZ, 85004"
+ ],
+ "421 S Third St, Phoenix, AZ": [
+  33.443974371442,
+  -112.069857134944,
+  "421 S 3RD ST, PHOENIX, AZ, 85004"
+ ],
+ "209 S Second Ave, Phoenix, AZ": [
+  33.445361539621,
+  -112.076308014366,
+  "209 S 2ND AVE, PHOENIX, AZ, 85003"
+ ],
+ "717 S Central Ave, Phoenix, AZ": [
+  33.440762271461,
+  -112.073706859894,
+  "717 S CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "441 W Madison St, Phoenix, AZ": [
+  33.44600062593,
+  -112.07943518679,
+  "441 W MADISON ST, PHOENIX, AZ, 85003"
+ ],
+ "421 S Third St (upstairs), Phoenix, AZ": [
+  33.443974371442,
+  -112.069857134944,
+  "421 S 3RD ST, PHOENIX, AZ, 85004"
+ ],
+ "525 S Central Ave, Phoenix, AZ": [
+  33.4429290779,
+  -112.073719682661,
+  "525 S CENTRAL AVE, PHOENIX, AZ, 85004"
+ ],
+ "602 E Lincoln St, Phoenix, AZ": [
+  33.442231089935,
+  -112.06611781059,
+  "602 E LINCOLN ST, PHOENIX, AZ, 85004"
+ ]
+}

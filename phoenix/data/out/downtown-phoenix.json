@@ -49,11 +49,10 @@
     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458634,
+  "lng": -112.068435,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900002,
@@ -101,11 +100,10 @@
     "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458624,
+  "lng": -112.067246,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900003,
@@ -160,11 +158,10 @@
     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458637,
+  "lng": -112.068569,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900004,
@@ -216,11 +213,10 @@
     "url": "https://www.visitphoenix.com/stories/post/complete-guide-to-art-galleries-in-phoenix-az/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458741,
+  "lng": -112.07041,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900005,
@@ -268,11 +264,10 @@
     "url": "https://www.phoenixnewtimes.com/arts-culture/13-favorite-places-to-see-art-in-phoenix-6553275/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458736,
+  "lng": -112.06607,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900006,
@@ -324,7 +319,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900007,
@@ -376,7 +371,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900008,
@@ -424,13 +419,12 @@
     "url": "https://dtphx.org/2024/03/01/downtown-phoenix-coffee-shops/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458945,
+  "lng": -112.074437,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Snippet did not name the cafe explicitly against the address; confirm.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900009,
@@ -491,7 +485,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900010,
@@ -543,7 +537,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900011,
@@ -595,7 +589,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900012,
@@ -651,7 +645,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900013,
@@ -703,7 +697,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900014,
@@ -758,11 +752,10 @@
     "url": "https://www.phoenixnewtimes.com/arts-culture/5-great-comedy-clubs-in-phoenix-18830344/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.447203,
+  "lng": -112.074449,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900015,
@@ -816,7 +809,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: Multi-location AZ/regional brand; 4.7 on Leafly. | borderline: A Leafly user review says the store is 'going away soon' — unconfirmed.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900016,
@@ -870,7 +863,7 @@
   "chain": true,
   "needs_review": true,
   "review_note": "chain: National MSO; the dispensary category is chain-dominated — nearest rec store to Roosevelt Row. | borderline: At Roosevelt & 7th St — eastern zone edge. Mixed reviews.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900017,
@@ -924,7 +917,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900018,
@@ -979,13 +972,12 @@
     "url": "https://www.phoenixnewtimes.com/guide/phoenix-restaurants/bacanora-11579618"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.456978,
+  "lng": -112.089309,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Grand Ave corridor, just west of 7th Ave edge of Downtown.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Downtown Phoenix box — sits in Grand Ave / Roosevelt; move? | borderline: Grand Ave corridor, just west of 7th Ave edge of Downtown.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900019,
@@ -1042,11 +1034,10 @@
     "url": "https://www.theinfatuation.com/phoenix/reviews"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.455616,
+  "lng": -112.07238,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900020,
@@ -1104,11 +1095,10 @@
     "url": "https://azbigmedia.com/lifestyle/15-downtown-phoenix-murals-you-mightve-missed-but-shouldnt/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.45875,
+  "lng": -112.072134,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900021,
@@ -1166,7 +1156,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900022,
@@ -1220,7 +1210,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900023,
@@ -1278,7 +1268,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900024,
@@ -1348,7 +1338,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900025,
@@ -1401,11 +1391,10 @@
     "url": "https://www.phoenixmag.com/2026/07/01/best-of-the-valley-2026-our-favorites-in-food-drink/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.450301,
+  "lng": -112.073953,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900026,
@@ -1462,7 +1451,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900027,
@@ -1510,11 +1499,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/50-best-restaurants-phoenix-40646690/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458741,
+  "lng": -112.077677,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900028,
@@ -1568,7 +1556,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900029,
@@ -1619,13 +1607,12 @@
     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.459124,
+  "lng": -112.0726,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Name inferred from the website domain (phxhero.com) given in the Oct 2026 roundup snippet — confirm exact name.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900030,
@@ -1691,11 +1678,10 @@
     "url": "https://www.phoenixmag.com/2024/03/07/dining-review-huarachis-taqueria-in-phoenix"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.457299,
+  "lng": -112.073891,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900031,
@@ -1765,11 +1751,10 @@
     "url": "https://phoenixnewtimes.com/restaurants/new-downtown-phoenix-restaurant-latha-serves-flavors-from-africa-and-the-diaspora-16036792"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.449437,
+  "lng": -112.065891,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900032,
@@ -1836,11 +1821,10 @@
     "url": "https://www.phoenixnewtimes.com/location/lom-wong-13641611/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.460065,
+  "lng": -112.070862,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900033,
@@ -1894,7 +1878,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900034,
@@ -1951,13 +1935,12 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/new-latin-cafe-opens-on-grand-avenue-in-phoenix-meet-malegria-22166091/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.454491,
+  "lng": -112.086298,
   "chain": false,
   "needs_review": true,
-  "review_note": "borderline: Grand Ave & Fillmore, just west of 7th Ave edge.",
-  "last_checked": "2026-11-27"
+  "review_note": "outside Downtown Phoenix box — sits in Grand Ave / Roosevelt; move? | borderline: Grand Ave & Fillmore, just west of 7th Ave edge.",
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900035,
@@ -2014,11 +1997,10 @@
     "url": "https://www.phoenixnewtimes.com/food-drink/matildas-opens-downtown-what-to-order-at-new-phoenix-cafe-40656334/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.457195,
+  "lng": -112.081467,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900036,
@@ -2072,7 +2054,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900037,
@@ -2126,7 +2108,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900038,
@@ -2180,7 +2162,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Named in Visit Phoenix Roosevelt Row list without description — cuisine unknown; confirm.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900039,
@@ -2233,11 +2215,10 @@
     "url": "https://www.phoenixmag.com/2026/11/02/here-are-the-valley-restaurants-that-opened-and-closed-in-october/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.449257,
+  "lng": -112.073746,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900040,
@@ -2294,7 +2275,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900041,
@@ -2356,7 +2337,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900042,
@@ -2406,11 +2387,10 @@
     "url": "https://www.phoenixmag.com/2025/03/06/eaters-triangle-post-dry-january-cocktail-crawl/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.45566,
+  "lng": -112.07247,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900043,
@@ -2466,7 +2446,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Cuisine inferred from BOV award (Best Shrimp Fries) and name; confirm concept.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900044,
@@ -2520,11 +2500,10 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.460006,
+  "lng": -112.075858,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900045,
@@ -2578,7 +2557,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900046,
@@ -2640,11 +2619,10 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.459039,
+  "lng": -112.071181,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900047,
@@ -2698,11 +2676,10 @@
     "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458735,
+  "lng": -112.065981,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900048,
@@ -2763,11 +2740,10 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/food-and-drink/best-downtown-lunch-40698079/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458624,
+  "lng": -112.067404,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900049,
@@ -2817,11 +2793,10 @@
     "url": "https://www.yahoo.com/lifestyle/15-best-places-eat-drink-191009467.html"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458624,
+  "lng": -112.067291,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900050,
@@ -2884,7 +2859,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Technically Garfield, just east of the 7th St edge.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900051,
@@ -2941,11 +2916,10 @@
     "url": "https://www.phoenixmag.com/2024/01/05/eaters-triangle-downtown-cocktail-crawl/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.448307,
+  "lng": -112.07387,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900052,
@@ -2999,7 +2973,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900053,
@@ -3051,7 +3025,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900054,
@@ -3114,7 +3088,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900055,
@@ -3171,7 +3145,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900056,
@@ -3247,7 +3221,7 @@
   "needs_review": true,
   "review_note": "chain: Multi-location live-music pub brand (a Tempe bar of the same name is referenced); earns a spot as one of CityScape's few nightly live-music rooms with 60+ taps. | borderline: Touristy CityScape location; chain.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900057,
@@ -3334,12 +3308,11 @@
     "url": "https://www.phoenixnewtimes.com/music/downtown-phoenix-concert-venue-crescent-ballroom-turns-15-40695055/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.451598,
+  "lng": -112.076486,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900058,
@@ -3407,12 +3380,11 @@
     "url": "https://feverup.com/en/phoenix/venue/the-lost-leaf"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.457817,
+  "lng": -112.067544,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900059,
@@ -3486,12 +3458,11 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.458754,
+  "lng": -112.072343,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900060,
@@ -3582,12 +3553,11 @@
     "url": "https://www.phoenixnewtimes.com/music/local-bands-downtown-phoenix-venues-comerica-van-buren-10395600/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.449656,
+  "lng": -112.073883,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900061,
@@ -3662,12 +3632,11 @@
     "url": "https://www.phoenixnewtimes.com/music/best-music-venues-phoenix-arizona-20573412/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.451357,
+  "lng": -112.079028,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900062,
@@ -3734,7 +3703,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900063,
@@ -3796,7 +3765,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900064,
@@ -3858,7 +3827,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900065,
@@ -3924,12 +3893,11 @@
     "url": "https://imbibemagazine.com/where-to-drink-in-phoenix/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.447092,
+  "lng": -112.073854,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900066,
@@ -3990,12 +3958,11 @@
     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.447208,
+  "lng": -112.07372,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900067,
@@ -4065,14 +4032,13 @@
     "url": "https://www.phoenixnewtimes.com/music/a-field-guide-to-the-valleys-latin-dance-clubs-11376063"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.455645,
+  "lng": -112.073893,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Status in late 2026 not independently confirmed; Salsa Vida lists 2026 Saturday dates.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900068,
@@ -4135,7 +4101,7 @@
   "needs_review": true,
   "review_note": "borderline: Older NT guide; current status not confirmed.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900069,
@@ -4199,7 +4165,7 @@
   "needs_review": true,
   "review_note": "borderline: Only 2022 source; status unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900070,
@@ -4257,12 +4223,11 @@
     "url": "https://www.phoenixnewtimes.com/opinion/phoenix-new-times-best-bars-party-invitation-40709236/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.452985,
+  "lng": -112.069902,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900071,
@@ -4328,7 +4293,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900072,
@@ -4387,7 +4352,7 @@
   "needs_review": true,
   "review_note": "chain: Multi-city mezcal/agave bar brand; included because it anchors the Roosevelt Row bar crawl per Visit Phoenix and PNT Top 100. | borderline: Chain; touristy-leaning.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900073,
@@ -4448,14 +4413,13 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/best-bar-theme-nights-40701798/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.456168,
+  "lng": -112.082516,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: On the 7th Ave west edge of the Downtown box.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900074,
@@ -4521,7 +4485,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900075,
@@ -4586,7 +4550,7 @@
   "needs_review": true,
   "review_note": "borderline: Reported to occupy the former SideBar space; exact address not shown in sources seen — confirm it sits inside the Downtown box (7th Ave edge).",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900076,
@@ -4658,14 +4622,13 @@
     "url": "https://www.phoenixmag.com/2026/11/17/phoenix-after-dark-the-cocktail-circuit/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.446784,
+  "lng": -112.073858,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: also cited for Warehouse District — zone settled by the geocode box check",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900077,
@@ -4726,7 +4689,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900078,
@@ -4778,14 +4741,13 @@
     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.447208,
+  "lng": -112.07372,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Only 2022 source seen; status unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900079,
@@ -4844,14 +4806,13 @@
     "url": "https://www.phoenixmag.com/2022/11/04/newcomers-guide-to-the-best-downtown-phoenix-cocktail-bars/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.448194,
+  "lng": -112.073731,
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Source is 2022; confirm still operating at CityScape.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900080,
@@ -4913,7 +4874,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900081,
@@ -4978,12 +4939,11 @@
     "url": "https://www.phoenixnewtimes.com/best-of-phoenix/2026/nightlife/"
    }
   ],
-  "lat": null,
-  "lng": null,
-  "needs_geocode": true,
+  "lat": 33.456785,
+  "lng": -112.071194,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900082,
@@ -5044,7 +5004,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900083,
@@ -5116,7 +5076,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900084,
@@ -5188,7 +5148,7 @@
   "needs_review": true,
   "review_note": "borderline: PNT reported it opening on Roosevelt Row; the 'opens' headline seen may refer to it — confirm status.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900085,
@@ -5243,7 +5203,7 @@
   "needs_review": true,
   "review_note": "borderline: Named in Visit Phoenix list only; status/type unverified.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900086,
@@ -5304,7 +5264,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900087,
@@ -5373,7 +5333,7 @@
   "needs_review": true,
   "review_note": "borderline: Newest source is 2017; current status and address unverified — local model must confirm.",
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900088,
@@ -5435,7 +5395,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900089,
@@ -5498,7 +5458,7 @@
   "needs_geocode": true,
   "chain": false,
   "brick_mortar": true,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900090,
@@ -5555,7 +5515,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Only the Visit Phoenix Suns Game Day Guide page title was seen; venue facts not extracted.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900091,
@@ -5609,7 +5569,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Address not seen; believed near the McDowell Rd edge (Downtown/Midtown boundary) — verify.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900092,
@@ -5664,7 +5624,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900093,
@@ -5723,7 +5683,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900094,
@@ -5778,7 +5738,7 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900095,
@@ -5835,7 +5795,7 @@
   "chain": false,
   "needs_review": true,
   "review_note": "borderline: Attribution came via a PNT guide referenced in the mural search; confirm placement.",
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  },
  {
   "id": 900096,
@@ -5890,6 +5850,6 @@
   "lng": null,
   "needs_geocode": true,
   "chain": false,
-  "last_checked": "2026-11-27"
+  "last_checked": "2026-11-28"
  }
 ]

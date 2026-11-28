@@ -95,9 +95,19 @@ def fmt(h):
 cache = json.load(open(CACHE_P)) if os.path.exists(CACHE_P) else {}
 
 
-def geocode(addr):
+def geo_query(addr, city):
+    """Normalise for the Census matcher: drop periods and suite numbers; add '<city>, AZ' when the address has no city."""
+    q = re.sub(r"\.", "", addr or "").strip()
+    q = re.sub(r"\s*(#|\bSte\b|\bSuite\b|\bUnit\b)\s*[\w-]+", "", q, flags=re.I)
+    if not re.search(r"\bAZ\b|Arizona", q, re.I):
+        q = q.rstrip(", ") + (f", {city}" if city and city.lower() not in q.lower() else "") + ", AZ"
+    return q
+
+
+def geocode(addr, city=""):
     if not addr or not re.search(r"\d", addr):
         return None
+    addr = geo_query(addr, city)
     if addr in cache:
         return cache[addr]
     if NO_GEO:
@@ -160,11 +170,12 @@ def convert(r, rid):
     rec["ticket_url"] = r.get("website") or src
     if r.get("cited_by"):
         rec["sources"] = [{"curator": c.get("curator"), "url": c.get("url")} for c in r["cited_by"]]
-    g = geocode(rec["address"])
+    g = geocode(rec["address"], rec["city"])
     if g:
         rec["lat"], rec["lng"] = round(g[0], 6), round(g[1], 6)
         if zone in ZONES and not in_box(zone, rec["lat"], rec["lng"]):
-            flags.append(f"outside {ZONES[zone]['name']} box")
+            inside = [z2["name"] for k2, z2 in ZONES.items() if k2 != zone and in_box(k2, rec["lat"], rec["lng"])]
+            flags.append(f"outside {ZONES[zone]['name']} box" + (f" — sits in {inside[0]}; move?" if inside else ""))
     else:
         rec["lat"], rec["lng"], rec["needs_geocode"] = None, None, True
     rec["chain"] = bool(r.get("chain"))
